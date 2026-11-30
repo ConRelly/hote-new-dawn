@@ -4,6 +4,7 @@
 __pycache__/
 *.py[cod]
 *.w3x
+!/maps/*.w3x
 *.w3m
 *.w3g
 *.mpq

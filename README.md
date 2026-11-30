@@ -7,7 +7,7 @@ New Dawn continues Darky 0.56c as a custom map for Warcraft III: Reforged. Play 
 | [New Dawn 0.57](https://github.com/ConRelly/hote-new-dawn/releases/tag/v0.57) | Regular matches |
 | [New Dawn 0.57 Lab](https://github.com/ConRelly/hote-new-dawn/releases/tag/v0.57-lab) | Controlled testing with Lab commands |
 
-Download the `.w3x` from the release’s Assets section. Put it in your Warcraft III `Maps/Custom` folder, usually under Documents, then host it through Custom Games. Everyone testing a multiplayer change should use the same map file. See the [0.57 changelog](CHANGELOG.md) and [Lab guide](docs/TESTING.md).
+Download the `.w3x` from a release’s Assets section or find both current maps in [`maps/`](maps/) when you clone or download the repository. Put the map in your Warcraft III `Maps/Custom` folder, usually under Documents, then host it through Custom Games. Everyone testing a multiplayer change should use the same map file. See the [0.57 changelog](CHANGELOG.md) and [Lab guide](docs/TESTING.md).
 
 - [Report a bug or suggest a change](https://github.com/ConRelly/hote-new-dawn/issues/new/choose).
 - [Ask a question or discuss an idea](https://github.com/ConRelly/hote-new-dawn/discussions).
