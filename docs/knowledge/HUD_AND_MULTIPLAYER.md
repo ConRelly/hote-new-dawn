@@ -8,6 +8,7 @@ Separate a player's visible interface from the shared match state. The same acti
 | --- | --- |
 | Character and status | `UMInit`, `NSCreate`, `NSUpdate`, `NSHover` |
 | Original HUD restoration | `NUI_Layout`, `NSSnapshot`, `NSNativePosition`, `NSLayout`, `RPStatusLayout` |
+| Native command slots and Compact cooldowns | `CT403PlaceCommand`, `NTLayout`, `HTDecorate`, `HSLayout` |
 | Match setup and UI input | `NDSetup_Paint`, `NDSetup_FrameClick`, `NDSetup_Command` |
 | Native shortcuts and targeting | `HTCompact`, `HTNativeKey`, `HTLocalPump`, `HTCursorPrepare`, `HTCursorRestore` |
 | Allies and native menu | `HPHeader`, `UXAlliesRefresh`, native action-row and menu frame wiring |
@@ -31,5 +32,9 @@ Use the same candidate on two clients. Record who hosted, player slots, client v
 The public 0.57 maps start with the Custom HUD. For a restoration report, keep the same hero, skill points and screen settings. Switch to Classic with `-hud off` and compare where the damage, armor, attributes, inventory, minimap, Learn button and rank numbers appear. When testing a candidate with a starting HUD choice, capture the same hero in fresh Classic, then immediately after `-hud on` and `-hud off`. Trace the layout and the native stat frame restore before moving a frame.
 
 In local Feedback r7, a two-client test started the host in Custom and the second player in Classic. The second player's initial Classic panel rendered normally. After switching to Custom and back, the minimap rendered while the hero stats shifted and the learning numbers appeared small. That test covers the startup choice and the reported round trip on that build.
+
+The local Feedback r8 screenshots show the hero stat panel in place after switching back. The same report shows tiny rank and Learn numbers in Classic and after returning to Custom. Record the starting view and the native learning page on both sides of a round trip. Trace `CT403PlaceCommand` and `NUI_Layout` for wrapper size and scale changes. The numbers on native command buttons and Compact's authored labels have separate renderers.
+
+Native buttons in Classic and Custom Full share the map's smaller cooldown model. Compact draws its own cooldown fill while its unused native command buttons are parked and hidden. A small fill on a Classic icon and a stray square elsewhere on screen are different symptoms. Verify both paths before changing shared cooldown art or wrapper geometry.
 
 Treat the starting HUD as a personal display preference. Keep its controls available to non-host players. Construct them through shared setup, keep the preference local, and apply the first layout on the regular HUD update after setup completes. The host's synchronized receiver still owns match rules.
