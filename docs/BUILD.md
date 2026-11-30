@@ -51,3 +51,7 @@ Share the patch and test instructions in your pull request. A compiler pass cove
 Use the matching public map as the behavior reference for an older-client port. Compile with the exact target client libraries and audit the unsupported calls by feature. Track each release mechanic through its script, embedded object data and gameplay checks, especially when using an older base or replacing a shared helper. Record deliberate differences in that edition's changelog.
 
 Check startup work placement when adapting the setup menu. In 0.57b, `NDLoad_BeforeMenu` runs the heavy preload before the menu and `NDLoad_Task0` arms mode-dependent timers after Start. Include short and delayed Start in the [startup reproduction](knowledge/REPRODUCTION_CASES.md#first-wave-or-boss-timer-stalls).
+
+For 0.57b combat, check the pre-armor event in `IH401DamageInit` and the landed-attack check in `L7N` early. Both 1.28.5 and the tested 1.29.2 PTR lack those APIs. A per-unit damaged event gives a post-armor amount and cannot by itself reproduce Demonic Reflexes. [Blizzard's scripting changes in 1.31](https://us.forums.blizzard.com/en/warcraft3/t/1-31-0-patch-notes/5721) · [Legacy Damage Engine author's explanation](https://www.hiveworkshop.com/threads/critical-strike-like-spell-using-dd-system.316619/)
+
+Trace the callers of each initializer before removing a feature. For example, `LYInit` also calls `WK439Init` for Worker's Titans. Keep shared services reachable when excluding a hero from a build.
