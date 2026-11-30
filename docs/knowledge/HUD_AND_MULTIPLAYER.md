@@ -8,7 +8,7 @@ Separate a player's visible interface from the shared match state. The same acti
 | --- | --- |
 | Character and status | `UMInit`, `NSCreate`, `NSUpdate`, `NSHover` |
 | Original HUD restoration | `NUI_Layout`, `NSSnapshot`, `NSNativePosition`, `NSLayout`, `RPStatusLayout` |
-| Native command slots and Compact cooldowns | `CT403PlaceCommand`, `NTLayout`, `HTDecorate`, `HSLayout` |
+| Native command slots and Compact cooldowns | `UMPrimeDecorations`, `NUI_Layout`, `CT403PlaceCommand`, `NTLayout`, `HTDecorate`, `HSLayout` |
 | Match setup and UI input | `NDSetup_Paint`, `NDSetup_FrameClick`, `NDSetup_Command` |
 | Native shortcuts and targeting | `HTCompact`, `HTNativeKey`, `HTLocalPump`, `HTCursorPrepare`, `HTCursorRestore` |
 | Allies and native menu | `HPHeader`, `UXAlliesRefresh`, native action-row and menu frame wiring |
@@ -36,6 +36,10 @@ In local Feedback r7, a two-client test started the host in Custom and the secon
 The local Feedback r8 screenshots show the hero stat panel in place after switching back. The same report shows tiny rank and Learn numbers in Classic and after returning to Custom. Record the starting view and the native learning page on both sides of a round trip. Trace `CT403PlaceCommand` and `NUI_Layout` for wrapper size and scale changes. The numbers on native command buttons and Compact's authored labels have separate renderers.
 
 In local Feedback r9, the tester confirmed readable native badge numbers after switching HUDs. The Custom native icons extended beyond the smaller slots. When adjusting command sizing, compare the artwork, border, and clickable rectangle in Full and Learn. Preserve the Compact art and hiding path as a control.
+
+Feedback r10 expanded the native row to `.039` per button. The tester identified the smaller r8 row as the intended design. Changing the named `CommandButton_N` wrapper's size alone can leave the artwork at its engine size. The r11 Lab restores `.0312` buttons and `.0332` spacing in Full and Learn. It sizes the cached origin command control in `NUI_Layout` without calling `BlzFrameSetScale` on the wrappers. Check the native artwork, click area, rank numbers, and Learn count across repeated switches. The r11 geometry and archive checks passed. In-game rendering remains pending. [Native command control sizing](https://www.hiveworkshop.com/threads/any-help-with-my-customui.350315/)
+
+On r10, reselecting the same hero after returning to Classic restored the damage, armor, and attribute positions. Compare the hero panel immediately after switching and again after reselection to isolate the transition. `NTSelectionChanged` queues `ND57RefreshStockHero` on the existing HUD update.
 
 Native buttons in Classic and Custom Full share the map's smaller cooldown model. Compact draws its own cooldown fill while its unused native command buttons are parked and hidden. A small fill on a Classic icon and a stray square elsewhere on screen are different symptoms. Verify both paths before changing shared cooldown art or wrapper geometry.
 
