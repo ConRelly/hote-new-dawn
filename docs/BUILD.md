@@ -45,3 +45,9 @@ python tools/mapdev.py build normal $base dist/New-Dawn-issue-123.w3x `
 Repeat `--replace MEMBER=PATH` for each changed member in the tool’s supported list. Extraction writes files by basename. For an item data change, use `--replace 'Units/ItemData.slk=work/edited/ItemData.slk'`. For other members, use mpqcli’s list and extract commands to inspect the exact named entry. The build tool copies the original, updates the explicit members, checks the bytes read back from the archive, checks the native JASS comment boundary, and runs pjass before writing a new output. It preserves the base game lobby title. Name the output distinctly and record the printed SHA-256 so testers can identify it.
 
 Share the patch and test instructions in your pull request. A compiler pass covers syntax and types. Use the [in-game checks](TESTING.md) to verify behavior.
+
+## Compatibility builds
+
+Use the matching public map as the behavior reference for an older-client port. Compile with the exact target client libraries and audit the unsupported calls by feature. Track each release mechanic through its script, embedded object data and gameplay checks, especially when using an older base or replacing a shared helper. Record deliberate differences in that edition's changelog.
+
+Check startup work placement when adapting the setup menu. In 0.57b, `NDLoad_BeforeMenu` runs the heavy preload before the menu and `NDLoad_Task0` arms mode-dependent timers after Start. Include short and delayed Start in the [startup reproduction](knowledge/REPRODUCTION_CASES.md#first-wave-or-boss-timer-stalls).

@@ -6,6 +6,8 @@ These are recipes to run when a report matches the symptom. Record what happens 
 
 In Normal, host Classic with all lanes. Start once immediately and once after waiting at least 25 seconds at setup. Record the first wave in each allowed lane and whether the first boss timer progresses. Repeat the failed case in Turbo and compare Single lane as an intentional control. Trace `NDSetup_Start`, the `NDLoad_` sequence, and `YFX` / `YDX`. Escalate an unclear mission rule separately from a reproducible stalled timer.
 
+When Start feels slow, time loading screen to setup and Start to playable separately. In 0.57b, `NDLoad_BeforeMenu` owns the pre-menu preload, including `QLE` and the ability registration reached from it. Check whether a port moved this work into the Start callback before adding any new caching.
+
 ## Excalibur appears to remove skill points
 
 Enable Swap at a difficulty that grants a replacement and bonus. Pick Mountain King, acquire a borrowed ability, and learn several native and borrowed ranks. Record actual level, unspent points including stored overflow, and paid ranks. Change attack type with Excalibur and compare the same totals. Repeat without learned borrowed ranks and on a second form change. Trace `SP393Capture` and `SP393Finish` before changing any refund rule.
