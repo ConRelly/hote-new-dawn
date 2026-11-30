@@ -56,6 +56,8 @@ For 0.57b combat, check the pre-armor event in `IH401DamageInit` and the landed-
 
 Trace the callers of each initializer before removing a feature. For example, `LYInit` also calls `WK439Init` for Worker's Titans. Keep shared services reachable when excluding a hero from a build.
 
+`SWAPInit` also sets up research and progression data and installs `SWAP43ImagePrepare`. That spell observer routes native Titan spells, Shockwave and Solar Beam. Preserve their setup when removing the Swap controls. For source trimming, include trigger callbacks and the string names in `NDLoad_Metadata` as dependencies.
+
 When adapting combat to the older event, distinguish damage before and after armor. A follow-up based on the damage already dealt can apply armor twice if issued as a normal physical hit. Check the original defenses, damage classification and on-hit effects when selecting a fallback.
 
 Classic item abilities can carry per-unit bonus stats. Use separate single-level entries for additive HP values, and check rank transitions, percentage HP, and stacking with other bonuses. [Classic bonus implementation](https://www.hiveworkshop.com/threads/system-bonus-mod-setunitmaxstate.65622/)
