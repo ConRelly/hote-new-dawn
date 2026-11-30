@@ -55,3 +55,7 @@ Check startup work placement when adapting the setup menu. In 0.57b, `NDLoad_Bef
 For 0.57b combat, check the pre-armor event in `IH401DamageInit` and the landed-attack check in `L7N` early. Both 1.28.5 and the tested 1.29.2 PTR lack those APIs. A per-unit damaged event gives a post-armor amount and cannot by itself reproduce Demonic Reflexes. [Blizzard's scripting changes in 1.31](https://us.forums.blizzard.com/en/warcraft3/t/1-31-0-patch-notes/5721) · [Legacy Damage Engine author's explanation](https://www.hiveworkshop.com/threads/critical-strike-like-spell-using-dd-system.316619/)
 
 Trace the callers of each initializer before removing a feature. For example, `LYInit` also calls `WK439Init` for Worker's Titans. Keep shared services reachable when excluding a hero from a build.
+
+When adapting combat to the older event, distinguish damage before and after armor. A follow-up based on the damage already dealt can apply armor twice if issued as a normal physical hit. Check the original defenses, damage classification and on-hit effects when selecting a fallback.
+
+Classic item abilities can carry per-unit bonus stats. Use separate single-level entries for additive HP values, and check rank transitions, percentage HP, and stacking with other bonuses. [Classic bonus implementation](https://www.hiveworkshop.com/threads/system-bonus-mod-setunitmaxstate.65622/)
