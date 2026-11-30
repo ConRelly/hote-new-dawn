@@ -1,0 +1,54 @@
+import hashlib
+import subprocess
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+from unittest.mock import patch
+
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "tools"))
+
+import mapdev
+import native_script
+
+
+class MapDevTests(unittest.TestCase):
+    def test_verify_requires_matching_profile(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            path = Path(temporary) / "fixture.w3x"
+            path.write_bytes(b"fixture")
+            fixture_hash = hashlib.sha256(b"fixture").hexdigest()
+            with patch.dict(mapdev.PROFILES, normal=fixture_hash):
+                self.assertEqual(mapdev.verify("normal", path), fixture_hash)
+                with self.assertRaisesRegex(ValueError, "lab input SHA-256 mismatch"):
+                    mapdev.verify("lab", path)
+
+    def test_replacements_are_explicit_and_unique(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            script = Path(temporary) / "My script.j"
+            script.write_bytes(b"")
+            self.assertEqual(mapdev.parse_replacements([f"war3map.j={script}"]),
+                             {"war3map.j": script})
+            with self.assertRaisesRegex(ValueError, "Duplicate replacement"):
+                mapdev.parse_replacements([f"war3map.j={script}", f"war3map.j={script}"])
+            with self.assertRaisesRegex(ValueError, "Supported members"):
+                mapdev.parse_replacements([f"../../war3map.j={script}"])
+
+    def test_comment_guard_recognizes_native_cr_boundary(self):
+        valid = b'// comment\r\nfunction example takes nothing returns nothing\nendfunction\n'
+        self.assertEqual(native_script.check(valid)["visible_function_count"], 1)
+        with self.assertRaisesRegex(ValueError, "Unsafe native comment"):
+            native_script.check(valid.replace(b"\r\n", b"\r"))
+
+    def test_cli_refuses_unrecognized_input(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            map_path = Path(temporary) / "fixture.w3x"
+            map_path.write_bytes(b"fixture")
+            result = subprocess.run(
+                [sys.executable, ROOT / "tools/mapdev.py", "verify", "normal", map_path],
+                capture_output=True, text=True,
+            )
+            self.assertEqual(result.returncode, 1)
+            self.assertIn("normal input SHA-256 mismatch", result.stderr)

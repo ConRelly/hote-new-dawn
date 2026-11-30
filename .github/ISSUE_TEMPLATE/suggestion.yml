@@ -1,0 +1,18 @@
+name: Suggestion
+description: Propose a gameplay, balance, or quality-of-life change.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would you improve?
+      description: Tell us where you noticed the issue and how it affects players.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: Include an example and the hero, mode, or stage of the match it would affect.
+    validations:
+      required: true

@@ -1,0 +1,29 @@
+name: Bug report
+description: Report a crash, desync, or unexpected behavior in New Dawn.
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Map and Warcraft III version
+      placeholder: New Dawn 0.57 or Lab, Warcraft III patch, Classic or HD graphics
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Include solo or multiplayer, player count, mode, difficulties, Swap setting, heroes and relevant items.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: A screenshot, replay timestamp, or verified log excerpt can help. Remove personal details before uploading.

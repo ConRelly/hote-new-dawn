@@ -1,0 +1,36 @@
+# Local map development
+
+You can build a test candidate from either release archive using a local copy. The archive contains the current game script and object data. Each input profile has a SHA-256 pin, so an older map or a mismatched Lab copy fails early.
+
+## Tools
+
+- Python 3.11 or newer.
+- [mpqcli v0.13.0](https://github.com/thegraydot/mpqcli/releases/tag/v0.13.0) for reading and updating the Warcraft III MPQ container.
+- [pjass release 2026-06-15](https://github.com/lep/pjass/releases/tag/release-2026-06-15) to check JASS with `common.j` and `Blizzard.j` from the target modern client or an appropriate [JASS API reference](https://github.com/lep/jassdoc). Use the exact installed-client libraries for the strongest compiler check and record their version. Keep those files local.
+
+The examples use Windows PowerShell from the repository root. Save the release assets in `downloads`, and set the tool and library variables to your paths.
+
+```powershell
+$mpq = 'C:\Tools\mpqcli.exe'
+$pjass = 'C:\Tools\pjass.exe'
+$common = 'C:\LocalJass\common.j'
+$blizzard = 'C:\LocalJass\Blizzard.j'
+$base = 'downloads\HOTE.New.Dawn.0.57.w3x'
+
+python tools/mapdev.py inspect normal $base work/normal --mpqcli $mpq
+python -m unittest discover -s tests -v
+```
+
+For the Lab, use the `lab` profile and `downloads\HOTE.New.Dawn.0.57.Lab.w3x` with a fresh extraction folder. Use `verify` instead of `inspect` to check only the input map’s SHA-256.
+
+Write the changed member into `work/edited`. For JASS, use a byte-preserving edit against identifiable code. A patch recipe should check the exact original sequence and fail if it finds zero or several matches. Avoid re-saving the whole map in World Editor. Inherited editor trigger files can regenerate an older script and discard the direct JASS changes.
+
+```powershell
+python tools/mapdev.py build normal $base dist/New-Dawn-issue-123.w3x `
+  --mpqcli $mpq --pjass $pjass --common $common --blizzard $blizzard `
+  --replace 'war3map.j=work/edited/war3map.j'
+```
+
+Repeat `--replace MEMBER=PATH` for each changed member in the tool’s supported list. Extraction writes files by basename. For an item data change, use `--replace 'Units/ItemData.slk=work/edited/ItemData.slk'`. For other members, use mpqcli’s list and extract commands to inspect the exact named entry. The build tool copies the original, updates the explicit members, checks the bytes read back from the archive, checks the native JASS comment boundary, and runs pjass before writing a new output. It preserves the base game lobby title. Name the output distinctly and record the printed SHA-256 so testers can identify it.
+
+Share the patch and test instructions in your pull request. A compiler pass covers syntax and types. Use the [in-game checks](TESTING.md) to verify behavior.

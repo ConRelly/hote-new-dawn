@@ -1,0 +1,141 @@
+"""Inspect, compile and package changes against a known New Dawn map."""
+
+import argparse
+import hashlib
+import shutil
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+import native_script
+
+
+PROFILES = {
+    "normal": "0fb4978be870f72fc2e3ed676eb8a2b5d2c2f0c5bbd72dbe19e7bbea64bbea8e",
+    "lab": "c67d7051585d369e03f6b9af88782fb789e072c3c026a407e0c2a9faad299fa5",
+}
+
+SCRIPT = "war3map.j"
+MEMBERS = (
+    SCRIPT, "war3map.w3i", "war3map.w3u", "war3map.w3a",
+    "war3map.wts", "war3mapSkin.txt",
+    "Units/AbilityData.slk", "Units/ItemData.slk", "Units/ItemFunc.txt", "Units/ItemStrings.txt",
+)
+
+
+def digest(path):
+    with path.open("rb") as stream:
+        return hashlib.file_digest(stream, "sha256").hexdigest()
+
+
+def verify(profile, path):
+    actual = digest(path)
+    if actual != PROFILES[profile]:
+        raise ValueError(
+            f"{profile} input SHA-256 mismatch for {path.name}\n"
+            f"Expected {PROFILES[profile]}\nGot      {actual}"
+        )
+    return actual
+
+
+def extract(tool, archive, folder, members):
+    subprocess.run([
+        tool, "extract", "--flat", "--output", folder, archive,
+        *(member.replace("/", "\\") for member in members),
+    ], check=True)
+    for member in members:
+        if not (folder / Path(member).name).is_file():
+            raise ValueError(f"Archive member is missing: {member}")
+
+
+def compile_script(tool, common, blizzard, script):
+    report = native_script.check(script.read_bytes())
+    print(f"Native comment check: {report['visible_function_count']} visible functions", flush=True)
+    subprocess.run([tool, common, blizzard, script], check=True)
+
+
+def parse_replacements(values):
+    replacements = {}
+    for item in values:
+        member, separator, source = item.partition("=")
+        if not separator or member not in MEMBERS or not source:
+            raise ValueError(f"Use --replace MEMBER=PATH. Supported members: {', '.join(MEMBERS)}")
+        if member in replacements:
+            raise ValueError(f"Duplicate replacement: {member}")
+        path = Path(source).resolve(strict=True)
+        if not path.is_file():
+            raise ValueError(f"Replacement must be a file: {path}")
+        replacements[member] = path
+    return replacements
+
+
+def build(args):
+    output = args.output.resolve()
+    if output.suffix.lower() != ".w3x" or output.exists():
+        raise ValueError("Use a new .w3x output filename")
+    replacements = parse_replacements(args.replace)
+    with tempfile.TemporaryDirectory(prefix="new-dawn-") as work:
+        staging = Path(work)
+        candidate = staging / output.name
+        shutil.copyfile(args.map, candidate)
+        for member, source in replacements.items():
+            subprocess.run([
+                args.mpqcli, "add", "--game", "warcraft3-map", "--overwrite",
+                "--path", member.replace("/", "\\"), candidate, source,
+            ], check=True)
+
+        readback = staging / "readback"
+        members = tuple(dict.fromkeys([SCRIPT, *replacements]))
+        extract(args.mpqcli, candidate, readback, members)
+        for member, source in replacements.items():
+            if digest(source) != digest(readback / Path(member).name):
+                raise ValueError(f"Archive readback differs from replacement: {member}")
+        compile_script(args.pjass, args.common, args.blizzard, readback / SCRIPT)
+        verify(args.profile, args.map)
+
+        output.parent.mkdir(parents=True, exist_ok=True)
+        with candidate.open("rb") as source, output.open("xb") as destination:
+            try:
+                shutil.copyfileobj(source, destination)
+            except OSError:
+                destination.close()
+                output.unlink()
+                raise
+    print(f"{digest(output)}  {output}")
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    commands = parser.add_subparsers(dest="command", required=True)
+
+    for name in ("verify", "inspect", "build"):
+        command = commands.add_parser(name)
+        command.add_argument("profile", choices=PROFILES)
+        command.add_argument("map", type=Path)
+        if name != "verify":
+            command.add_argument("output", type=Path)
+            command.add_argument("--mpqcli", type=Path, required=True)
+
+    builder = commands.choices["build"]
+    builder.add_argument("--pjass", type=Path, required=True)
+    builder.add_argument("--common", type=Path, required=True)
+    builder.add_argument("--blizzard", type=Path, required=True)
+    builder.add_argument("--replace", action="append", required=True, metavar="MEMBER=PATH")
+
+    args = parser.parse_args()
+    try:
+        print(f"{verify(args.profile, args.map)}  {args.map}", flush=True)
+        if args.command == "inspect":
+            args.output.mkdir(parents=True)
+            extract(args.mpqcli, args.map, args.output, MEMBERS)
+        elif args.command == "build":
+            build(args)
+    except (OSError, ValueError, subprocess.CalledProcessError) as error:
+        print(f"mapdev: {error}", file=sys.stderr)
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
