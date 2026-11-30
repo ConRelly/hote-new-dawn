@@ -35,6 +35,8 @@ In local Feedback r7, a two-client test started the host in Custom and the secon
 
 The local Feedback r8 screenshots show the hero stat panel in place after switching back. The same report shows tiny rank and Learn numbers in Classic and after returning to Custom. Record the starting view and the native learning page on both sides of a round trip. Trace `CT403PlaceCommand` and `NUI_Layout` for wrapper size and scale changes. The numbers on native command buttons and Compact's authored labels have separate renderers.
 
+In local Feedback r9, the tester confirmed readable native badge numbers after switching HUDs. The Custom native icons extended beyond the smaller slots. When adjusting command sizing, compare the artwork, border, and clickable rectangle in Full and Learn. Preserve the Compact art and hiding path as a control.
+
 Native buttons in Classic and Custom Full share the map's smaller cooldown model. Compact draws its own cooldown fill while its unused native command buttons are parked and hidden. A small fill on a Classic icon and a stray square elsewhere on screen are different symptoms. Verify both paths before changing shared cooldown art or wrapper geometry.
 
 Treat the starting HUD as a personal display preference. Keep its controls available to non-host players. Construct them through shared setup, keep the preference local, and apply the first layout on the regular HUD update after setup completes. The host's synchronized receiver still owns match rules.
