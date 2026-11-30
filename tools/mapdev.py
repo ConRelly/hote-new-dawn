@@ -13,8 +13,8 @@ import native_script
 
 
 PROFILES = {
-    "normal": "0fb4978be870f72fc2e3ed676eb8a2b5d2c2f0c5bbd72dbe19e7bbea64bbea8e",
-    "lab": "c67d7051585d369e03f6b9af88782fb789e072c3c026a407e0c2a9faad299fa5",
+    "normal": "1bb4ea1b1e68714f76da4dacc4423bd072b8e0a68cde26111d9e2bb30c1af66e",
+    "lab": "7a0a12950d5c2f0b8795c3bf12da1c97aeb2e120ffad17d25ddfc05960c828f4",
 }
 
 SCRIPT = "war3map.j"

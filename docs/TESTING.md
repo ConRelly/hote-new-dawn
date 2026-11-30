@@ -16,7 +16,7 @@ Use the public Normal map to repeat reported gameplay defects with ordinary prog
 
 ## Checks for a patch
 
-See the [reproduction cases](knowledge/REPRODUCTION_CASES.md) for starter checks tied to shipped 0.57 behavior.
+See the [reproduction cases](knowledge/REPRODUCTION_CASES.md) for starter checks tied to the public maps.
 
 1. Reproduce with the original map and establish the expected result. Pick a nearby control, such as another skill rank, graphics mode, host slot, or unchanged hero.
 2. Use the same settings in the candidate and repeat both the reproduction and the control. Record the actual result.

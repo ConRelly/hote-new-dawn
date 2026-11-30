@@ -1,6 +1,6 @@
 # New Dawn knowledge base
 
-These notes describe the public **New Dawn 0.57** release and its matching Lab. They record expected behavior, the part of the shipped script that implements it, and checks a contributor can run from a fresh checkout.
+These notes describe **New Dawn 0.57b** and its matching Lab, including expected behavior, source entry points, and checks a contributor can run from a fresh checkout.
 
 | Report or question | Start here |
 | --- | --- |
@@ -14,12 +14,7 @@ These notes describe the public **New Dawn 0.57** release and its matching Lab. 
 
 ## Identify the build
 
-| Profile | Download | SHA-256 |
-| --- | --- | --- |
-| Normal | [0.57](https://github.com/ConRelly/hote-new-dawn/releases/tag/v0.57) | `0fb4978be870f72fc2e3ed676eb8a2b5d2c2f0c5bbd72dbe19e7bbea64bbea8e` |
-| Lab | [0.57 Lab](https://github.com/ConRelly/hote-new-dawn/releases/tag/v0.57-lab) | `c67d7051585d369e03f6b9af88782fb789e072c3c026a407e0c2a9faad299fa5` |
-
-Lab displays **HOTE New Dawn R454 Shared** in the game lobby. Use Normal to verify regular-match behavior. Reforged Classic and HD are graphics modes of the modern client. Record the game version separately.
+Use Normal to verify regular-match behavior. Reforged Classic and HD are graphics modes of the modern client. Record the lobby title and game version separately. [Current maps and SHA-256 checksums](../../maps/)
 
 ## Use the evidence
 

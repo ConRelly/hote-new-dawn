@@ -1,3 +1,24 @@
+# HOTE: New Dawn 0.57b
+
+0.57b is a maintenance release for Warcraft III: Reforged. These changes apply to the regular map and the Lab.
+
+## HUD and controls
+
+- **Choose your starting HUD.** Every player can pick Custom or Classic in the setup panel. Custom is selected by default. Use `-hud on` or `-hud off` to switch during the match.
+- **Classic HUD restoration.** Switching from Custom restores the stock minimap, inventory, and hero details. On the first switch with your hero selected, damage, armor, and attributes line up automatically. The Swap button appears above the Classic command card when Swap Ability is enabled.
+- **Custom skill bar.** Full and Learn use the intended smaller icons and spacing. The blue cooldown fill fits the buttons, and skill ranks and the red **+** count remain readable when switching HUDs.
+- **Hero Ability Book.** Hovering over a skill card no longer makes the mouse pointer flicker.
+- **Compact and Belt.** Hidden buttons stay off screen to reduce stray cooldown squares. Repeated Compact shared-order and Belt action warnings are limited to once every 8 seconds per warning. The passive-item message is limited to once every 2.5 seconds.
+
+## Gameplay and items
+
+- **Neutral camps.** Neutral creeps are woken when the match starts so affected camps aggro on their first spawn.
+- **Heart of Devil.** Hovering over the item on the ground now shows **+666 to all stats**.
+- **Swap Ability.** The Worker's **Build Town Hall** uses an Ultimate slot.
+- The in-match scoreboard now displays **New Dawn 0.57b**.
+
+The Classic HUD's blue fill can still be smaller than the skill icon. A stray cooldown square can occasionally appear near the upper-right corner in Custom Compact. [Known issues](https://github.com/ConRelly/hote-new-dawn#known-issues)
+
 # HOTE: New Dawn 0.57
 
 New Dawn continues Hero of the Empire from Darky 0.56c. These are the changes included in the 0.57 release for Warcraft III: Reforged.

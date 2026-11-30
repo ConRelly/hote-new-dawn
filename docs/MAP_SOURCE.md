@@ -1,6 +1,6 @@
 # Map source guide
 
-Start with the archive from the report. The public Normal map is New Dawn 0.57. Its Lab counterpart is labelled **HOTE New Dawn R454 Shared** in game and adds controls for controlled experiments.
+Start with the archive from the report. The current public Normal map displays **HOTE New Dawn 0.57b** in the lobby. **HOTE New Dawn 0.57b Lab** adds testing controls.
 
 Use the [knowledge base](knowledge/README.md) for the expected behavior and exact JASS entry points for each system.
 

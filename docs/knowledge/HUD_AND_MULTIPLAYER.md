@@ -29,7 +29,7 @@ Use the same candidate on two clients. Record who hosted, player slots, client v
 
 ## Classic start and switch-back
 
-The public 0.57 maps start with the Custom HUD. For a restoration report, keep the same hero, skill points and screen settings. Switch to Classic with `-hud off` and compare where the damage, armor, attributes, inventory, minimap, Learn button and rank numbers appear. When testing a candidate with a starting HUD choice, capture the same hero in fresh Classic, then immediately after `-hud on` and `-hud off`. Trace the layout and the native stat frame restore before moving a frame.
+The public 0.57b maps preselect Custom. Each player can choose Classic in setup. For a restoration report, keep the same hero, skill points and screen settings. Switch to Classic with `-hud off` and compare where the damage, armor, attributes, inventory, minimap, Learn button and rank numbers appear. Capture the same hero in fresh Classic, then immediately after `-hud on` and `-hud off`. Trace the layout and the native stat frame restore before moving a frame.
 
 In local Feedback r7, a two-client test started the host in Custom and the second player in Classic. The second player's initial Classic panel rendered normally. After switching to Custom and back, the minimap rendered while the hero stats shifted and the learning numbers appeared small. That test covers the startup choice and the reported round trip on that build.
 
@@ -39,7 +39,7 @@ In local Feedback r9, the tester confirmed readable native badge numbers after s
 
 Feedback r10 expanded the native row to `.039` per button. The tester identified the smaller r8 row as the intended design. Changing the named `CommandButton_N` wrapper's size alone can leave the artwork at its engine size. The r11 Lab restored `.0312` buttons and `.0332` spacing in Full and Learn by sizing the cached origin command control in `NUI_Layout`. The tester confirmed the smaller icons, the aligned Custom cooldown fill, and readable rank and Learn numbers across switches. [Native command control sizing](https://www.hiveworkshop.com/threads/any-help-with-my-customui.350315/)
 
-In r10 and r11, reselecting the same hero after returning to Classic restored the damage, armor, and attribute positions. In r11 the panel stayed correct on later switches in the same match. The r12 Lab uses `ND57RefreshStockHero` to redraw the selected hero once after the first switch and apply the anchors on the following HUD tick. A fresh-match native check is pending. Keep this redraw local and skip it if the player has changed their selection or has multiple units selected.
+In r10 and r11, reselecting the same hero after returning to Classic restored the damage, armor, and attribute positions. The r12 Lab confirmed that `ND57RefreshStockHero` can redraw the selected hero once after the first switch and apply the anchors on the following HUD tick. 0.57b ships that fix. Keep the redraw local and skip it when the player changes or has multiple units selected.
 
 Native buttons in Classic and Custom Full share the map's smaller cooldown model. Compact draws its own cooldown fill while its unused native command buttons are parked and hidden. A stray square elsewhere on screen is a separate symptom from the small fill on a Classic icon. Verify both paths before changing shared cooldown art or wrapper geometry. [Known issues](../../README.md#known-issues)
 
