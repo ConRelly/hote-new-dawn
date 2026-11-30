@@ -2,6 +2,9 @@ name: Bug report
 description: Report a crash, desync, or unexpected behavior in New Dawn.
 labels: ["bug"]
 body:
+  - type: markdown
+    attributes:
+      value: "Check the [known issues](https://github.com/ConRelly/hote-new-dawn#known-issues) before filing a report."
   - type: input
     id: version
     attributes:

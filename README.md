@@ -15,3 +15,7 @@ Download the `.w3x` from a release’s Assets section or find both current maps 
 - [Contribute a fix or a test](CONTRIBUTING.md). [AGENTS.md](AGENTS.md) gives AI assistants the same starting points.
 
 The original tools and documentation in this repository use the [MIT License](LICENSE). See [credits and asset terms](CREDITS.md) for the released maps.
+
+## Known issues
+
+- **Classic HUD cooldown display.** The blue fill can be smaller than the skill icon. This is visual and the skill cooldown works normally.
