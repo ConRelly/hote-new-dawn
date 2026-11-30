@@ -27,3 +27,7 @@ For attacks, record the weapon roll, bonus attack damage, critical source, targe
 | **Damage text** | `CT401Hit` and `CT425Key` classify and group per target/viewer. Compact can bypass grouping for some hit categories. A grouped popup or Echo ×10 label alone cannot identify the exact HP-loss stage. |
 
 For an ambiguous damage report, show which inputs are proven from the packed script and which depend on Warcraft behavior. A player-visible description may need a text fix while the underlying rule stays intact.
+
+## Balance reference
+
+For damage, recovery, or utility tuning, compare with the strongest ten or so heroes at the relevant match stage. Use the builds and synergies that make those heroes effective as references for a new skill's own role. Test healing formulas on realistic missing-HP and Spell Power values. When both terms are meant to reward the build, give each a clear contribution. Tie a proposed cap to a specific balance problem seen in play.
