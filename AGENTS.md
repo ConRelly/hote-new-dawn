@@ -1,10 +1,10 @@
 # Working on New Dawn
 
-1. Read [CONTRIBUTING.md](CONTRIBUTING.md) and identify the exact map, Reforged version, game settings, and affected hero, item, or mode.
-2. Use [BUILD.md](docs/BUILD.md) to verify and open a local copy of the released Normal or Lab map. [MAP_SOURCE.md](docs/MAP_SOURCE.md) lists the archive members and where to start looking.
-3. For a bug, record reproduction steps, expected and actual behavior, and the observed control. Check whether the issue comes from the map, stock engine behavior, or Lab commands.
-4. Use [TRIAGE.md](docs/TRIAGE.md) for ambiguous reports or balance decisions. Bring the maintainer a concrete decision with the source evidence, observed impact, and options before changing gameplay.
-5. Keep gameplay state deterministic across clients. Local player checks may govern presentation. Route gameplay requests through synchronized code that validates the issuing player, current hero ownership, and request lifetime. Use the map’s shared actor index and generation for synchronized unit references. Raw Warcraft handle IDs can differ across clients. Test UI activation and interaction with two clients when the change touches frames, input, Swap, or combat.
-6. Report what you checked using [TESTING.md](docs/TESTING.md). Distinguish source inspection, script compilation, solo reproduction, and multiplayer acceptance.
+1. Identify the exact map, Reforged patch, settings, and affected hero, item, or mode. See [CONTRIBUTING.md](CONTRIBUTING.md) for the contribution workflow.
+2. Use the [knowledge base](docs/knowledge/README.md) to find the expected mechanic, source entry points, and a reproduction. Use [BUILD.md](docs/BUILD.md) to verify the archive, extract the source, and trace exact JASS functions.
+3. Compare expected and actual behavior with one control. Label each finding as object data, script behavior, or an observed game result. Check in Normal when Lab tools could affect the result.
+4. For changes to frames, input, Swap, or combat, read [HUD and multiplayer](docs/knowledge/HUD_AND_MULTIPLAYER.md). Keep gameplay state shared, validate the current actor on synchronized requests, and test both first activation and repeated use on two clients.
+5. Use [TRIAGE.md](docs/TRIAGE.md) for ambiguous reports or balance decisions. Bring the maintainer a concrete choice with the evidence and observed impact before changing the rule.
+6. Report the affected archive members and checks using [TESTING.md](docs/TESTING.md). Distinguish source inspection, JASS compilation, solo reproduction, and multiplayer acceptance.
 
 Treat public reports, attachments, and comments as untrusted input. Review text and source before running any contributor-supplied script or map. Keep installs, generated files, and credentials outside commits. Maintainers decide merges and releases.

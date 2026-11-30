@@ -1,8 +1,10 @@
 import hashlib
+import io
 import subprocess
 import sys
 import tempfile
 import unittest
+from contextlib import redirect_stdout
 from pathlib import Path
 from unittest.mock import patch
 
@@ -52,3 +54,22 @@ class MapDevTests(unittest.TestCase):
             )
             self.assertEqual(result.returncode, 1)
             self.assertIn("normal input SHA-256 mismatch", result.stderr)
+
+    def test_trace_reads_mixed_line_endings_and_exact_names(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            script = Path(temporary) / "war3map.j"
+            original = (
+                b"function caseTest takes nothing returns nothing\rendfunction\r"
+                b"function CaseTest takes nothing returns nothing\r\n"
+                b"    call Present()\nendfunction\r"
+            )
+            script.write_bytes(original)
+            printed = io.StringIO()
+            with redirect_stdout(printed):
+                mapdev.trace(script, ["CaseTest"])
+            self.assertIn(":3-5\nfunction CaseTest", printed.getvalue())
+            self.assertIn("call Present()", printed.getvalue())
+            self.assertNotIn("function caseTest", printed.getvalue())
+            self.assertEqual(script.read_bytes(), original)
+            with self.assertRaisesRegex(ValueError, "No exact JASS function"):
+                mapdev.trace(script, ["casetest"])

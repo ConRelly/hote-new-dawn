@@ -2,6 +2,8 @@
 
 Start with the archive from the report. The public Normal map is New Dawn 0.57. Its Lab counterpart is labelled **HOTE New Dawn R454 Shared** in game and adds controls for controlled experiments.
 
+Use the [knowledge base](knowledge/README.md) for the expected behavior and exact JASS entry points for each system.
+
 | What to inspect | Where to look |
 | --- | --- |
 | Runtime behavior | `war3map.j`. Trace initialization, event registration, and the full path from command or native event to gameplay state. |

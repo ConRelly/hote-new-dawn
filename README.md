@@ -11,6 +11,7 @@ Download the `.w3x` from the release’s Assets section. Put it in your Warcraft
 
 - [Report a bug or suggest a change](https://github.com/ConRelly/hote-new-dawn/issues/new/choose).
 - [Ask a question or discuss an idea](https://github.com/ConRelly/hote-new-dawn/discussions).
+- [Look up mechanics and reproduction cases](docs/knowledge/README.md).
 - [Contribute a fix or a test](CONTRIBUTING.md). [AGENTS.md](AGENTS.md) gives AI assistants the same starting points.
 
 The original tools and documentation in this repository use the [MIT License](LICENSE). See [credits and asset terms](CREDITS.md) for the released maps.

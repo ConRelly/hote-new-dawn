@@ -23,6 +23,16 @@ python -m unittest discover -s tests -v
 
 For the Lab, use the `lab` profile and `downloads\HOTE.New.Dawn.0.57.Lab.w3x` with a fresh extraction folder. Use `verify` instead of `inspect` to check only the input map’s SHA-256.
 
+## Read the source
+
+The [knowledge base](knowledge/README.md) names the functions for each mechanic. Use `trace` to read a function by exact, case-sensitive name. It handles the archive's mixed line endings and prints the source range.
+
+```powershell
+python tools/mapdev.py trace work/normal/war3map.j HG389Equivalent SP393Finish
+```
+
+## Build a test map
+
 Write the changed member into `work/edited`. For JASS, use a byte-preserving edit against identifiable code. A patch recipe should check the exact original sequence and fail if it finds zero or several matches. Avoid re-saving the whole map in World Editor. Inherited editor trigger files can regenerate an older script and discard the direct JASS changes.
 
 ```powershell

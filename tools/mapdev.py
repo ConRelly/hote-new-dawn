@@ -2,6 +2,7 @@
 
 import argparse
 import hashlib
+import re
 import shutil
 import subprocess
 import sys
@@ -22,6 +23,8 @@ MEMBERS = (
     "war3map.wts", "war3mapSkin.txt",
     "Units/AbilityData.slk", "Units/ItemData.slk", "Units/ItemFunc.txt", "Units/ItemStrings.txt",
 )
+FUNCTION_START = re.compile(rb"^[ \t]*(?:constant[ \t]+)?function[ \t]+(\w+)[ \t]+takes\b")
+FUNCTION_END = re.compile(rb"^[ \t]*endfunction[ \t]*(?://.*)?$")
 
 
 def digest(path):
@@ -47,6 +50,32 @@ def extract(tool, archive, folder, members):
     for member in members:
         if not (folder / Path(member).name).is_file():
             raise ValueError(f"Archive member is missing: {member}")
+
+
+def trace(script, names):
+    lines = script.read_bytes().splitlines()
+    requested = {name.encode("utf-8") for name in names}
+    starts = {}
+    for index, line in enumerate(lines):
+        match = FUNCTION_START.match(line)
+        if match and match[1] in requested:
+            if match[1] in starts:
+                raise ValueError(f"Multiple declarations for {match[1].decode('ascii')}")
+            starts[match[1]] = index
+
+    for name in names:
+        start = starts.get(name.encode("utf-8"))
+        if start is None:
+            raise ValueError(f"No exact JASS function named {name}")
+        for end in range(start + 1, len(lines)):
+            if FUNCTION_END.match(lines[end]):
+                break
+            if FUNCTION_START.match(lines[end]):
+                raise ValueError(f"No endfunction after {name}")
+        else:
+            raise ValueError(f"No endfunction after {name}")
+        print(f"{script}:{start + 1}-{end + 1}")
+        print(b"\n".join(lines[start:end + 1]).decode("utf-8", errors="backslashreplace"))
 
 
 def compile_script(tool, common, blizzard, script):
@@ -123,8 +152,15 @@ def main():
     builder.add_argument("--blizzard", type=Path, required=True)
     builder.add_argument("--replace", action="append", required=True, metavar="MEMBER=PATH")
 
+    tracer = commands.add_parser("trace", help="Print exact JASS function bodies from an extracted script")
+    tracer.add_argument("script", type=Path)
+    tracer.add_argument("functions", metavar="FUNCTION", nargs="+")
+
     args = parser.parse_args()
     try:
+        if args.command == "trace":
+            trace(args.script, args.functions)
+            return 0
         print(f"{verify(args.profile, args.map)}  {args.map}", flush=True)
         if args.command == "inspect":
             args.output.mkdir(parents=True)

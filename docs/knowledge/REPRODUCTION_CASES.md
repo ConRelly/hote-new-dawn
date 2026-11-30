@@ -1,0 +1,23 @@
+# Reproduction cases
+
+These are recipes to run when a report matches the symptom. Record what happens with the exact downloaded map and the candidate. See [playtesting](../TESTING.md) for the evidence to capture.
+
+## First wave or boss timer stalls
+
+In Normal, host Classic with all lanes. Start once immediately and once after waiting at least 25 seconds at setup. Record the first wave in each allowed lane and whether the first boss timer progresses. Repeat the failed case in Turbo and compare Single lane as an intentional control. Trace `NDSetup_Start`, the `NDLoad_` sequence, and `YFX` / `YDX`. Escalate an unclear mission rule separately from a reproducible stalled timer.
+
+## Excalibur appears to remove skill points
+
+Enable Swap at a difficulty that grants a replacement and bonus. Pick Mountain King, acquire a borrowed ability, and learn several native and borrowed ranks. Record actual level, unspent points including stored overflow, and paid ranks. Change attack type with Excalibur and compare the same totals. Repeat without learned borrowed ranks and on a second form change. Trace `SP393Capture` and `SP393Finish` before changing any refund rule.
+
+## Compact HUD loses keys or disconnects a peer
+
+Start two clients with different HUD choices. Record whether the failure happens on initial `-hud` activation, after toggling Compact or Passives, on the first keypress, or when restoring the original UI. Try Move, Hold, a skill hotkey, learning, a targeted cast, and Escape. Repeat with peers reversing roles. Use [the multiplayer boundaries](HUD_AND_MULTIPLAYER.md) to distinguish local focus from a shared-state divergence.
+
+## Growth or combat effect seems too strong
+
+In Lab, use a fresh hero and record actual level, Growth Level, items, skill rank, and target armor/regeneration. Compare level 19 with 20 for the first weight change and use level 24 or 60 to cross-check the tooltip against the formula. For damage, compare isolated HP deltas on a dummy with Compact versus Full popups, and repeat in Normal with the same inputs if the result matters to ordinary play. See [progression and combat](PROGRESSION_AND_COMBAT.md).
+
+## Mine pays an unexpected rate
+
+On Worker, compare the same mine tier in Classic and Turbo. Read the rate and gold gained over several ticks. Repeat after an attack-type change and mine upgrade. With another living ally, switch to Team and record each eligible hero's XP before and after. Use a known personal XP modifier or remove it for the control. See [Worker and Titans](WORKER_AND_TITANS.md).

@@ -1,0 +1,25 @@
+# HUD and multiplayer
+
+Separate a player's visible interface from the shared match state. The same action should resolve identically on all peers even if their HUD, selection, focus, tooltip, minimap, or resolution differs.
+
+## Where to work
+
+| Surface | Source entry |
+| --- | --- |
+| Character and status | `UMInit`, `NSCreate`, `NSUpdate`, `NSHover` |
+| Native shortcuts and targeting | `HTCompact`, `HTNativeKey`, `HTLocalPump`, `HTCursorPrepare`, `HTCursorRestore` |
+| Allies and native menu | `HPHeader`, `UXAlliesRefresh`, native action-row and menu frame wiring |
+| Swap UI versus simulation | `SWAPFrameEvent` sends intent. `SWAPCommit` and `SWAPLearn` apply shared changes after validation. |
+| Combat text | `CT401Hit`, `CT401Draw`, `CT401Flush`, `CT402Paint` |
+
+## Multiplayer boundaries
+
+- Construct and register shared triggers, metadata, and required frame references on the common initialization path. Request local painting through the established HUD path. Keep layout, selection, and focus as inputs to presentation.
+- Treat UI requests as intent. Validate sender, current owned real hero, current type or generation, resources, and the requested action in the synchronized receiver. A hidden button is only a UI choice. For cross-client actor identity use the established shared index or generation. Engine handle IDs can differ between peers.
+- Use native shortcuts and template discovery carefully. Cache the required native frame references during the existing setup. Lazy frame child discovery, extra handle creation, or order dispatch under a local paint branch can change more than display.
+- Preserve local focus and native cursor cleanup through cancel, item cooldown, selection change, pause, and the return to the original HUD. With the belt, separate a successful use from a successful completed channel. Read native cast/cooldown state and attempt a movement or Stop cancellation as a control.
+- For damage text, advance shared classification and per-viewer queue state on the common path. Draw labels only for the local recipient. Changing Compact or Full should not change the damage event or RNG.
+
+## Check a UI patch
+
+Use the same candidate on two clients. Record who hosted, player slots, client version, graphics mode and which view each peer used. Test the first open from a fresh match before repeated clicks. Test both directions between custom and original HUD, Compact and Passives on both peers, normal orders, learning and a targeted cast. Test Escape or Stop and a reopened menu. For Swap or persistent effects, include a hero replacement and a stale request. A compiler pass establishes that the script was accepted by that compiler. A two-client run establishes the observed multiplayer result for those settings.
