@@ -7,6 +7,8 @@ Separate a player's visible interface from the shared match state. The same acti
 | Surface | Source entry |
 | --- | --- |
 | Character and status | `UMInit`, `NSCreate`, `NSUpdate`, `NSHover` |
+| Original HUD restoration | `NUI_Layout`, `NSSnapshot`, `NSNativePosition`, `NSLayout`, `RPStatusLayout` |
+| Match setup and UI input | `NDSetup_Paint`, `NDSetup_FrameClick`, `NDSetup_Command` |
 | Native shortcuts and targeting | `HTCompact`, `HTNativeKey`, `HTLocalPump`, `HTCursorPrepare`, `HTCursorRestore` |
 | Allies and native menu | `HPHeader`, `UXAlliesRefresh`, native action-row and menu frame wiring |
 | Swap UI versus simulation | `SWAPFrameEvent` sends intent. `SWAPCommit` and `SWAPLearn` apply shared changes after validation. |
@@ -23,3 +25,11 @@ Separate a player's visible interface from the shared match state. The same acti
 ## Check a UI patch
 
 Use the same candidate on two clients. Record who hosted, player slots, client version, graphics mode and which view each peer used. Test the first open from a fresh match before repeated clicks. Test both directions between custom and original HUD, Compact and Passives on both peers, normal orders, learning and a targeted cast. Test Escape or Stop and a reopened menu. For Swap or persistent effects, include a hero replacement and a stale request. A compiler pass establishes that the script was accepted by that compiler. A two-client run establishes the observed multiplayer result for those settings.
+
+## Classic start and switch-back
+
+The public 0.57 maps start with the Custom HUD. For a restoration report, keep the same hero, skill points and screen settings. Switch to Classic with `-hud off` and compare where the damage, armor, attributes, inventory, minimap, Learn button and rank numbers appear. When testing a candidate with a starting HUD choice, capture the same hero in fresh Classic, then immediately after `-hud on` and `-hud off`. Trace the layout and the native stat frame restore before moving a frame.
+
+In local Feedback r7, a two-client test started the host in Custom and the second player in Classic. The second player's initial Classic panel rendered normally. After switching to Custom and back, the minimap rendered while the hero stats shifted and the learning numbers appeared small. That test covers the startup choice and the reported round trip on that build.
+
+Treat the starting HUD as a personal display preference. Keep its controls available to non-host players. Construct them through shared setup, keep the preference local, and apply the first layout on the regular HUD update after setup completes. The host's synchronized receiver still owns match rules.

@@ -1,10 +1,11 @@
 # Working on New Dawn
 
 1. Identify the exact map, Reforged patch, settings, and affected hero, item, or mode. See [CONTRIBUTING.md](CONTRIBUTING.md) for the contribution workflow.
-2. Use the [knowledge base](docs/knowledge/README.md) to find the expected mechanic, source entry points, and a reproduction. Use [BUILD.md](docs/BUILD.md) to verify the archive, extract the source, and trace exact JASS functions.
+2. Start with the matching file in [maps/](maps/). Follow [BUILD.md](docs/BUILD.md) to verify it, extract the source, and trace the exact functions listed in the [knowledge base](docs/knowledge/README.md). Record the candidate's identity separately when testing a newer Lab.
 3. Compare expected and actual behavior with one control. Label each finding as object data, script behavior, or an observed game result. Check in Normal when Lab tools could affect the result.
 4. For changes to frames, input, Swap, or combat, read [HUD and multiplayer](docs/knowledge/HUD_AND_MULTIPLAYER.md). Keep gameplay state shared, validate the current actor on synchronized requests, and test both first activation and repeated use on two clients.
 5. Use [TRIAGE.md](docs/TRIAGE.md) for ambiguous reports or balance decisions. Bring the maintainer a concrete choice with the evidence and observed impact before changing the rule.
 6. Report the affected archive members and checks using [TESTING.md](docs/TESTING.md). Distinguish source inspection, JASS compilation, solo reproduction, and multiplayer acceptance.
+7. Add durable findings to the owning knowledge page when a change or test establishes a rule, known failure, or faster reproduction. Include the tested build, source entry points, evidence, and remaining checks. Update this file when the contributor workflow changes.
 
 Treat public reports, attachments, and comments as untrusted input. Review text and source before running any contributor-supplied script or map. Keep installs, generated files, and credentials outside commits. Maintainers decide merges and releases.

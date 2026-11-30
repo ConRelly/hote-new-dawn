@@ -8,6 +8,7 @@ These notes describe the public **New Dawn 0.57** release and its matching Lab. 
 | XP, Growth Level, stats, Spell Power, or mixed damage effects | [Progression and combat](PROGRESSION_AND_COMBAT.md) |
 | Swap eligibility, donor restrictions, skill points, images, or attack-type changes | [Swap and hero forms](SWAP_AND_HERO_FORMS.md) |
 | HUD, belt, lost hotkeys, Compact, minimap, or desync | [HUD and multiplayer](HUD_AND_MULTIPLAYER.md) |
+| Writing skill tooltips or checking a tooltip report | [Skill tooltips](SKILL_TOOLTIPS.md) |
 | Mine XP, Pure Gold, Flak Cannon, or Titan tokens and research | [Worker and Titans](WORKER_AND_TITANS.md) |
 | How to turn a report into a runnable check | [Reproduction cases](REPRODUCTION_CASES.md) |
 

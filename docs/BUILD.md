@@ -8,20 +8,21 @@ You can build a test candidate from either release archive using a local copy. T
 - [mpqcli v0.13.0](https://github.com/thegraydot/mpqcli/releases/tag/v0.13.0) for reading and updating the Warcraft III MPQ container.
 - [pjass release 2026-06-15](https://github.com/lep/pjass/releases/tag/release-2026-06-15) to check JASS with `common.j` and `Blizzard.j` from the target modern client or an appropriate [JASS API reference](https://github.com/lep/jassdoc). Use the exact installed-client libraries for the strongest compiler check and record their version. Keep those files local.
 
-The examples use Windows PowerShell from the repository root. Save the release assets in `downloads`, and set the tool and library variables to your paths.
+The examples use Windows PowerShell from the repository root. The matching release assets are in [`maps/`](../maps/). Set the tool and library variables to your paths.
 
 ```powershell
 $mpq = 'C:\Tools\mpqcli.exe'
 $pjass = 'C:\Tools\pjass.exe'
 $common = 'C:\LocalJass\common.j'
 $blizzard = 'C:\LocalJass\Blizzard.j'
-$base = 'downloads\HOTE.New.Dawn.0.57.w3x'
+$base = 'maps\HOTE.New.Dawn.0.57.w3x'
 
+python tools/mapdev.py verify normal $base
 python tools/mapdev.py inspect normal $base work/normal --mpqcli $mpq
 python -m unittest discover -s tests -v
 ```
 
-For the Lab, use the `lab` profile and `downloads\HOTE.New.Dawn.0.57.Lab.w3x` with a fresh extraction folder. Use `verify` instead of `inspect` to check only the input map’s SHA-256.
+For the Lab, use the `lab` profile and `maps\HOTE.New.Dawn.0.57.Lab.w3x` with a fresh extraction folder. The `verify` command checks the input map’s SHA-256 without requiring mpqcli.
 
 ## Read the source
 
