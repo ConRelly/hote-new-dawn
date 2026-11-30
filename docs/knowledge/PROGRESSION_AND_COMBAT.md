@@ -31,3 +31,9 @@ For an ambiguous damage report, show which inputs are proven from the packed scr
 ## Balance reference
 
 For damage, recovery, or utility tuning, compare with the strongest ten or so heroes at the relevant match stage. Use the builds and synergies that make those heroes effective as references for a new skill's own role. Test healing formulas on realistic missing-HP and Spell Power values. When both terms are meant to reward the build, give each a clear contribution. Tie a proposed cap to a specific balance problem seen in play.
+
+For an Intelligence hero, start with about 1,000 Spell Power early, 3,000–5,000 for a strong midgame build, and 5,000–20,000 late. Above 20,000 is exceptional and requires a demanding build on one of only a few heroes.
+
+Compare damage against targets with 1 million, 10 million and 50 million HP. Use 5–10% of current HP as a reference and compare actual payoff in 15- and 30-second windows. Record interrupted combos, target health at impact, area and secondary effects. Distinguish current-HP damage from maximum-HP damage when the target is already wounded.
+
+Ultimates can deliver roughly 3–10 times a regular skill's payoff in a comparable role. A hard-to-maximize flat hit below about 150,000 even at its ceiling is generally weak on a cooldown of 10 seconds or longer. Use these as balance references alongside how often the skill connects and what else it does.
