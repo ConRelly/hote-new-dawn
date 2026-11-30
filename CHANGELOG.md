@@ -6,7 +6,6 @@
 
 - **Choose your starting HUD.** Every player can pick Custom or Classic in the setup panel. Custom is selected by default. Use `-hud on` or `-hud off` to switch during the match.
 - **Classic HUD restoration.** Switching from Custom restores the stock minimap, inventory, and hero details. On the first switch with your hero selected, damage, armor, and attributes line up automatically. The Swap button appears above the Classic command card when Swap Ability is enabled.
-- **Custom skill bar.** Full and Learn use the intended smaller icons and spacing. The blue cooldown fill fits the buttons, and skill ranks and the red **+** count remain readable when switching HUDs.
 - **Hero Ability Book.** Hovering over a skill card no longer makes the mouse pointer flicker.
 - **Compact and Belt.** Hidden buttons stay off screen to reduce stray cooldown squares. Repeated Compact shared-order and Belt action warnings are limited to once every 8 seconds per warning. The passive-item message is limited to once every 2.5 seconds.
 
