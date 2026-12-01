@@ -96,6 +96,8 @@ The scoreboard still initializes on its one-second timer for existing script con
 
 ### Legacy Assassin Execute
 
-Port Test 13 restores the active Growth Level multiplier through 200 native Critical Strike records, one per hero level. Each record has four ranks. Execute selects its record at cast using the current hero level, then sets the learned rank. At hero level 60, Growth Level 165 gives rank-four Execute a 175× multiplier. The packed check covered all ranks and levels, cast lifecycle, and the 1.28.5 compiler. Native startup and the critical hit remain to be tested. The separate 2% passive critical is still open.
+Port Test 13 restores the active Growth Level multiplier through native Critical Strike records, with one record per hero level and four ranks in each. The 1.28.5 player confirmed the active scaling and the Move Spawns tooltip in Test 13.
+
+Port Test 14 combines the rank-four **2% passive crit** and equipped item armor for **Entomb**. The passive uses `10 + Growth Level` and refreshes through the existing skill bookkeeping. Entomb adds native equipped item armor to the Agility contribution when it calculates the upfront heal. Temporary armor buffs and debuffs are outside the calculation. The archive comparison, 1.28.5 compiler and packed handler replay all passed. Native startup and the two new effects are still open. Group changes that pass those checks into one native test build.
 
 Use the Reforged release as the reference for each retained skill. Compare roster entries, then check the runtime effects of any adapter. The roster comparison found the same learned skill lists and one recruitment removal, Heavy Weapons Specialist. Known compromises still cover Lycan's brief native protection from area debuffs, Entomb's armor input, and differences in how the Illidan damage and Swordman weapon adapters read the hit. Record what works and the specific difference before claiming gameplay parity.
