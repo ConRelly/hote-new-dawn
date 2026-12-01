@@ -16,11 +16,11 @@ Use the public Normal map to repeat reported gameplay defects with ordinary prog
 
 ## Legacy training dummy
 
-In a solo Legacy Port Test 15 match, start the match and choose a hero. Type `-dummy` or `-lab dummy` to open the settings dialog. Press a stat button to cycle HP, armor, armor type, or regeneration, then choose **Spawn / replace**. The default target has 10 million HP, zero armor, Hero armor type, and zero regeneration.
+In a solo Legacy Port Test 17 match, start the match and choose a hero. Type `-dummy` or `-lab dummy` to open the settings dialog. Press a stat button to cycle HP, armor, armor type, or regeneration, then choose **Spawn / replace**. The default presets are 10 million HP, zero armor, Hero armor type, and zero regeneration. The spawn message shows the actual HP.
 
-`-dummy stats` shows weapon hit count, last damage, and largest damage from your hero. For Assassin's passive, learn rank-four Execute and use ordinary attacks with the active skill idle. The largest hit helps find a candidate crit, and the red native number helps identify it. Use **Refill HP and clear hit stats** to start a new sample. The dummy casts no spells and makes no attacks. Its first native check is pending.
+`-dummy stats` shows weapon hit count, last damage, and largest damage from your hero. For Assassin's passive, learn rank-four Execute and use ordinary attacks with the active skill idle. The largest hit helps find a candidate crit, and the red native number helps identify it. Use **Refill HP and clear hit stats** to start a new sample. The dummy casts no spells and makes no attacks. Test 17's first in-game spawn check is pending.
 
-In the solo Test 16 diagnostic, `-execute` reports whether the passive is attached and whether it has the temporary 50% test chance. The command reports the configured ability rank. Use actual damage and the red critical number to check the proc.
+In the solo diagnostic, `-execute` reports whether the passive is attached, its 2% chance and its current multiplier. Observing the crit is optional for checking dummy placement.
 
 ## Checks for a patch
 
