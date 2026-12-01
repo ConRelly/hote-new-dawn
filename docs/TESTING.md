@@ -14,6 +14,12 @@ Open the Lab map in a local custom game. Type `-lab help` in chat for the instal
 
 Use the public Normal map to repeat reported gameplay defects with ordinary progression. In either build, `-perf` starts optional local recording and typing it again saves and stops it. Records are written to the invoking player’s local Warcraft III `CustomMapData` folder. Review any replay, log, or screenshot before attaching it to a public issue.
 
+## Legacy training dummy
+
+In a solo Legacy Port Test 15 match, start the match and choose a hero. Type `-dummy` or `-lab dummy` to open the settings dialog. Press a stat button to cycle HP, armor, armor type, or regeneration, then choose **Spawn / replace**. The default target has 10 million HP, zero armor, Hero armor type, and zero regeneration.
+
+`-dummy stats` shows weapon hit count, last damage, and largest damage from your hero. For Assassin's passive, learn rank-four Execute and use ordinary attacks with the active skill idle. The largest hit helps find a candidate crit, and the red native number helps identify it. Use **Refill HP and clear hit stats** to start a new sample. The dummy casts no spells and makes no attacks. Its first native check is pending.
+
 ## Checks for a patch
 
 See the [reproduction cases](knowledge/REPRODUCTION_CASES.md) for starter checks tied to the public maps.
