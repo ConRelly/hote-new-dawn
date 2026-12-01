@@ -20,6 +20,8 @@ In a solo Legacy Port Test 15 match, start the match and choose a hero. Type `-d
 
 `-dummy stats` shows weapon hit count, last damage, and largest damage from your hero. For Assassin's passive, learn rank-four Execute and use ordinary attacks with the active skill idle. The largest hit helps find a candidate crit, and the red native number helps identify it. Use **Refill HP and clear hit stats** to start a new sample. The dummy casts no spells and makes no attacks. Its first native check is pending.
 
+In the solo Test 16 diagnostic, `-execute` reports whether the passive is attached and whether it has the temporary 50% test chance. The command reports the configured ability rank. Use actual damage and the red critical number to check the proc.
+
 ## Checks for a patch
 
 See the [reproduction cases](knowledge/REPRODUCTION_CASES.md) for starter checks tied to the public maps.
