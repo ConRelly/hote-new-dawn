@@ -2,6 +2,11 @@
 
 - **Blademaster — Rush and Slash.** Adds one slash for every full 500 Spell Power at cast, on top of the rank-based slash count.
 - **Creep souls.** The Move Spawns hint appears on each player's first relocation unlock of the match. Later unlocks still update the relocation counts.
+- **Priest — Holy Light.** At rank nine, heals for 5,000 HP plus 8% of the target's missing HP plus 1.5× Spell Power.
+- **Medivh and Ancient Wizzard — Blaze and Interfici.** Both spells scale with Spell Power. Blaze also scales with Growth Level and reaches 20× Spell Power plus 1,000× Growth Level, on top of its flat damage at rank nine.
+- **Medivh and Ancient Wizzard — Alpha Lightning.** Damage grows on each jump. At rank nine, the first hit adds 5× Spell Power and the 16th adds 80×. Updated tooltips show first and late hits.
+- **Medivh and Ancient Wizzard — Final Wisdom.** Combo hits scale with current Spell Power and the sum of participating spell ranks. The finisher rolls a 1× to 5× multiplier and adds a separate hit for 9% of the target's maximum HP. The temporary Intelligence grant remains.
+- **Heavy Weapons Specialist.** All four forms use the stock Marine model and portrait in Reforged Classic graphics. The custom model is used in HD.
 
 # HOTE: New Dawn 0.57b
 

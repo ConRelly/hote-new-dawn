@@ -109,3 +109,7 @@ Test 18 keeps all 510 learnable ability IDs in the object lists and matches all 
 ### Legacy Worker and Titans
 
 The packed checks cover Warchief, Nature and Glacial training, token earnings and auto-spend, ability purchase, and rank restoration on retraining. Legacy applies its HP, armor and damage upgrades through native stat bonuses. It applies regeneration upgrades every quarter second. Use `-titan 1`, `-titan 2` and `-titan 3` to select the corresponding Titan and read token totals. The enhancement book uses static descriptions. A dedicated in-game Worker test was deferred after the packed checks passed.
+
+### Shared balance previews
+
+Reforged Feedback r3 and Legacy Port Test 19 share the [unreleased](../CHANGELOG.md#unreleased) Holy Light and Medivh formulas. Alpha Lightning keeps the original cast order and ranked target limits. The script reads Spell Power at cast and tracks each cast's targets independently. Check a lone target for the first hit, then a cluster for later hits. Compare the rank-nine values with the tooltip. For the Specialist fallback in Reforged, check Classic and HD separately, including the portrait and an attack-type change. Archive and compiler checks passed. Client and multiplayer checks remain open for these candidates.
