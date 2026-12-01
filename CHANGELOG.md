@@ -1,3 +1,8 @@
+# Unreleased
+
+- **Blademaster — Rush and Slash.** Adds one slash for every full 500 Spell Power at cast, on top of the rank-based slash count.
+- **Creep souls.** The Move Spawns hint appears on each player's first relocation unlock of the match. Later unlocks still update the relocation counts.
+
 # HOTE: New Dawn 0.57b
 
 0.57b is a maintenance release for Warcraft III: Reforged. These changes apply to the regular map and the Lab.
