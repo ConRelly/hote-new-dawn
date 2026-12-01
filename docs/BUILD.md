@@ -82,8 +82,12 @@ If Create works and the loading screen crashes, inspect the new dump before edit
 
 The resulting Legacy test build loaded on Frozen Throne 1.28.5. The tester changed match settings, started without the earlier freeze, and selected Illidan. They also observed boss trophies, Rain of Fire scaling with Spell Power, and Killer Instinct's Growth Level-based Spell Power bonus. Those observations cover one session and leave exact skill numbers, other heroes, multiplayer, and native startup on 1.29 to check.
 
-Legacy uses chat for Move Spawns. Type `-movespawns` while your hero is on the desired walkable ground. A successful move saves the position for `-movespawns saved`. Both commands act only on dead creeps whose relocation is unlocked and leave their respawn timers running.
-
 On the same Legacy build, the 1.28.5 tester confirmed that Lycan could cast Maul, observed Instinct dodge without visible damage, and confirmed that Blademaster's ultimate and Rush and Slash worked. The `Lycan (Chaos Attack)` banner matches the attack type of that form in both editions.
 
 The follow-up candidates share one Rush and Slash formula across editions. The cast snapshots Spell Power for hit damage and adds one hit per full 500 Spell Power. To verify the count in play, use a durable target at 499 and 500 Spell Power with the same skill rank, then check that control returns at the end of the chain. For the creep relocation hint, complete two unlocks per player on two clients and check that each sees one message and that both unlocks count. The follow-up candidates passed their compiler checks and still await these in-game checks.
+
+### Legacy Move Spawns panel
+
+Port Test 10 uses the stock JASS dialog API for clickable controls. Type `-spawns` after choosing a hero, then click **Move Here** to move unlocked dead creeps to the hero's current position. **Saved** appears after the first successful move and can reuse that position from elsewhere. The buttons refresh their counts when the panel opens. `-mc` and `-mcs` perform those actions directly. The longer `-movespawns` and `-movespawns saved` commands still work, and `-ms` still reports movement speed.
+
+Use separate dialogs and button handles for each player. Register the native dialog event on all clients and check the triggering player against the clicked dialog before using the shared relocation function. Port Test 10 passed the offline 1.28.5 compiler and a replay of those handlers with stubbed natives. A solo Turbo match can check both buttons with one kill per eligible creep. Multiplayer remains unverified.
