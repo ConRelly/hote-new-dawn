@@ -20,3 +20,4 @@ The original tools and documentation in this repository use the [MIT License](LI
 
 - **Classic HUD cooldown display.** The blue fill can be smaller than the skill icon. This is visual and the skill cooldown works normally.
 - **Custom Compact cooldown display.** A stray blue square can occasionally appear near the upper-right corner. If it gets in the way, include your camera zoom and what was on cooldown when reporting it.
+- **Heavy Weapons Specialist in Classic graphics.** The model can be invisible in Reforged's Classic graphics mode. A stock Marine fallback is planned.

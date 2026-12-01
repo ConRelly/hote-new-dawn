@@ -92,4 +92,8 @@ Port Test 11 opens the panel from the **Move Spawns** button on the second row o
 
 The Classic multiboard's expand and collapse button is built in. The 1.28.5 API exposes board visibility and minimization but no click callback for map actions. Test 11 uses a native command-card ability and validates the caster against the triggering player's current Horn. The underlying dialog has separate handles per player and the click handler validates the player before moving creeps.
 
-The scoreboard still initializes on its one-second timer for existing script consumers. Test 11 expands it after match setup. Test 11 passed the offline 1.28.5 compiler and the packed handler replay with stubbed natives. In a solo Turbo match, check that the board appears after setup, then try the Move Spawns panel with one kill per eligible creep. Client behavior and multiplayer remain unverified for this build.
+The scoreboard still initializes on its one-second timer for existing script consumers. The 1.28.5 player confirmed the board appears at startup in Test 11 and showed the Horn ability in the command card. The build passed the offline compiler and the packed handler replay with stubbed natives. Test 12 expands the Horn tooltip with the per-creep thresholds, shortcuts, count meanings and respawn rules. In a solo Turbo match, try both relocation actions with one kill per eligible creep. Multiplayer remains unverified.
+
+### Legacy Assassin Execute
+
+The port uses Darky 0.56c's active Execute with rank multipliers of 20×, 25×, 30× and 40×. The Reforged version's Growth Level modifier uses a live ability-field setter unavailable on 1.28.5. Legacy also omits Reforged's added passive critical strike. The earlier diagnosed startup problems involved JASS compilation and the Water Elemental ability cache.
