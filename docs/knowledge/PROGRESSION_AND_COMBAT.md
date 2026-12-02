@@ -13,7 +13,7 @@ Actual level gates learning and determines the game's level display and XP requi
 
 The cap is 200. The XP cost levels off at 60 and XP books grant 30% of one level's XP cost from 47, reaching 525,000 base XP at 60. Verify personal XP modifiers and item rewards separately from the raw book amount.
 
-Legacy's `-growth` report is read-only. `LGLegacyGrowth` displays actual level, Growth Level, XP, and the next level's multiplier to the requesting player. Public Legacy 0.58 disabled its registration along with `LGLegacyTestInit`. The local Legacy 0.58 Feedback r1 build registers the report separately and keeps the level setter and combat test tools inactive.
+Legacy's `-growth` report is read-only. `LGLegacyGrowth` displays actual level, Growth Level, XP, and the next level's multiplier to the requesting player. Public Legacy 0.58 disabled its registration along with `LGLegacyTestInit`. Legacy 0.58a registers the report through `LGLegacyGrowthInit` for regular matches.
 
 The engine kill award and the map's additional death-XP awards are separate paths. `O5B` adds the legacy companion and level-threshold rewards with 1,100-range queries. It calls `WK440UnclaimedXP` only if those branches find no recipient. That fallback checks living allied main heroes, returns if one is within 1,300, and shares custom XP through `SP371AddXP`. The fallback's 1,300 check and the original 1,100 queries serve different purposes. Use a no-companion control and log the actual killer, recipient, distances, and victim level before changing XP behavior.
 

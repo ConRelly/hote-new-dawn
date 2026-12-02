@@ -1,3 +1,7 @@
+# HOTE: New Dawn Legacy 0.58a
+
+- Restores the `-growth` command in regular Legacy matches. After choosing a hero, type it to see actual level, Growth Level, total XP, and the next-level growth multiplier.
+
 # HOTE: New Dawn 0.58
 
 ## Match setup and HUD

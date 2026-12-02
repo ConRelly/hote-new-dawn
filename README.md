@@ -6,7 +6,7 @@ New Dawn continues Darky 0.56c as a custom map for Warcraft III. Choose the Refo
 | --- | --- |
 | [New Dawn 0.58](https://github.com/ConRelly/hote-new-dawn/releases/download/v0.58/HOTE.New.Dawn.0.58.w3x) | Regular Reforged matches |
 | [New Dawn 0.58 Lab](https://github.com/ConRelly/hote-new-dawn/releases/download/v0.58/HOTE.New.Dawn.0.58.Lab.w3x) | Reforged testing with Lab commands |
-| [New Dawn Legacy 0.58](https://github.com/ConRelly/hote-new-dawn/releases/download/v0.58/HOTE.New.Dawn.Legacy.0.58.w3x) | Older Frozen Throne clients. Playtested on 1.28.5. |
+| [New Dawn Legacy 0.58a](https://github.com/ConRelly/hote-new-dawn/releases/download/v0.58a-legacy/HOTE.New.Dawn.Legacy.0.58a.w3x) | Regular matches on older Frozen Throne clients, including 1.28.5 |
 
 Download a map above or find all three in [`maps/`](maps/) when you clone or download the repository. Put the `.w3x` in your Warcraft III `Maps/Custom` folder, usually under Documents, then host it through Custom Games. Use the same map file and a compatible client on all peers. [Release history](https://github.com/ConRelly/hote-new-dawn/releases) · [Changelog](CHANGELOG.md) · [Lab guide](docs/TESTING.md)
 
