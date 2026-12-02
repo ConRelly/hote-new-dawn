@@ -23,6 +23,8 @@ Hades and Omega use `A121`, an `AHbh` ability with `DataA1=50` and `DataE1=1` fo
 
 `NDABApplyLife` targets 1.5× effective max HP above level 90. In a paired Reforged playtest on double Hell, level-99 Guardian of Tides showed **4.62M HP with Abyss Off** and **4.84M with Abyss On**. The increase was 220K, half his 440K configured HP. Applying the intended factor to the effective 4.62M would yield 6.93M. This is a useful control for the 0.58-era scaling discrepancy. The separate 63M Laika reading with double Hell + Abyss still needs a paired check.
 
+In the 0.58 script, `NDLoad_Task1` starts `P5E`. That trigger has two 12-second waits before it applies the selected difficulties. The rest of the staged loader advances while it sleeps, so `NDLoad_Finish` can start the Abyss rescan before the handicap and boss research take effect. This explains the base-HP increase on initially placed neutrals. When testing a startup fix, wait for the difficulty messages and the Abyss announcement, then check the same two units with matching settings.
+
 For new bosses, these encounters give examples of pressure through accuracy, countercasts, timed defenses, health thresholds, and direct life loss. Test each mechanism on its own. If an effect can kill through a missed weapon hit, give players a separate cue for the effect.
 
 Trace `IDA`, `IFA`, `ZOA`, `XTX`, `HPC`, `PZE`, `P1E` and `NDABApplyLife` in the matching map. Cross-check `war3map.w3u`, `war3mapMisc.txt`, `Units/AbilityData.slk` and `Units/UpgradeData.slk`. [Build guide](../BUILD.md) · [Map checksums](../../maps/)
