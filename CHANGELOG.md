@@ -1,19 +1,11 @@
-# HOTE: New Dawn 0.58b
-
-## Fixes
-
-- **Delayed match crash.** Disables the two inherited delayed awards that spawned a Swordsman and handed it a Tome of Experience. The fix is included in Reforged, Reforged Lab, and Legacy.
-
-# HOTE: New Dawn Legacy 0.58a
-
-- Restores the `-growth` command in regular Legacy matches. After choosing a hero, type it to see actual level, Growth Level, total XP, and the next-level growth multiplier.
-
 # HOTE: New Dawn 0.58
 
 ## Fixes
 
 - **Reforged Custom HUD inventory.** Equipped-item icons display again. In 0.57b, the icons could be blank while their Ready or Passive labels still appeared.
-- **Reforged Custom Full skill bar.** Groups skills displaced into spare skill slots ahead of the standard orders. The reserved Learn slot can still put a displaced bonus skill after the orders.
+- **Reforged Custom Full skill bar.** Hero, bonus, and swapped skills are grouped on the left. Move, Stop, Attack, Patrol, and Hold Position are grouped on the right, including after the hero maxes their native skills.
+- **Reforged Learn menu.** Skill buttons keep their positions when you learn a skill for the first time. You can spend several saved points without the neighboring skills shifting. The cancel button can still move.
+- **Delayed match crash.** Disables the two inherited delayed awards that spawned a Swordsman and handed it a Tome of Experience in Reforged and Legacy.
 - **Heavy Weapons Specialist.** All four forms now display the stock Marine model and portrait in Reforged Classic graphics. HD uses the custom model.
 - **Creep souls.** The Move Spawns hint appears on each player's first relocation unlock of the match. Later unlocks still update the relocation counts.
 - **Command guide.** The in-game guide removes obsolete startup shortcuts for pace, difficulty, EZ gold, and lane layout. Select these settings in Match Setup.
@@ -35,6 +27,7 @@
 ## Legacy edition
 
 - The Legacy map uses the original Warcraft III interface with a native Match Setup dialog. It includes Abyss, Growth Levels, Lycan with the Dire Wolf model, and the ported hero balance changes. Assassin's Execute scales with Growth Level and has a 2% passive crit at rank four.
+- Type `-growth` after choosing a hero to see actual level, Growth Level, total XP, and the next-level growth multiplier.
 - Use Move Spawns on the Horn of Cenarius Pedestal or type `-mc` to move spawns to your hero and `-mcs` to use your saved spot.
 - The Custom HUD, Swap Ability, and Heavy Weapons Specialist are Reforged features. The Legacy gameplay port was playtested on Frozen Throne 1.28.5.
 
