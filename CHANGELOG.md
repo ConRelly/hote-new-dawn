@@ -1,3 +1,9 @@
+# HOTE: New Dawn 0.58b
+
+## Fixes
+
+- **Delayed match crash.** Disables the two inherited delayed awards that spawned a Swordsman and handed it a Tome of Experience. The fix is included in Reforged, Reforged Lab, and Legacy.
+
 # HOTE: New Dawn Legacy 0.58a
 
 - Restores the `-growth` command in regular Legacy matches. After choosing a hero, type it to see actual level, Growth Level, total XP, and the next-level growth multiplier.

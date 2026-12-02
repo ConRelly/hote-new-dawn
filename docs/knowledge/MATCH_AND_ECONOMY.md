@@ -16,6 +16,8 @@ The matching map path starts at `N7C` and `A8C`. Their delayed callbacks, `Z0B` 
 
 All four timer functions match between the protected Darky 0.56c reference and the deprotected build input labelled 0.56b. Both original scripts call `N7C` from `main`. The original scoreboard title, `Darky 0.56c`, has 11 characters, and the title check requires more than 12. New Dawn's 0.58 title has 13. The gold check reads `Player(2)` after 24 seconds and requires at least 15,000 gold. The original base grant is 1,980 gold, with another 1,980 in QuickMode. New Dawn's EZ setup can cross the threshold. Which timer fired in each crash and the original author's reason for adding them remain unknown.
 
+Public 0.58b carries the r2 fix in Reforged Normal, Reforged Lab, and Legacy. The earlier Legacy release contained the same callbacks. The crash reports and the successful r2 playtest were from Reforged.
+
 ## What Hell changes
 
 Both selectors can affect a boss. General applies first in `P5E`, then Boss. The shared encounter scripts can use either setting alongside those two startup packages.
