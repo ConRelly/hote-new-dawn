@@ -44,3 +44,9 @@ In r10 and r11, reselecting the same hero after returning to Classic restored th
 Native buttons in Classic and Custom Full share the map's smaller cooldown model. Compact draws its own cooldown fill while its unused native command buttons are parked and hidden. A stray square elsewhere on screen is a separate symptom from the small fill on a Classic icon. Verify both paths before changing shared cooldown art or wrapper geometry. [Known issues](../../README.md#known-issues)
 
 Treat the starting HUD as a personal display preference. Keep its controls available to non-host players. Construct them through shared setup, keep the preference local, and apply the first layout on the regular HUD update after setup completes. The host's synchronized receiver still owns match rules.
+
+## Equipped item icons
+
+In public 0.57b, the Custom HUD can show Ready and Passive under blank Equipped slots while items still work. Those labels have their own painter. Inspect `NUI_Preflight` and `NUI_Layout` for the native `SimpleInventoryBar` and its enclosing info panel. Keep that subtree intact and move its root when the Custom layout needs it. Restore the original parent on return to Classic. [Native inventory frame example](https://www.hiveworkshop.com/threads/ui-originframes.316034/)
+
+The separate **0.57b Feedback r7** preview was tested in Reforged. The tester confirmed the equipped icons, the switch to Classic, and the return to Custom. When editing this path, test a populated Equipped tray, Tab to Belt and back, and the same hero through the Classic round trip. Two-client acceptance for that specific preview remains pending.
