@@ -113,3 +113,9 @@ The packed checks cover Warchief, Nature and Glacial training, token earnings an
 ### Shared balance previews
 
 Reforged Feedback r3 and Legacy Port Test 19 share the [unreleased](../CHANGELOG.md#unreleased) Holy Light and Medivh formulas. Alpha Lightning keeps the original cast order and ranked target limits. The script reads Spell Power at cast and tracks each cast's targets independently. Archive and compiler checks passed. The Reforged tester confirmed Medivh's revised kit and the Specialist stock model and portrait in Classic graphics. Legacy Test 19's new spell behavior, the Reforged HD model route and multiplayer still need client checks.
+
+The Reforged tester specifically confirmed the rising damage per Alpha Lightning jump and completed all four casts of Final Wisdom.
+
+### EZ gold previews
+
+Reforged Feedback r5 and Legacy Port Test 21 put all extra starting gold in the six-level EZ selector. On Hell/Hell, use level 0 for 1,980 Classic or 3,960 Turbo, level 1 for 10,000 in either pace, and level 5 for 52,000 Classic or 56,356 Turbo. Both Hell settings award Wind Boots I at any EZ level. In Legacy setup, the host can choose **Chat commands** and type `-ezmod` to set the maximum or `-setup` to return to the dialog. Packed checks covered all 192 settings per build and the host-only controls. The setup menu and actual payout still need a native smoke check.
