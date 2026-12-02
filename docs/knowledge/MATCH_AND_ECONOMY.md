@@ -14,6 +14,8 @@ Two Reforged 1.36.1.21015 crash replays ended at 9:32 in Feedback r8 Lab and 24:
 
 The matching map path starts at `N7C` and `A8C`. Their delayed callbacks, `Z0B` and `E6C`, create that specific non-hero and give it the tome. One delay is gated on the scoreboard title length and the other on early player gold. For a regression check, trace both callbacks in the packed script and check that ordinary hero XP and legitimate tome use still work. The Feedback r2 Lab removes the two delayed awards. Its engine verification is pending.
 
+All four timer functions match between the protected Darky 0.56c reference and the deprotected build input labelled 0.56b. Both original scripts call `N7C` from `main`. The original scoreboard title, `Darky 0.56c`, has 11 characters, and the title check requires more than 12. New Dawn's 0.58 title has 13. The gold check reads `Player(2)` after 24 seconds and requires at least 15,000 gold. The original base grant is 1,980 gold, with another 1,980 in QuickMode. New Dawn's EZ setup can cross the threshold. Which timer fired in each crash and the original author's reason for adding them remain unknown.
+
 ## What Hell changes
 
 Both selectors can affect a boss. General applies first in `P5E`, then Boss. The shared encounter scripts can use either setting alongside those two startup packages.
