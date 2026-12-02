@@ -21,7 +21,7 @@ Hades and Omega use `A121`, an `AHbh` ability with `DataA1=50` and `DataE1=1` fo
 
 `PZE` sets the Dark Force and Neutral Hostile HP handicap to 300% on General Hell. `P1E` grants those owners `R042` on Boss Hell, including +250% HP research for unit types that list it. Dark Force lane encounters with Death, Michael, Laika, Psychic Sheep and Gold Bahamut meet both conditions. Troll Mage, Vampire Lord and regular Bahamut get their owner's General Hell handicap and have no `R042` HP bonus. Boss difficulty can still change individual encounter scripts.
 
-`NDABApplyLife` targets 1.5× effective max HP above level 90. Read max HP on the actual spawn in each setup. For example, one double-Hell + Abyss playtest showed Laika at 63M HP, which matches applying the two Hell modifiers to 6M. The runtime contribution of the Abyss layer in that run remains open.
+`NDABApplyLife` targets 1.5× effective max HP above level 90. In a paired Reforged playtest on double Hell, level-99 Guardian of Tides showed **4.62M HP with Abyss Off** and **4.84M with Abyss On**. The increase was 220K, half his 440K configured HP. Applying the intended factor to the effective 4.62M would yield 6.93M. This is a useful control for the 0.58-era scaling discrepancy. The separate 63M Laika reading with double Hell + Abyss still needs a paired check.
 
 For new bosses, these encounters give examples of pressure through accuracy, countercasts, timed defenses, health thresholds, and direct life loss. Test each mechanism on its own. If an effect can kill through a missed weapon hit, give players a separate cue for the effect.
 
