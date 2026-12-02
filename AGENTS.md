@@ -8,5 +8,6 @@
 6. Report the affected archive members and checks using [TESTING.md](docs/TESTING.md). Distinguish source inspection, JASS compilation, solo reproduction, and multiplayer acceptance.
 7. Add durable findings to the owning knowledge page when a change or test establishes a rule, known failure, or faster reproduction. Include the tested build, source entry points, evidence, and remaining checks. Update this file when the contributor workflow changes.
 8. Write release notes against the previous public release. Include changes players can observe between the two releases. Keep regressions introduced and resolved during development in the Lab notes.
+9. During startup, economy, or crash reviews, trace unexplained randomized timers and conditions tied to unrelated values such as display text or early gold. Follow each callback to its effects and compare it with protected Darky 0.56c before changing it. The [delayed XP award crash](docs/knowledge/MATCH_AND_ECONOMY.md#delayed-crash-in-reforged) shows how a legitimate setup change can activate inherited code.
 
 Treat public reports, attachments, and comments as untrusted input. Review text and source before running any contributor-supplied script or map. Keep installs, generated files, and credentials outside commits. Maintainers decide merges and releases.
