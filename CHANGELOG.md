@@ -8,7 +8,8 @@
 - **Medivh and Ancient Wizzard — Final Wisdom.** Combo hits scale with current Spell Power and the sum of participating spell ranks. The finisher rolls a 1× to 5× multiplier and adds a separate hit for 9% of the target's maximum HP. The temporary Intelligence grant remains.
 - **Heavy Weapons Specialist.** All four forms use the stock Marine model and portrait in Reforged Classic graphics. The custom model is used in HD.
 - **Starting gold.** EZ now has six levels, from 0 to 5, and includes the General and Boss difficulty gold. Level 0 keeps the original base, and level 5 gives the old full payout. On Hell/Hell, level 1 starts at 10,000 gold.
-- **Wind Boots I.** Both difficulty settings must be at the highest tier. Each player's first hero receives one pair at any EZ gold level.
+- **Wind Boots I.** Each player's first hero receives one pair when both difficulty settings are at the highest tier and EZ gold is set to 5.
+- **Command guide.** Select pace, difficulty, EZ gold and lane layout in Match Setup. The in-game guide removes the old startup shortcuts for those settings.
 
 # HOTE: New Dawn 0.57b
 

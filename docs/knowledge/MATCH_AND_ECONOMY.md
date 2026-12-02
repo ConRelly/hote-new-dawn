@@ -8,9 +8,17 @@ Start with `NDSetup_ChooseHost`, `NDSetup_HostLeft`, `NDSetup_Start`, and `NDLoa
 
 `QPN` sets Turbo, adds its base starting gold, and requests 200% XP. `NDTempo_Interval` divides the passed wave or scheduled boss interval by 1.5 in Turbo. Follow its callers to check a specific timer. Revival and ordinary creep respawns keep their Classic timing. Check the award path before adding a multiplier to a custom XP or item reward.
 
+## What Hell changes
+
+Both selectors can affect a boss. General applies first in `P5E`, then Boss. The shared encounter scripts can use either setting alongside those two startup packages.
+
+- **General Hell** configures 300% HP for the Dark Force and Neutral Hostile, and 280% for the NPC Empire. The area-wide auras add 50% attack damage for the Dark Force, 100% for Neutral Hostile, and 100% attack speed for both. The old startup banner understates the Dark Force speed aura. The Empire supplies a +70% attack damage aura for eligible structures.
+- **Boss Hell** applies research `R042` to eligible Dark Force and Neutral Hostile types. It configures +250% HP and +150% attack speed. Its upgrade list includes bosses, Satyrs and dragon or Hydra hatchlings. Check unit ownership and its upgrade list before predicting the effect.
+- **Either Hell setting** also requests rank-three neutral research and activates some boss-specific Hell stats and spells. Inspect the encounter routine before combining the effects. The configured attack speed and HP bonuses describe layers of the map's rules. Actual totals depend on the unit and engine.
+
 ## Starting gold and travel
 
-Sum the General and Boss tiers above Normal and add 5,000 gold per tier. EZ also adds 20% of its own starting base per tier. `ND397RewardText` calculates the displayed amount. `ND397Boots` handles the one-time Wind Boots I award when both settings are Hard or higher.
+In released 0.57b, sum the General and Boss tiers above Normal and add 5,000 gold per tier. EZ also adds 20% of its own starting base per tier. `ND397RewardText` calculates the displayed amount. `ND397Boots` handles the one-time Wind Boots I award when both settings are Hard or higher.
 
 | Settings | Classic | Turbo |
 | --- | ---: | ---: |
@@ -19,6 +27,8 @@ Sum the General and Boss tiers above Normal and add 5,000 gold per tier. EZ also
 | Normal/Normal, EZ on | 10,000 | 11,980 |
 | Hard/Hard, EZ on | 24,000 | 26,772 |
 | Hell/Hell, EZ on | 52,000 | 56,356 |
+
+The [next previews](../BUILD.md#ez-gold-previews) include all difficulty gold in the EZ selector. They award Wind Boots I only at Hell/Hell with EZ 5.
 
 Turbo offers six free waypoints. `NDPortal_Hero`, `NDPortal_InRange`, and `NDPortal_Travel` trace the living owned hero, 350-range entry check, and destination change. Start by testing the same waypoint inside and outside range in Turbo, then verify the Classic control.
 
