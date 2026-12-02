@@ -6,6 +6,7 @@ These notes describe **New Dawn 0.57b** and its matching Lab, including expected
 | --- | --- |
 | Waves, the first boss, starting gold, missions, Creep Souls, Hunt, or cleanup | [Match and economy](MATCH_AND_ECONOMY.md) |
 | XP, Growth Level, stats, Spell Power, or mixed damage effects | [Progression and combat](PROGRESSION_AND_COMBAT.md) |
+| Late-boss stats, Divine armor, or never-miss attacks | [Late-boss reference](LATE_BOSSES.md) |
 | Swap eligibility, donor restrictions, skill points, images, or attack-type changes | [Swap and hero forms](SWAP_AND_HERO_FORMS.md) |
 | HUD, belt, lost hotkeys, Compact, minimap, or desync | [HUD and multiplayer](HUD_AND_MULTIPLAYER.md) |
 | Writing skill tooltips or checking a tooltip report | [Skill tooltips](SKILL_TOOLTIPS.md) |

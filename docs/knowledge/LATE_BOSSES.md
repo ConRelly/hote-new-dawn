@@ -1,0 +1,26 @@
+# Late-boss reference
+
+Source review of the public New Dawn 0.58 Reforged Normal and Lab maps. The table gives configured base stats. Difficulty, scripted effects, and native combat change the results in a match.
+
+| Boss | Level | Base HP | Armor | Signature pressure |
+| --- | ---: | ---: | --- | --- |
+| Hades (`u00R`) | 200 | 12M | Hero, 2,000 | 50% never-miss proc, 86% incoming spell reduction on the map's spell path, reactive Impale, and an attack-start life drain. |
+| Gold Bahamut (`n03N`) | 200 | 20M | Small, 2,500 | Seven-second Spell Shield and a configured 3% chance for a 900× critical. Below 15M current HP, its attack-start script can subtract its remaining HP from the target. |
+| Omega (`n039`) | 185 | 10M | Hero, 1,800 | Uses the same 50% accuracy ability as Hades, with a different ability kit and 60% spell reduction. |
+| Belphegor (`n042`) | 170 | 8M | Hero, 2,200 | Armor- and damage-reducing auras and a configured 300K bolt with a 15-second hero stun. |
+| Divine Dragon (`u00Y`) | 161 | 9.7M | Small, 2,500 | Inherits Small armor from its Frost Wyrm base record. Its breath critical has a never-miss flag on the proc, and it has 50% spell reduction. |
+| Laika (`h05W`) | 180 | 6M | Hero, 700 | Its attack-start drain uses the target's maximum HP and the difficulty divisor, plus flat and accumulating terms. |
+
+## What armor and accuracy change
+
+The Divine column of `war3mapMisc.txt` applies **100% Chaos** and **5%** for Normal, Pierce, Siege, Hero, Magic and Spells. For comparison, Small armor takes **60% Chaos** and **40% Spells** at that stage. Numeric armor, scripted spell reduction and direct life writes are separate. No reviewed live late boss uses Divine. The explicit Divine records are the `e015` spell dummy and the `hL06` Lab armor target.
+
+Hades and Omega use `A121`, an `AHbh` ability with `DataA1=50` and `DataE1=1` for chance and Never Miss. Hades's `Adtg` is True Sight. When Hades starts attacking at or below **9.9M current HP**, `IDA` subtracts **Hades's missing HP** from the target through a life write before the weapon result. Evasion still matters for the weapon hit. The attack-start drain can apply separately. Targeting Hades with a spell can draw an Impale response and, below 37% life, heal him for 1M.
+
+## Compare difficulty in game
+
+`PZE` sets the neutral HP handicap to 300% on General Hell. `P1E` grants `R042` on Boss Hell, including +250% HP research for listed boss types. `NDABApplyLife` targets 1.5× effective max HP above level 90. Read max HP on the actual spawn in each setup. For example, one double-Hell + Abyss playtest showed Laika at 63M HP, which matches applying the two Hell modifiers to 6M. The runtime contribution of the Abyss layer in that run remains open.
+
+For new bosses, these encounters give examples of pressure through accuracy, countercasts, timed defenses, health thresholds, and direct life loss. Test each mechanism on its own. If an effect can kill through a missed weapon hit, give players a separate cue for the effect.
+
+Trace `IDA`, `IFA`, `ZOA`, `XTX`, `HPC`, `PZE`, `P1E` and `NDABApplyLife` in the matching map. Cross-check `war3map.w3u`, `war3mapMisc.txt`, `Units/AbilityData.slk` and `Units/UpgradeData.slk`. [Build guide](../BUILD.md) · [Map checksums](../../maps/)
