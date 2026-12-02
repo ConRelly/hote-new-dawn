@@ -8,6 +8,12 @@ Start with `NDSetup_ChooseHost`, `NDSetup_HostLeft`, `NDSetup_Start`, and `NDLoa
 
 `QPN` sets Turbo, adds its base starting gold, and requests 200% XP. `NDTempo_Interval` divides the passed wave or scheduled boss interval by 1.5 in Turbo. Follow its callers to check a specific timer. Revival and ordinary creep respawns keep their Classic timing. Check the award path before adding a multiplier to a custom XP or item reward.
 
+## Delayed crash in Reforged
+
+Two Reforged 1.36.1.21015 crash replays ended at 9:32 in Feedback r8 Lab and 24:21 in public 0.58 Lab. The dumps show the same engine instruction failing, with the same Swordsman (`h08H`) and Tome of Experience (`texp`, ability `AIem`) data in the fault context. The first crash occurred before the first lane boss was due. Compare the replay clock and the dump before attributing a crash to the wave or boss visible in a screenshot.
+
+The matching map path starts at `N7C` and `A8C`. Their delayed callbacks, `Z0B` and `E6C`, create that specific non-hero and give it the tome. One delay is gated on the scoreboard title length and the other on early player gold. For a regression check, trace both callbacks in the packed script and check that ordinary hero XP and legitimate tome use still work. The Feedback r2 Lab removes the two delayed awards. Its engine verification is pending.
+
 ## What Hell changes
 
 Both selectors can affect a boss. General applies first in `P5E`, then Boss. The shared encounter scripts can use either setting alongside those two startup packages.
