@@ -32,6 +32,8 @@ Abyss is a host option in 0.58 and defaults to Off. It multiplies effective max 
 
 `NDABInit` activates the mode after the difficulty setup. Dark Force bosses are identified by their spawn route, so the same unit type can appear in an ordinary wave without the multiplier. Hostile neutral spawns use `NDABEnter`. `NDABApplyLife` measures effective max HP after the existing scaling. `L7N` calls `NDABAttack` along its landed weapon path. Compare the same unit in the same difficulty settings with Abyss Off and On.
 
+Laika (`h05W`, level 180) has a separate life loss at attack start. `XUX` registers `XTX` on the attacked event. The Laika branch subtracts 400 plus the target's maximum HP divided by `GN[21]`, then another 11 times the running attack counter. The difficulty values for that divisor are 6, 5, 4, and 3. Hell/Hell writes 3 in both difficulty setup paths, for one third of max HP per attack start. The direct subtraction bypasses armor and sits outside `NDABAttack`. Abyss applies its level-180 1.5× factor to her eligible weapon damage. A player reported dying after two or three attacks from roughly 80% HP with over 4,000 armor on Hell/Hell/Abyss. The individual events were unrecorded.
+
 ## Starting gold and travel
 
 In 0.58, EZ level 0 gives 1,980 gold in Classic or 3,960 in Turbo. EZ level 1 gives 10,000 on Hell/Hell, and scales down for easier difficulty combinations. Levels 2–4 divide the remaining gap into equal steps, rounded down, and level 5 gives the former full payout. `ND397RewardText` calculates the displayed amount. `ND397Boots` awards Wind Boots I once on each player's first hero at Hell/Hell and EZ 5.
