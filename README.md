@@ -1,13 +1,14 @@
 # Hero of the Empire: New Dawn
 
-New Dawn continues Darky 0.56c as a custom map for Warcraft III: Reforged. Play the regular map or use the Lab to reproduce bugs and test heroes, items, and combat.
+New Dawn continues Darky 0.56c as a custom map for Warcraft III. Choose the Reforged map, its Lab for controlled testing, or the Legacy edition for older Frozen Throne clients.
 
 | Download | Use it for |
 | --- | --- |
-| [New Dawn 0.57b](https://github.com/ConRelly/hote-new-dawn/releases/download/v0.57b/HOTE.New.Dawn.0.57b.w3x) | Regular matches |
-| [New Dawn 0.57b Lab](https://github.com/ConRelly/hote-new-dawn/releases/download/v0.57b/HOTE.New.Dawn.0.57b.Lab.w3x) | Controlled testing with Lab commands |
+| [New Dawn 0.58](https://github.com/ConRelly/hote-new-dawn/releases/download/v0.58/HOTE.New.Dawn.0.58.w3x) | Regular Reforged matches |
+| [New Dawn 0.58 Lab](https://github.com/ConRelly/hote-new-dawn/releases/download/v0.58/HOTE.New.Dawn.0.58.Lab.w3x) | Reforged testing with Lab commands |
+| [New Dawn Legacy 0.58](https://github.com/ConRelly/hote-new-dawn/releases/download/v0.58/HOTE.New.Dawn.Legacy.0.58.w3x) | Older Frozen Throne clients. Playtested on 1.28.5. |
 
-Download either map above or find both in [`maps/`](maps/) when you clone or download the repository. Put the `.w3x` in your Warcraft III `Maps/Custom` folder, usually under Documents, then host it through Custom Games. Use the same map file on all clients. [Release history](https://github.com/ConRelly/hote-new-dawn/releases) · [Changelog](CHANGELOG.md) · [Lab guide](docs/TESTING.md)
+Download a map above or find all three in [`maps/`](maps/) when you clone or download the repository. Put the `.w3x` in your Warcraft III `Maps/Custom` folder, usually under Documents, then host it through Custom Games. Use the same map file and a compatible client on all peers. [Release history](https://github.com/ConRelly/hote-new-dawn/releases) · [Changelog](CHANGELOG.md) · [Lab guide](docs/TESTING.md)
 
 - [Report a bug or suggest a change](https://github.com/ConRelly/hote-new-dawn/issues/new/choose).
 - [Ask a question or discuss an idea](https://github.com/ConRelly/hote-new-dawn/discussions).
@@ -20,4 +21,3 @@ The original tools and documentation in this repository use the [MIT License](LI
 
 - **Classic HUD cooldown display.** The blue fill can be smaller than the skill icon. This is visual and the skill cooldown works normally.
 - **Custom Compact cooldown display.** A stray blue square can occasionally appear near the upper-right corner. If it gets in the way, include your camera zoom and what was on cooldown when reporting it.
-- **Heavy Weapons Specialist in Classic graphics.** The model can be invisible in Reforged's Classic graphics mode. A stock Marine fallback is planned.

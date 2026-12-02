@@ -2,7 +2,7 @@
 
 ## Setup and startup
 
-The setup host is the first active human in the playable roster. The panel controls Classic or Turbo, General and Boss difficulty, EZ gold, all lanes versus a single lane, team mission, and Swap Ability. On host departure before Start, authority transfers to the next eligible human. The selected settings are applied to shared simulation.
+The setup host is the first active human in the playable roster. Match Setup controls Classic or Turbo, General and Boss difficulty, Abyss, EZ gold, all lanes versus a single lane, and team mission. Reforged also offers Swap Ability. On host departure before Start, authority transfers to the next eligible human. The selected settings are applied to shared simulation.
 
 Start with `NDSetup_ChooseHost`, `NDSetup_HostLeft`, `NDSetup_Start`, and `NDLoad_Start`. The `NDLoad_` tasks apply the mode-dependent work. `YRX` initially disables the lane triggers, then `YFX` schedules `YDX` to enable the selected lanes. For a report of center-only waves and a first-boss timer stuck at zero, test both an immediate Start and a Start after holding setup open longer than 20 seconds. Record the lane selection and the first observed wave and boss countdown separately.
 
@@ -16,19 +16,15 @@ Both selectors can affect a boss. General applies first in `P5E`, then Boss. The
 - **Boss Hell** applies research `R042` to eligible Dark Force and Neutral Hostile types. It configures +250% HP and +150% attack speed. Its upgrade list includes bosses, Satyrs and dragon or Hydra hatchlings. Check unit ownership and its upgrade list before predicting the effect.
 - **Either Hell setting** also requests rank-three neutral research and activates some boss-specific Hell stats and spells. Inspect the encounter routine before combining the effects. The configured attack speed and HP bonuses describe layers of the map's rules. Actual totals depend on the unit and engine.
 
+## Abyss
+
+Abyss is a host option in 0.58 and defaults to Off. It multiplies effective max HP and landed weapon damage by 2 through encounter level 90 and by 1.5 from level 91. Ordinary lane creeps, towers, and attack speed follow the selected difficulties. The extra damage is applied on hit, and the native tooltip shows the weapon stat.
+
+`NDABInit` activates the mode after the difficulty setup. Dark Force bosses are identified by their spawn route, so the same unit type can appear in an ordinary wave without the multiplier. Hostile neutral spawns use `NDABEnter`. `NDABApplyLife` measures effective max HP after the existing scaling. `L7N` calls `NDABAttack` along its landed weapon path. Compare the same unit in the same difficulty settings with Abyss Off and On.
+
 ## Starting gold and travel
 
-In released 0.57b, sum the General and Boss tiers above Normal and add 5,000 gold per tier. EZ also adds 20% of its own starting base per tier. `ND397RewardText` calculates the displayed amount. `ND397Boots` handles the one-time Wind Boots I award when both settings are Hard or higher.
-
-| Settings | Classic | Turbo |
-| --- | ---: | ---: |
-| Normal/Normal, EZ off | 1,980 | 3,960 |
-| Hard/Hard, EZ off | 11,980 | 13,960 |
-| Normal/Normal, EZ on | 10,000 | 11,980 |
-| Hard/Hard, EZ on | 24,000 | 26,772 |
-| Hell/Hell, EZ on | 52,000 | 56,356 |
-
-The [next previews](../BUILD.md#ez-gold-previews) include all difficulty gold in the EZ selector. They award Wind Boots I only at Hell/Hell with EZ 5.
+In 0.58, EZ level 0 gives 1,980 gold in Classic or 3,960 in Turbo. EZ level 1 gives 10,000 on Hell/Hell, and scales down for easier difficulty combinations. Levels 2–4 divide the remaining gap into equal steps, rounded down, and level 5 gives the former full payout. `ND397RewardText` calculates the displayed amount. `ND397Boots` awards Wind Boots I once on each player's first hero at Hell/Hell and EZ 5.
 
 Turbo offers six free waypoints. `NDPortal_Hero`, `NDPortal_InRange`, and `NDPortal_Travel` trace the living owned hero, 350-range entry check, and destination change. Start by testing the same waypoint inside and outside range in Turbo, then verify the Classic control.
 

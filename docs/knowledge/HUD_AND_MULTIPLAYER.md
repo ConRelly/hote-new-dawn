@@ -50,3 +50,7 @@ Treat the starting HUD as a personal display preference. Keep its controls avail
 In public 0.57b, the Custom HUD can show Ready and Passive under blank Equipped slots while items still work. Those labels have their own painter. Inspect `NUI_Preflight` and `NUI_Layout` for the native `SimpleInventoryBar` and its enclosing info panel. Keep that subtree intact and move its root when the Custom layout needs it. Restore the original parent on return to Classic. [Native inventory frame example](https://www.hiveworkshop.com/threads/ui-originframes.316034/)
 
 The separate **0.57b Feedback r7** preview was tested in Reforged. The tester confirmed the equipped icons, the switch to Classic, and the return to Custom. When editing this path, test a populated Equipped tray, Tab to Belt and back, and the same hero through the Classic round trip. Two-client acceptance for that specific preview remains pending.
+
+## Displaced skill buttons
+
+Illidan's Vampiric Aura and Killer Instinct both request the native position `(1,2)`. Warcraft can move one to a free command slot. Bonus and swapped abilities can have the same kind of collision. In 0.58, `NTCachePlayer` records collisions and `NTLayout` groups the skill-side slots ahead of the stock orders in Custom Full. These functions only influence presentation. The native position assignment, hotkeys, Compact renderer, and Learn layout keep their existing paths. [Native slot collision reproduction](https://www.hiveworkshop.com/threads/how-to-prevent-abilities-from-overlapping-the-position-of-deleted-abilities.357291/)

@@ -1,4 +1,14 @@
-# Unreleased
+# HOTE: New Dawn 0.58
+
+## Match setup and HUD
+
+- **Abyss.** The host can enable Abyss with any combination of General and Boss difficulty. Eligible neutral enemies and boss encounters gain 2× max HP and weapon damage through encounter level 90, and 1.5× from level 91. Ordinary lane creeps, towers, and attack speed use their selected-difficulty values.
+- **Custom HUD.** Restores equipped-item icons and groups abilities displaced by a command-slot collision before the standard orders. This covers learned, swapped, and bonus abilities.
+- **Starting gold.** EZ now has six levels, from 0 to 5, and includes the General and Boss difficulty gold. Level 0 keeps the original base, and level 5 gives the old full payout. On Hell/Hell, level 1 starts at 10,000 gold.
+- **Wind Boots I.** Each player's first hero receives one pair when both difficulty settings are at Hell and EZ gold is set to 5.
+- **Command guide.** Select pace, difficulty, EZ gold and lane layout in Match Setup. The in-game guide removes the old startup shortcuts for those settings.
+
+## Heroes and gameplay
 
 - **Blademaster — Rush and Slash.** Adds one slash for every full 500 Spell Power at cast, on top of the rank-based slash count.
 - **Creep souls.** The Move Spawns hint appears on each player's first relocation unlock of the match. Later unlocks still update the relocation counts.
@@ -7,9 +17,14 @@
 - **Medivh and Ancient Wizzard — Alpha Lightning.** Damage grows on each jump. At rank nine, the first hit adds 5× Spell Power and the 16th adds 80×. Updated tooltips show first and late hits.
 - **Medivh and Ancient Wizzard — Final Wisdom.** Combo hits scale with current Spell Power and the sum of participating spell ranks. The finisher rolls a 1× to 5× multiplier and adds a separate hit for 9% of the target's maximum HP. The temporary Intelligence grant remains.
 - **Heavy Weapons Specialist.** All four forms use the stock Marine model and portrait in Reforged Classic graphics. The custom model is used in HD.
-- **Starting gold.** EZ now has six levels, from 0 to 5, and includes the General and Boss difficulty gold. Level 0 keeps the original base, and level 5 gives the old full payout. On Hell/Hell, level 1 starts at 10,000 gold.
-- **Wind Boots I.** Each player's first hero receives one pair when both difficulty settings are at the highest tier and EZ gold is set to 5.
-- **Command guide.** Select pace, difficulty, EZ gold and lane layout in Match Setup. The in-game guide removes the old startup shortcuts for those settings.
+
+## Legacy edition
+
+- The Legacy map uses the original Warcraft III interface with a native Match Setup dialog. It includes Abyss, Growth Levels, Lycan with the Dire Wolf model, and the ported hero balance changes. Assassin's Execute scales with Growth Level and has a 2% passive crit at rank four.
+- Use Move Spawns on the Horn of Cenarius Pedestal or type `-mc` to move spawns to your hero and `-mcs` to use your saved spot.
+- The Custom HUD, Swap Ability, and Heavy Weapons Specialist are Reforged features. The Legacy gameplay port was playtested on Frozen Throne 1.28.5.
+
+The Reforged Lab includes `-waves` to report opening wave times, lane counts, and the first lane boss.
 
 # HOTE: New Dawn 0.57b
 

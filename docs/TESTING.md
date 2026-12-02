@@ -11,6 +11,7 @@ Open the Lab map in a local custom game. Type `-lab help` in chat for the instal
 - `-lab level N` to set a level within 1–200.
 - `-lab target 1` to spawn a target. Use `-lab refill` and `-lab reset` between measurements.
 - `-lab combat` for available combat diagnostics.
+- `-waves` for opening wave times and unit counts by lane after pressing Start. Check it after the first two waves if groups appear to arrive together.
 
 Use the public Normal map to repeat reported gameplay defects with ordinary progression. In either build, `-perf` starts optional local recording and typing it again saves and stops it. Records are written to the invoking player’s local Warcraft III `CustomMapData` folder. Review any replay, log, or screenshot before attaching it to a public issue.
 

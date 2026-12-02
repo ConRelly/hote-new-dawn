@@ -1,6 +1,6 @@
 # Map source guide
 
-Start with the archive from the report. The current public Normal map displays **HOTE New Dawn 0.57b** in the lobby. **HOTE New Dawn 0.57b Lab** adds testing controls.
+Start with the archive from the report. The 0.58 Reforged Normal and Lab maps share a version. The Lab adds testing controls. **HOTE New Dawn Legacy 0.58** is the separate Frozen Throne build. Use the filename and hash to distinguish the three. [Current map hashes](../maps/README.md)
 
 Use the [knowledge base](knowledge/README.md) for the expected behavior and exact JASS entry points for each system.
 
