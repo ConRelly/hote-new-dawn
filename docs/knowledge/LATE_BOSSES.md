@@ -17,6 +17,24 @@ The Divine column of `war3mapMisc.txt` applies **100% Chaos** and **5%** for Nor
 
 Hades and Omega use `A121`, an `AHbh` ability with `DataA1=50` and `DataE1=1` for chance and Never Miss. Hades's `Adtg` is True Sight. When Hades starts attacking at or below **9.9M current HP**, `IDA` subtracts **Hades's missing HP** from the target through a life write before the weapon result. Evasion still matters for the weapon hit. The attack-start drain can apply separately. Targeting Hades with a spell can draw an Impale response and, below 37% life, heal him for 1M.
 
+## Guardian of Tides camp progression
+
+The public Reforged 0.58 Lab script requires both Guardian of Tides (`nerw`) and Faceless One Deathbringer (`nfor`) before Byatis. The two clears can occur in either order. `ICI` writes `SG = 1` on Guardian's death. `ZVR` writes `AUV = 10` on Deathbringer's death. The later clear starts `ATV` with a 200-second base delay, subject to Turbo scaling. When that timer expires, `ZJR` checks both values and spawns Byatis at the center of `MNV`, (-9072, 4672).
+
+| Clear | Next spawns at the Tides camp | Wait in the public script |
+| --- | --- | ---: |
+| Byatis (`n03C`) | Forgotten One (`nfgo`) | 80s |
+| Forgotten One | Agiel (`n038`) | 80s |
+| Agiel | Lord of Darkness (`n03D`) | 80s |
+| Lord of Darkness | Neptune (`nmyr`) | 150s |
+
+`VIX` sets the next stage on each death. `VJX` binds `BBV` to `VHX` to spawn the successor. These four delays are the same in Classic and Turbo. For a camp progression bug, trace the native death event, stage value and timer in that order. Spawning a boss by raw ID verifies its unit data and can miss the prerequisite state an original camp spawn uses. [Build and trace guide](../BUILD.md)
+
+## Late stages in the Hades and Omega camps
+
+- **Hades.** The Salamander (`nsll`) dies before `ICI` spawns the Black Knight (`n03M`) in `MZV`, centered at (1536, 3632). Black Knight's death starts a 240-second wait for Titan (`ninf`). Titan's death starts a 310-second wait for Hades. `SOA` sets each stage and starts `CEV`; `M9I` spawns the next boss.
+- **Omega.** The green dragon chain progresses to Apocalypse (`ufro`) in `LAV`, centered at (-10832, -2320). The remaining encounters are Glacial Wolf (`nwwf`), Blood Elemental (`n041`) and Omega. `HLX` and `VIX` advance the three stages with a 190-second wait each via `JEV`. `V7X` spawns the next boss.
+
 ## Compare difficulty in game
 
 `PZE` sets the Dark Force and Neutral Hostile HP handicap to 300% on General Hell. `P1E` grants those owners `R042` on Boss Hell, including +250% HP research for unit types that list it. Dark Force lane encounters with Death, Michael, Laika, Psychic Sheep and Gold Bahamut meet both conditions. Troll Mage, Vampire Lord and regular Bahamut get their owner's General Hell handicap and have no `R042` HP bonus. Boss difficulty can still change individual encounter scripts.
