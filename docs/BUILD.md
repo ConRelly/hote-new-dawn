@@ -15,14 +15,14 @@ $mpq = 'C:\Tools\mpqcli.exe'
 $pjass = 'C:\Tools\pjass.exe'
 $common = 'C:\LocalJass\common.j'
 $blizzard = 'C:\LocalJass\Blizzard.j'
-$base = 'maps\HOTE.New.Dawn.0.57b.w3x'
+$base = 'maps\HOTE.New.Dawn.0.58.w3x'
 
 python tools/mapdev.py verify normal $base
 python tools/mapdev.py inspect normal $base work/normal --mpqcli $mpq
 python -m unittest discover -s tests -v
 ```
 
-For the Lab, use the `lab` profile and `maps\HOTE.New.Dawn.0.57b.Lab.w3x` with a fresh extraction folder. The `verify` command checks the input map’s SHA-256 without requiring mpqcli.
+For the Lab, use the `lab` profile and `maps\HOTE.New.Dawn.0.58.Lab.w3x` with a fresh extraction folder. The `verify` command checks the input map’s SHA-256 without requiring mpqcli. The exact archived 0.57b Reforged inputs also work with their matching profiles.
 
 ## Read the source
 

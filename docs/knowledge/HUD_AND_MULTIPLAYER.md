@@ -43,6 +43,12 @@ In r10 and r11, reselecting the same hero after returning to Classic restored th
 
 Native buttons in Classic and Custom Full share the map's smaller cooldown model. Compact draws its own cooldown fill while its unused native command buttons are parked and hidden. A stray square elsewhere on screen is a separate symptom from the small fill on a Classic icon. Verify both paths before changing shared cooldown art or wrapper geometry. [Known issues](../../README.md#known-issues)
 
+### Icons after an attack-type change
+
+Classic and Custom Full display Warcraft's native command buttons. Compact draws icons using the learned ability IDs. A report can show the intended icon in Compact while the native command card shows stock art. In one Marine report, the native buttons matched stock Berserk and Storm Bolt textures, while Compact matched the map's authored art. The Marine forms shared the same `Absk` and `AHtb` abilities. Check both the base and replacement hero records and the associated AbilityFunc art before changing object data.
+
+For a reproduction, record the map and graphics settings. Learn the affected skill, capture its icon, use the attack-type item, and compare the same skill after reselecting the hero. Capture Classic, Custom Full and Compact if available. Note whether the tooltip and cast are correct, since that distinguishes an art fallback from a missing ability.
+
 Treat the starting HUD as a personal display preference. Keep its controls available to non-host players. Construct them through shared setup, keep the preference local, and apply the first layout on the regular HUD update after setup completes. The host's synchronized receiver still owns match rules.
 
 ## Equipped item icons

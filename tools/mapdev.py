@@ -13,6 +13,11 @@ import native_script
 
 
 PROFILES = {
+    "normal": "63260faa32854f8476b246dc0f9a2e1502a808f3e602be14a35ee7d61933126c",
+    "lab": "5ee2ac0847b240ae21e30c1b64c207a9b12b359d41ca1f3f4eabab4c65d938b7",
+}
+
+ARCHIVED_PROFILES = {
     "normal": "1bb4ea1b1e68714f76da4dacc4423bd072b8e0a68cde26111d9e2bb30c1af66e",
     "lab": "7a0a12950d5c2f0b8795c3bf12da1c97aeb2e120ffad17d25ddfc05960c828f4",
 }
@@ -34,7 +39,7 @@ def digest(path):
 
 def verify(profile, path):
     actual = digest(path)
-    if actual != PROFILES[profile]:
+    if actual not in (PROFILES[profile], ARCHIVED_PROFILES[profile]):
         raise ValueError(
             f"{profile} input SHA-256 mismatch for {path.name}\n"
             f"Expected {PROFILES[profile]}\nGot      {actual}"

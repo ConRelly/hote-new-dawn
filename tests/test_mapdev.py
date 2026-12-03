@@ -17,6 +17,16 @@ import native_script
 
 
 class MapDevTests(unittest.TestCase):
+    def test_bundled_maps_match_current_pins(self):
+        names = {
+            "normal": "HOTE.New.Dawn.0.58.w3x",
+            "lab": "HOTE.New.Dawn.0.58.Lab.w3x",
+        }
+        for profile, name in names.items():
+            with self.subTest(profile=profile):
+                actual = mapdev.verify(profile, ROOT / "maps" / name)
+                self.assertEqual(actual, mapdev.PROFILES[profile])
+
     def test_verify_requires_matching_profile(self):
         with tempfile.TemporaryDirectory() as temporary:
             path = Path(temporary) / "fixture.w3x"
