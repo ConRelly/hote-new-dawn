@@ -171,8 +171,8 @@ The endgame has five new Final Boss encounters, and they really are a different 
 
 ### Existing boss reworks
 
-- **Hades:** replaced the old missing-HP life drain with direct life loss of 30,000 plus 0.03% of Hades's own missing HP at each attack start, including at full health. His base weapon interval changed from 3.5s to 1.8s, with another 3 native attack-speed percentage points per 1% HP missing (normal attack-speed caps and slows still apply). He also has a dodgeable anti-kiting Blink with a visible ground warning, followed by a normal attack if he can reach the target safely.
-- **Gold Bahamut:** replaced the old attack-start life drain with weapon Rage. Each 1% of missing HP adds 5% weapon damage on a landed attack (3.5x at half HP), including native critical hits, before normal defenses. The old automatic +100 armor and forced attack order from the drain are gone. Base stats and native attack speed, critical strike and Spell Shield remain unchanged.
+- **Hades:** reduced his old attack-start life drain from 100% of his missing HP (potentially millions of unavoidable HP loss before the attack landed) to 30,000 plus 0.03% of his missing HP per attack start, including at full health. His base weapon interval changed from 3.5s to 1.8s, with another 3 native attack-speed percentage points per 1% HP missing (normal attack-speed caps and slows still apply). He also has a dodgeable anti-kiting Blink with a visible ground warning, followed by a normal attack if he can reach the target safely.
+- **Gold Bahamut:** removed the old attack-start life drain that could take away millions of HP before an attack even landed. It is replaced with weapon Rage. Each 1% of missing HP adds 5% weapon damage on a landed attack (3.5x at half HP), including native critical hits, before normal defenses. The old automatic +100 armor and forced attack order from the drain are gone. Base stats and native attack speed, critical strike and Spell Shield remain unchanged.
 
 ### Combat and anti-stalling changes
 
