@@ -279,6 +279,19 @@ The new Reforged content above is not part of Legacy.
 
 The map remains free for everyone.
 
+## 0.60 in numbers
+
+A few fun numbers from behind the scenes:
+
+- **R362** was the final numbered development Lab checkpoint before 0.60. Hundreds of iterations went into getting here.
+- **75** new Growth item variants and **5** new Final Bosses.
+- **1,813** balance fields verified during the final development Lab checks.
+- **15** performance optimization batches across **37** script functions.
+- **122,728** automated, modeled verification cases for the performance changes alone. That's before counting the other feature checks and actual playtests.
+- **3,120** packed map entries compared across the three release builds (Normal, Lab and Legacy), each checked with two compiler targets.
+
+These are development and verification numbers, not FPS benchmarks. Thanks to everyone who played, tested and sent feedback along the way! :)
+
 ---
 
 # HOTE: New Dawn 0.58
