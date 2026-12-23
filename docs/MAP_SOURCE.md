@@ -1,6 +1,6 @@
 # Map source guide
 
-Start with the archive from the report. 0.60 Reforged and Legacy 0.58b are separate releases. The public 0.58 Lab is historical and adds testing controls not present in 0.60. Use filename and SHA-256 to distinguish them. [Current map hashes](../maps/README.md)
+Start with the archive from the report. 0.60 Reforged and Legacy 0.58b are separate releases. The matching Reforged 0.60 Lab adds testing controls not present in 0.60 Normal. Older Lab versions are historical controls. Use filename and SHA-256 to distinguish them. [Current map hashes](../maps/README.md)
 
 Use the [knowledge base](knowledge/README.md) for the expected behavior and exact JASS entry points for each system.
 
@@ -10,7 +10,7 @@ Use the [knowledge base](knowledge/README.md) for the expected behavior and exac
 | Match setup | Search `NDSetup` for the host menu and settings. Follow selected values to the wave, boss, lane, and reward startup. |
 | Progression | Search `HG389` for Growth Level and actual-level handling. Trace the caller before changing an attribute, skill, or reward formula. |
 | Swap Ability | Search `SWAP` and the relevant skill’s four-character raw ID. Trace eligibility, refund and learning, shared ownership, and cooldown handling. |
-| Lab controls | Search `HOTELab_` in the historical Lab profile. Reproduce gameplay defects in the matching public Normal. |
+| Lab controls | Search `HOTELab_` in the matching Lab profile. Reproduce gameplay defects in the matching public Normal. |
 | Reforged public commands and diagnostics | `NUI_Chat`, `QR350Step`, `QR353Paint` and `SM121Chat`; local diagnostics are not gameplay authority. |
 | Reforged Growth and Artifact | `KR355Commit`, `FA358Absorb`, `FA358Withdraw15`; trace actual acquisition and the exact item instance. |
 | Reforged relocation and Abyss encounters | `NDSetup_RequestStart`, `NRSReady`, `NRSDeath`, `NRSMove396`, `NDTombLive`, `APLiveGodPoll`. |

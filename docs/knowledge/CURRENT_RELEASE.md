@@ -1,6 +1,6 @@
 # Current release mechanics
 
-The current public editions are Reforged 0.60 (HD and Classic graphics) and Legacy 0.58b for older Frozen Throne clients. Use [the exact archive checksums](../../maps/README.md) before applying observations from another edition or older Lab.
+The current public editions are Reforged 0.60 (HD and Classic graphics) and Legacy 0.58b for older Frozen Throne clients. Reforged 0.60 Normal and matching 0.60 Lab are the same-version release pair, with distinct identities and diagnostic scopes. Use [the exact archive checksums](../../maps/README.md) before applying observations from another edition or older Lab. Lab can reproduce controlled effects quickly; verify ordinary progression and shared gameplay in Normal when setup shortcuts could affect the result.
 
 ## Reforged 0.60
 

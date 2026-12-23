@@ -271,6 +271,7 @@ The new Reforged content above is not part of Legacy.
 ## Downloads and community
 
 - [Download New Dawn 0.60 (Reforged)](https://github.com/ConRelly/hote-new-dawn/releases/download/v0.60/HOTE.New.Dawn.0.60.w3x)
+- [Download New Dawn 0.60 Lab (matching Reforged test map)](https://github.com/ConRelly/hote-new-dawn/releases/download/v0.60/HOTE.New.Dawn.0.60.Lab.w3x)
 - [Download New Dawn Legacy 0.58b](https://github.com/ConRelly/hote-new-dawn/releases/download/v0.58b-legacy/HOTE.New.Dawn.Legacy.0.58b.w3x)
 - [Project and community](https://github.com/ConRelly/hote-new-dawn)
 - [Optional support on Patreon](https://www.patreon.com/cw/conrelly)

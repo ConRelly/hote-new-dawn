@@ -1,6 +1,6 @@
 # New Dawn knowledge base
 
-Current public versions are **New Dawn 0.60 Reforged** and **New Dawn Legacy 0.58b**. Older notes identify their historical reference builds explicitly; treat them as leads and confirm behavior in the actual reported version. The 0.58 Lab is a historical testing resource, not a 0.60 equivalent.
+Current public versions are **New Dawn 0.60 Reforged** and **New Dawn Legacy 0.58b**. Older notes identify their historical reference builds explicitly; treat them as leads and confirm behavior in the actual reported version. Reforged 0.60 has a matching 0.60 Lab for controlled checks. The 0.58 Lab is a historical resource, not a substitute.
 
 | Report or question | Start here |
 | --- | --- |

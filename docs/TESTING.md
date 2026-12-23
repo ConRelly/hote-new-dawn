@@ -4,7 +4,7 @@ Record map filename, SHA-256 if available, client patch, Reforged Classic or HD 
 
 ## Lab
 
-The published Lab is version 0.58 for historical controlled testing; it is not a 0.60 Lab. Open it in a local custom game. Type `-lab help` in chat for the installed command set. Useful starting points include:
+The public 0.60 Lab is the matching Reforged 0.60 controlled testing map. Open it in a local custom game. Earlier Lab builds are historical and must not substitute for the current matching pair. Type `-lab help` in chat for the installed command set. Useful starting points include:
 
 - `-lab hero NAME` to find and select a hero.
 - `-lab item NAME` to find or grant an item.
@@ -13,7 +13,7 @@ The published Lab is version 0.58 for historical controlled testing; it is not a
 - `-lab combat` for available combat diagnostics.
 - `-waves` for opening wave times and unit counts by lane after pressing Start. Check it after the first two waves if groups appear to arrive together.
 
-Use the public Reforged map to repeat reported gameplay defects with ordinary progression. Public builds do not include private Lab benchmark or test commands.
+Use the public Reforged map to repeat reported gameplay defects with ordinary progression. Public Normal does not include Lab benchmark or test commands; the matching Lab intentionally retains controlled testing tools. Record the exact archive and whether Lab options were active.
 
 ## Reporting lag or freezes (Reforged 0.60 and newer)
 
