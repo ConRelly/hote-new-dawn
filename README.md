@@ -1,6 +1,8 @@
 # Hero of the Empire: New Dawn
 
-**[📋 Changelog / patch notes](CHANGELOG.md)** · **[⬇️ Latest release and downloads](https://github.com/ConRelly/hote-new-dawn/releases/latest)** · [Report an issue](https://github.com/ConRelly/hote-new-dawn/issues/new/choose) · **[❤️ Support New Dawn on Patreon](https://www.patreon.com/cw/conrelly)**
+**[📋 Changelog / patch notes](CHANGELOG.md)** · **[⬇️ Latest release and downloads](https://github.com/ConRelly/hote-new-dawn/releases/latest)** · [Report an issue](https://github.com/ConRelly/hote-new-dawn/issues/new/choose)
+
+[![Support on Patreon](https://img.shields.io/badge/Support%20on%20Patreon-FF424D?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/cw/conrelly)
 
 New Dawn continues Darky 0.56c as a custom map for Warcraft III. Choose the Reforged map, its Lab for controlled testing, or the Legacy edition for older Frozen Throne clients.
 
@@ -18,6 +20,10 @@ Download a map above or find all three in [`maps/`](maps/) when you clone or dow
 - [Contribute a fix or a test](CONTRIBUTING.md). [AGENTS.md](AGENTS.md) gives AI assistants the same starting points.
 
 The original tools and documentation in this repository use the [MIT License](LICENSE). See [credits and asset terms](CREDITS.md) for the released maps.
+
+## Support development
+
+New Dawn is free to play. If you enjoy the map, optional [Patreon donations](https://www.patreon.com/cw/conrelly) help cover ongoing development costs. Thank you for playing and contributing feedback!
 
 ## Known issues
 
