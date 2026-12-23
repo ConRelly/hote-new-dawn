@@ -284,7 +284,7 @@ The map remains free for everyone.
 A few fun numbers from behind the scenes:
 
 - **R362** was the final numbered development Lab checkpoint before 0.60. Hundreds of iterations went into getting here.
-- **30+ different development builds** with documented hands-on playtest feedback from the map developer. Many had multiple separate item, hero, boss or interface checks; the exact number of individual matches was not tracked.
+- **30+ different development builds** with documented hands-on playtest feedback from the map developer. Many had multiple separate item, hero, boss or interface checks. Individual live tests ranged from about five minutes to 30+ minutes, including loading and preparation. The total number of matches and hours was not tracked.
 - **75** new Growth item variants and **5** new Final Bosses.
 - **1,813** balance fields verified during the final development Lab checks.
 - **15** performance optimization batches across **37** script functions.
