@@ -6,7 +6,7 @@ A big update for New Dawn! Lots of new items, a much bigger Abyss endgame, and a
 
 - 75 new Growth item variants and a new way to enchant them.
 - Five new Final Bosses in Abyss. These are in a different league: more mobile, more chaotic, and packed with skills.
-- **Major performance optimizations:** reduced unnecessary work during combat, item and HUD processing, with a new optional `-meter` to help diagnose lag spikes.
+- **Major performance optimizations:** reduced unnecessary work during combat, item and HUD processing, plus a new optional `-meter` on-screen panel for lag screenshots (no file recording or export).
 - Final Artifact can keep growing beyond its final form, and Kodo couriers can recycle unwanted Growth gear for Enchant credits.
 - More Holy skill interactions and changes to existing heroes and items.
 - Faster item hotkeys, Quick Cast from the Equipment or Belt, clearer tooltips and more useful UI.
