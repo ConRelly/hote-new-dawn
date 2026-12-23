@@ -190,20 +190,22 @@ There are extensive balance changes to individual items, especially in Abyss. Ma
 - **The Flammard:** reworked Devil's Wrath and its attack sequence, with level-based damage and a temporary combat window.
 - **Hell Scythe:** revised armor reduction and the separate high-level-target armor-break effect.
 - **Death Wand and The Last Ultima:** revised Growth damage and range behavior, with distinct damage types and clearer active-effect values.
-- **Sharis Starfire:** shared Lunar Starlight skill-bar access, Growth-specific cooldown and aura scaling, and fixes for cooldown refresh and mixed item copies.
+- **Sharis Starfire:** shared Lunar Starlight skill-bar access, Growth-specific cooldown and aura scaling, and fixes for mixed item copies. Chronos now also refreshes the eligible equipped Growth Sharis Starfire cooldown.
 - **Pulsar and Mana Crystal:** scaling damaging auras, with Pulsar's physical-damage block and clearer effect/range information.
 - **Mugen II, Eye of Horus, True Raven Sword, Mithril Glaive and Doombringer:** scaling critical damage or weapon effects with clearer current multipliers.
 - **Muramasa and Mithril Glaive:** permanent attack-damage reductions on their eligible targets; Muramasa also has its armor-transfer mechanic.
 - **Celestial Armor:** Spell-damage defense and a spell-block active.
 - **Golden Idol, Heart of Osiris, Dragonbane and Prometheus Staff:** scaling summon, aura, recovery or resource effects.
 - **Elite Rune Sword:** clarified Bash damage type and retuned the Growth Bash.
+- **Decapitator and Ares:** only the strongest eligible strike passive applies; Growth variants take priority over ordinary copies. Their active abilities remain separate.
+- **Riddle of Onyx:** fixed the unintended extra inventory ability.
 - Several damage effects now hit valid flying units, including Pulsar, Mana Crystal, Cutter, The Last Ultima and Glacial Hell, rather than allowing flying encounters to ignore otherwise applicable attacks.
 
 Routine coefficient changes are reflected in the in-game item descriptions. Secret recipe ingredients and exact drop locations are intentionally not listed here.
 
 ### Final Artifact
 
-- Final Artifact can now absorb the lower Sapphire Gem forms and keep gaining ranks.
+- Final Artifact can now absorb the lower Sapphire Gem forms and keep gaining ranks. Some drops and Steal rewards that formerly gave a completed Final Artifact now give Sapphire forms to feed its progression instead.
 - Every additional gem point grants three independent random bonuses: a percentage passive, a flat stat bonus and an improvement to Diamond Hardness. Different copies can develop quite differently.
 - The item tooltip shows its actual rolled stats, including attack, attributes, armor, physical and spell boosts, movement, evasion, HP regeneration and current active effect.
 - Move speed, evasion and percentage regeneration have caps. Once a capped passive is reached, future rolls are distributed among the remaining eligible outcomes.
@@ -211,11 +213,14 @@ Routine coefficient changes are reflected in the in-game item descriptions. Secr
 
 ### Holy items and hero skills
 
-- Holy items and eligible skills have more interactions. Depending on the skill, successful Holy casts can grant permanent stats, damage, charges or other bonuses.
+- Holy items and eligible skills have more interactions. Depending on the skill, successful Holy casts can grant permanent stats, damage, charges or other bonuses. Effects were expanded or reworked for Feral Spirit, Hell Magma, Unstable Magic, Debilitating Curse, Haunted Curse, Alpha Lightning, Sword and Shield, Build Flak Cannon, Flame Strike, Chain Splash, Cleanse Healing Wave, Death Soul, Eclipse, and Shock, alongside Berserker's Hidden Power and Maim.
 - Holy Defense, Brigandine and Sacred grant stronger permanent HP gains; Sacred can also grant permanent HP on use.
 - Holy Staff and Bow have revised growth and buff effects.
 - The **Holy ?** hover panel shows relevant accumulated gains. Holy Staff grants its skill interactions from the Belt, but its equipped-only stats and level-up bonuses still require Equipment. Its active can be cast from the Belt.
-- Hidden Power’s skill tooltip now updates with the current charge count.
+- Hidden Power's skill tooltip now updates with the current charge count. Holy can grant extra charges, while Holy Maim gives +6 permanent Strength.
+- **Power Release:** permanent rewards continue beyond the old combined release-charge cap.
+- **Fate:** damage scales with hero Growth and accumulated stacks. Successful Fate casts add a damage-only stack; above 1,000 stacks, Fate gains global range and attempts a safe blink behind its target.
+- **Alpha Lightning:** the chain can continue to a valid nearby target even if a linked Death Wand hit kills the first target.
 - Berserker's Cutter has been reworked into a mobility and combat skill with a landing effect and temporary cleave window.
 - Heavy Weapons Specialist now participates in Swap Ability. Its four ordinary native skills can be borrowed; its own Overdrive can be replaced, but cannot be borrowed by other heroes. The Admiral attack-cooldown ultimate is not available to the Specialist.
 - Swap Ability now names the conflicting skill when a pairing is not allowed, rather than giving only a generic warning.
@@ -227,7 +232,7 @@ Routine coefficient changes are reflected in the in-game item descriptions. Secr
 - The Abyss setting now explains its main rewards and challenges in a clearer color-coded tooltip: Growth gear, enchanting, extra boss loot, Final Bosses and the optional Ally Tombstones. Its difficulty multiplier still applies only to eligible neutral creeps and bosses.
 - **Move kills:** the host can select 2–20 kills in steps of two for Classic pace; Turbo uses half that number. Each creep unlocks individually for each player after that player or their units kill it enough times. The chosen rule is fixed for the match.
 - **Move here** moves eligible dead creeps to the current spot and saves that spot. **To saved** moves them back to the saved spot from anywhere. Once personally unlocked, other players' later kills can make that same creep available to you. Existing respawn timers do not reset.
-- With Abyss enabled, the host can optionally enable **Ally Tombstones**, allowing teammates to revive fallen heroes at their tombstones.
+- With Abyss enabled, the host can optionally enable **Ally Tombstones**, allowing teammates to revive fallen heroes at their tombstones. Empire's Bank can spend shared gold on rescue-time upgrades, decreasing the help time from 20 to 9 seconds. It starts with ten 70,000-gold upgrades and a final 500,000-gold upgrade. Help time is halved during a live Sword Master challenge.
 
 ## Secret Shop and economy
 
@@ -236,6 +241,8 @@ Routine coefficient changes are reflected in the in-game item descriptions. Secr
 - There are only ten clocks total in a match, not an endlessly refilling stock.
 - The first costs 40,000 gold, and each purchase raises the next price by 20,000, up to 220,000 gold.
 - The five existing book offers have 12 copies each.
+- **Worker Mine XP:** reduced the previously high base XP rates. At the final mine tier in Solo mode, a Worker mine now generates one level's base XP requirement over 6 minutes (previously 2.5), while a borrowed mine takes 13 minutes (previously about 5.6), before XP bonuses. Gold income, tier scaling and Team XP sharing rules are unchanged.
+- Dragon Blood is no longer sold by `-RITE` / `-RITEALL`; Vampire Blood remains protected.
 - Several quest reward, experience and progression issues have been addressed, including duplicate payouts and incorrect reward recipients.
 
 ## Interface and controls
@@ -272,7 +279,7 @@ The new Reforged content above is not part of Legacy.
 ## Downloads and community
 
 - [Download New Dawn 0.60 (Reforged)](https://github.com/ConRelly/hote-new-dawn/releases/download/v0.60/HOTE.New.Dawn.0.60.w3x)
-- [Download New Dawn 0.60 Lab (matching Reforged test map)](https://github.com/ConRelly/hote-new-dawn/releases/download/v0.60/HOTE.New.Dawn.0.60.Lab.w3x)
+- [Download New Dawn 0.60 Lab (development and testing)](https://github.com/ConRelly/hote-new-dawn/releases/download/v0.60/HOTE.New.Dawn.0.60.Lab.w3x)
 - [Download New Dawn Legacy 0.58b](https://github.com/ConRelly/hote-new-dawn/releases/download/v0.58b-legacy/HOTE.New.Dawn.Legacy.0.58b.w3x)
 - [Project and community](https://github.com/ConRelly/hote-new-dawn)
 - [Optional support on Patreon](https://www.patreon.com/cw/conrelly)
