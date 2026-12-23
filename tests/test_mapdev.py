@@ -19,8 +19,9 @@ import native_script
 class MapDevTests(unittest.TestCase):
     def test_bundled_maps_match_current_pins(self):
         names = {
-            "normal": "HOTE.New.Dawn.0.58.w3x",
+            "normal": "HOTE.New.Dawn.0.60.w3x",
             "lab": "HOTE.New.Dawn.0.58.Lab.w3x",
+            "legacy": "HOTE.New.Dawn.Legacy.0.58b.w3x",
         }
         for profile, name in names.items():
             with self.subTest(profile=profile):

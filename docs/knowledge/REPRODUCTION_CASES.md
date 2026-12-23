@@ -23,3 +23,7 @@ In Lab, use a fresh hero and record actual level, Growth Level, items, skill ran
 ## Mine pays an unexpected rate
 
 On Worker, compare the same mine tier in Classic and Turbo. Read the rate and gold gained over several ticks. Repeat after an attack-type change and mine upgrade. With another living ally, switch to Team and record each eligible hero's XP before and after. Use a known personal XP modifier or remove it for the control. See [Worker and Titans](WORKER_AND_TITANS.md).
+
+## Reforged 0.60 current checks
+
+Use the matching public Normal map. Select a non-default Move kills value, then verify unlock progress and both move actions with ordinary deaths. For Quick Cast, compare the same targeted item from Equipment and Belt, normal targeting, cancellation and ownership. To verify the Enchant menu, try `-ench` in both HUDs; use a valid Growth copy and check that insufficient fractional credit cannot spend. For lag reporting, enable `-meter` before the scene; do not infer FPS from event counts. See [current release mechanics](CURRENT_RELEASE.md).

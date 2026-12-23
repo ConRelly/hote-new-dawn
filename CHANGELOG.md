@@ -1,3 +1,284 @@
+# Hero of the Empire: New Dawn 0.60
+
+A big update for New Dawn! Lots of new items, a much bigger Abyss endgame, and a bunch of changes to make playing and building your hero more comfortable.
+
+## TL;DR
+
+- 75 new Growth item variants and a new way to enchant them.
+- Five new Final Bosses in Abyss. These are in a different league: more mobile, more chaotic, and packed with skills.
+- Final Artifact can keep growing beyond its final form, and Kodo couriers can recycle unwanted Growth gear for Enchant credits.
+- More Holy skill interactions and changes to existing heroes and items.
+- Faster item hotkeys, Quick Cast from the Equipment or Belt, clearer tooltips and more useful UI.
+- New match-start creep-moving settings, optional Ally Tombstones in Abyss, Secret Shop changes and many fixes.
+
+The changes below are for **Warcraft III: Reforged** (HD or Classic graphics in the Reforged client). The older Legacy edition is maintained separately.
+
+## Abyss: Growth items
+
+Growth Levels are already part of New Dawn. This update adds 75 new Growth versions of existing items, with their own scaling effects and stats. The original items still exist.
+
+- Growth versions may scale attack damage, attributes, armor, HP, regeneration, spell damage, healing, range, aura strength, shields, critical multipliers or other item-specific effects. Not every item scales the same things.
+- Item descriptions distinguish base values from Growth scaling and display useful totals for equipped items, including spell power, damage, healing and range.
+- Growth versions of familiar items can come from their existing sources in Abyss. Eligible items may be upgraded to Growth when a drop, recipe, shop purchase, quest or other reward is resolved. Original rewards remain when the conversion fails.
+- Several items have unique actives, passives, cooldowns and acquisition paths. The original Classic version is not automatically changed to match its Growth version.
+
+<details>
+<summary>Show all 75 new Growth item names (spoiler)</summary>
+
+**Uncolored (1)**
+
+- ![Uncolored](docs/changelog/colors/default.svg) Corrupted Sword (Growth)
+
+**Green (20)**
+
+- ![Green](docs/changelog/colors/20c000.svg) Adamantium War Maul (Growth)
+- ![Green](docs/changelog/colors/20c000.svg) Aegle (Growth)
+- ![Green](docs/changelog/colors/20c000.svg) Decapitator III (Growth)
+- ![Green](docs/changelog/colors/20c000.svg) Defender (Growth)
+- ![Green](docs/changelog/colors/20c000.svg) Divine Gloves (Growth)
+- ![Green](docs/changelog/colors/20c000.svg) Diviner Armor (Growth)
+- ![Green](docs/changelog/colors/20c000.svg) Elite Hell Grimoire (Growth)
+- ![Green](docs/changelog/colors/20c000.svg) Elite Rune Armor (Growth)
+- ![Green](docs/changelog/colors/20c000.svg) Elite Rune Gloves (Growth)
+- ![Green](docs/changelog/colors/20c000.svg) Elite Rune Shield (Growth)
+- ![Green](docs/changelog/colors/20c000.svg) Elite Rune Sword (Growth)
+- ![Green](docs/changelog/colors/20c000.svg) Figurine of Ultimatum (Growth)
+- ![Green](docs/changelog/colors/20c000.svg) Genocidal Axe (Growth)
+- ![Green](docs/changelog/colors/20c000.svg) Golden Sword (Growth)
+- ![Green](docs/changelog/colors/20c000.svg) Impale Armor (Growth)
+- ![Green](docs/changelog/colors/20c000.svg) Mana Crystal (Growth)
+- ![Green](docs/changelog/colors/20c000.svg) Mystic Figurine (Growth)
+- ![Green](docs/changelog/colors/20c000.svg) Necklace of Divinity (Growth)
+- ![Green](docs/changelog/colors/20c000.svg) Shining Moon Armor (Growth)
+- ![Green](docs/changelog/colors/20c000.svg) Unholy Crystal (Growth)
+
+**Blue (8)**
+
+- ![Blue](docs/changelog/colors/0042ff.svg) Ares (Growth)
+- ![Blue](docs/changelog/colors/0042ff.svg) Blue Weapon (Growth)
+- ![Blue](docs/changelog/colors/0042ff.svg) Decapitator IV (Growth)
+- ![Blue](docs/changelog/colors/0042ff.svg) ![Red](docs/changelog/colors/ff0000.svg) Glacial (Growth) Hell
+- ![Blue](docs/changelog/colors/0042ff.svg) God's Guard Shell (Growth)
+- ![Blue](docs/changelog/colors/0042ff.svg) Holy Veteran Armor (Growth)
+- ![Blue](docs/changelog/colors/0042ff.svg) Mithril Glaive (Growth)
+- ![Blue](docs/changelog/colors/0042ff.svg) Nosferatu Sword (Growth)
+
+**Cyan (17)**
+
+- ![Cyan](docs/changelog/colors/00ffff.svg) Ancient Circe book (Growth)
+- ![Cyan](docs/changelog/colors/00ffff.svg) Atlas Sky Holder (Growth)
+- ![Cyan](docs/changelog/colors/00ffff.svg) Byatis Scythe (Growth)
+- ![Cyan](docs/changelog/colors/00ffff.svg) Celestial Armor (Growth)
+- ![Cyan](docs/changelog/colors/00ffff.svg) Death Wand (Growth)
+- ![Cyan](docs/changelog/colors/00ffff.svg) Eye of Horus (Growth)
+- ![Cyan](docs/changelog/colors/00ffff.svg) Final Deity (Growth)
+- ![Cyan](docs/changelog/colors/00ffff.svg) Gods Potion (Growth)
+- ![Cyan](docs/changelog/colors/00ffff.svg) Golden Idol (Growth)
+- ![Cyan](docs/changelog/colors/00ffff.svg) Heart of Osiris (Growth)
+- ![Cyan](docs/changelog/colors/00ffff.svg) Leonic Madness (Growth)
+- ![Cyan](docs/changelog/colors/00ffff.svg) Nephthys Wing (Growth)
+- ![Cyan](docs/changelog/colors/00ffff.svg) Prometheus Staff (Growth)
+- ![Cyan](docs/changelog/colors/00ffff.svg) Runestone Armor (Growth)
+- ![Cyan](docs/changelog/colors/00ffff.svg) Soul Reaper (Growth)
+- ![Cyan](docs/changelog/colors/00ffff.svg) Supreme (Growth)
+- ![Cyan](docs/changelog/colors/00ffff.svg) Truth (Growth)
+
+**Gold (4)**
+
+- ![Gold](docs/changelog/colors/ffcc00.svg) Battle Hearth (Growth)
+- ![Gold](docs/changelog/colors/ffcc00.svg) Commander's Voice (Growth)
+- ![Gold](docs/changelog/colors/ffcc00.svg) The Last Ultima (Growth) (lvl 3)
+- ![Gold](docs/changelog/colors/ffcc00.svg) The Legacy (Growth)
+
+**Purple (2)**
+
+- ![Purple](docs/changelog/colors/7777aa.svg) The Flammard (Growth)
+- ![Purple](docs/changelog/colors/7777aa.svg) True Raven Sword (Growth)
+
+**Red (5)**
+
+- ![Red](docs/changelog/colors/ff0000.svg) Dragon Plate Armor (Growth)
+- ![Red](docs/changelog/colors/ff0000.svg) Dragonbane (Growth)
+- ![Red](docs/changelog/colors/ff0000.svg) Hell Scythe (Growth)
+- ![Red](docs/changelog/colors/ff0000.svg) ![Gold](docs/changelog/colors/ffcc00.svg) Mugen (Growth) (lvl 2)
+- ![Red](docs/changelog/colors/ff0000.svg) Muramasa (Growth)
+
+**Black (18)**
+
+- ![Black](docs/changelog/colors/000000.svg) Archangel (Growth)
+- ![Black](docs/changelog/colors/000000.svg) Black Deity (Growth)
+- ![Black](docs/changelog/colors/000000.svg) Darkness Mask (Growth)
+- ![Black](docs/changelog/colors/000000.svg) Death Scythe (Growth)
+- ![Black](docs/changelog/colors/000000.svg) Death's Contract (Growth)
+- ![Black](docs/changelog/colors/000000.svg) Deathless (Growth)
+- ![Black](docs/changelog/colors/000000.svg) Doombringer (Growth)
+- ![Black](docs/changelog/colors/000000.svg) End Bringer (Growth)
+- ![Black](docs/changelog/colors/000000.svg) Eradication Relic (Growth)
+- ![Black](docs/changelog/colors/000000.svg) Fearless (Growth)
+- ![Black](docs/changelog/colors/000000.svg) God Slayer (Growth)
+- ![Black](docs/changelog/colors/000000.svg) Heavens (Growth)
+- ![Black](docs/changelog/colors/000000.svg) Nirvana (Growth)
+- ![Black](docs/changelog/colors/000000.svg) Riddle of Onyx (Growth)
+- ![Black](docs/changelog/colors/000000.svg) Sharis Starfire (Growth)
+- ![Black](docs/changelog/colors/000000.svg) Spear of Gods (Growth)
+- ![Black](docs/changelog/colors/000000.svg) The Pulsar (Growth)
+- ![Black](docs/changelog/colors/000000.svg) Undefeated (Growth)
+
+</details>
+
+### Enchanting
+
+- Growth items can now have an enchant rank. Each rank adds another 10% of the hero's Growth Level to that item's effective Growth, rounded to the next whole point where necessary. At +10, the item uses twice the hero's Growth Level for its scalable effects.
+- Enchant rank belongs to the individual item, not the hero or inventory slot. Two otherwise identical items can have different ranks.
+- Enchantments can appear on eligible rewards. There are several successive roll brackets, so high-rank drops are much rarer than low-rank ones.
+- Use Enchant in the Equipment window or type `-enchant` (short version: `-ench`) to spend credits and upgrade a chosen Growth item one rank at a time. The table caps at +10. Equipped and Belt items can both be selected.
+- Enchanting does not replace the original item copy or spend credits when the transaction fails.
+
+- In Abyss, buy a Kodo Beast courier from the Mercenary Camp and use its Recycle action on eligible Growth items. Confirm an item to trade it for 0.2–1 Enchant credits depending on the item. Fractional credits accumulate; credits are only spent when an enchant succeeds.
+
+### New sources and rewards
+
+- One-time bosses from level 70 onward can award additional Growth loot; the chance scales with their level. Stronger bosses draw from higher-tier loot pools.
+- Repeatable bosses have a slower, separate chance curve to prevent repeat farming from overtaking other progression.
+- Eligible level 200+ bosses have an additional guaranteed roll from the higher-tier Growth pool, excluding the lowest tier. Shared family allowances still apply, so a depleted pool does not award duplicates.
+- Successful eligible Blacksmith merges have a 10% chance to produce a Growth version, with no free enchant rank or boss-drop allowance consumed.
+- Several original Black item drops, special shop purchases, secret recipes and quest/bounty rewards now have Growth variants. Some have separate enchant odds or exceptions.
+- Ancient Relic chooses its item before the Growth conversion is rolled.
+- Steal can rarely award a Growth item from an eligible boss's loot pool in Abyss. Ordinary Steal still works on a miss.
+- New endgame reward routes and Enchant credits give more reason to fight optional encounters and cooperate, without requiring every player to be standing together when the reward is settled.
+
+## Five new Final Bosses (Abyss)
+
+The endgame has five new Final Boss encounters, and they really are a different league from the old final bosses. Expect energetic, mobile fights with a lot of skills, much more chaos and distinct phases and visual warnings. Some can even be active at the same time, with their own combat state.
+
+<details>
+<summary>Final Boss names (spoiler)</summary>
+
+- Alpha Predator
+- Sword Master
+- Moran
+- Aiolos
+- Cosmos
+
+</details>
+
+- New encounters feature more varied attacks, charges, jumps, knockbacks, pulls, phase transitions, warnings and impact effects.
+- The Sword Master challenge lasts seven minutes. The team earns rewards based on progress; the challenge does not require the entire team to stand next to the boss to receive a reward. Dead players' qualifying experience rewards are applied when they can receive them.
+- Additional boss health, damage and defenses adapt to difficulty and phase, with minimum armor safeguards against extreme armor-reduction builds.
+- Existing late bosses, including Hades and the Incarnation of the Dark, received combat and progression changes. The Abyss Incarnation earns experience and can spawn with a randomized set of Growth items.
+- After Aiolos falls, the enemy base cannot hold up the endgame indefinitely. The next encounters can advance even if the remaining enemy base or Incarnation is left alive for too long.
+
+### Combat and anti-stalling changes
+
+- Bosses respond to damage from beyond their normal acquisition range. Long-range item auras or spells no longer provide a reliable way to damage a boss without drawing a response.
+- A boss that cannot reach a valid opponent eventually disengages and recovers rather than being held in combat forever by remote damage.
+- Engaged player-owned fighters can be treated as real combat threats. Bosses may use their full normal skill kits against them when no player hero is available; idle buildings and unrelated NPCs are not promoted to hero targets.
+- Blocked attacks still count as actual combat contact. A heavily armored tank or summon cannot indefinitely stall a boss just by absorbing attacks.
+- Aiolos and Cosmos can fly over ordinary terrain obstacles and cannot be boxed in by walls or buildings. Their charges travel directly to valid landing points, rather than trying to path around the map.
+- If they survive their 30-minute grace period, Aiolos and Cosmos march toward the Castle. They gain 20,000 attack damage every completed minute after that grace period.
+- During the siege they can use an enlarged global charge against living player heroes anywhere on the map. After the fight ends, they can return to the point from which they left and continue marching instead of slowly walking back across the map.
+- Global charge is separate from the ordinary combat charge. It cannot be used against player-owned non-hero fighters, and the siege boss still fights its current opponent and attacks the base when appropriate.
+- Improved targeting allows several newly added bosses to fight simultaneously without interrupting another boss's skills, phase timers or cleanup.
+- Several visual impact indicators now match their actual damage radius more closely.
+- Time Freeze suppresses several major scripted recovery and regeneration effects for the duration of the freeze. This is not a blanket disable of every source of healing.
+
+## Items and hero balance
+
+There are extensive balance changes to individual items, especially in Abyss. Major item changes include:
+
+- **The Flammard:** reworked Devil's Wrath and its attack sequence, with level-based damage and a temporary combat window.
+- **Hell Scythe:** revised armor reduction and the separate high-level-target armor-break effect.
+- **Death Wand and The Last Ultima:** revised Growth damage and range behavior, with distinct damage types and clearer active-effect values.
+- **Sharis Starfire:** shared Lunar Starlight skill-bar access, Growth-specific cooldown and aura scaling, and fixes for cooldown refresh and mixed item copies.
+- **Pulsar and Mana Crystal:** scaling damaging auras, with Pulsar's physical-damage block and clearer effect/range information.
+- **Mugen II, Eye of Horus, True Raven Sword, Mithril Glaive and Doombringer:** scaling critical damage or weapon effects with clearer current multipliers.
+- **Muramasa and Mithril Glaive:** permanent attack-damage reductions on their eligible targets; Muramasa also has its armor-transfer mechanic.
+- **Celestial Armor:** Spell-damage defense and a spell-block active.
+- **Golden Idol, Heart of Osiris, Dragonbane and Prometheus Staff:** scaling summon, aura, recovery or resource effects.
+- **Elite Rune Sword:** clarified Bash damage type and retuned the Growth Bash.
+- Several damage effects now hit valid flying units, including Pulsar, Mana Crystal, Cutter, The Last Ultima and Glacial Hell, rather than allowing flying encounters to ignore otherwise applicable attacks.
+
+Routine coefficient changes are reflected in the in-game item descriptions. Secret recipe ingredients and exact drop locations are intentionally not listed here.
+
+### Final Artifact
+
+- Final Artifact can now absorb the lower Sapphire Gem forms and keep gaining ranks.
+- Every additional gem point grants three independent random bonuses: a percentage passive, a flat stat bonus and an improvement to Diamond Hardness. Different copies can develop quite differently.
+- The item tooltip shows its actual rolled stats, including attack, attributes, armor, physical and spell boosts, movement, evasion, HP regeneration and current active effect.
+- Move speed, evasion and percentage regeneration have caps. Once a capped passive is reached, future rolls are distributed among the remaining eligible outcomes.
+- The Shady Shop’s Sapphire Gem Grinder can withdraw a Perfect Sapphire from a sufficiently upgraded artifact. Reabsorbing withdrawn points restores their original bonuses, rather than rerolling them.
+
+### Holy items and hero skills
+
+- Holy items and eligible skills have more interactions. Depending on the skill, successful Holy casts can grant permanent stats, damage, charges or other bonuses.
+- Holy Defense, Brigandine and Sacred grant stronger permanent HP gains; Sacred can also grant permanent HP on use.
+- Holy Staff and Bow have revised growth and buff effects.
+- The **Holy ?** hover panel shows relevant accumulated gains. Holy Staff grants its skill interactions from the Belt, but its equipped-only stats and level-up bonuses still require Equipment. Its active can be cast from the Belt.
+- Hidden Power’s skill tooltip now updates with the current charge count.
+- Berserker's Cutter has been reworked into a mobility and combat skill with a landing effect and temporary cleave window.
+- Heavy Weapons Specialist now participates in Swap Ability. Its four ordinary native skills can be borrowed; its own Overdrive can be replaced, but cannot be borrowed by other heroes. The Admiral attack-cooldown ultimate is not available to the Specialist.
+- Swap Ability now names the conflicting skill when a pairing is not allowed, rather than giving only a generic warning.
+- Assassin Mastery gains from eligible one-time boss encounters have been adjusted to use actual participation and the required learned rank.
+- Many other skill tooltips, damage types, proc descriptions and cooldown values have been corrected.
+
+## Match setup and progression
+
+- The Abyss setting now explains its main rewards and challenges in a clearer color-coded tooltip: Growth gear, enchanting, extra boss loot, Final Bosses and the optional Ally Tombstones. Its difficulty multiplier still applies only to eligible neutral creeps and bosses.
+- **Move kills:** the host can select 2–20 kills in steps of two for Classic pace; Turbo uses half that number. Each creep unlocks individually for each player after that player or their units kill it enough times. The chosen rule is fixed for the match.
+- **Move here** moves eligible dead creeps to the current spot and saves that spot. **To saved** moves them back to the saved spot from anywhere. Once personally unlocked, other players' later kills can make that same creep available to you. Existing respawn timers do not reset.
+- With Abyss enabled, the host can optionally enable **Ally Tombstones**, allowing teammates to revive fallen heroes at their tombstones.
+
+## Secret Shop and economy
+
+- Time Manipulation clocks extend the next Dark Force boss countdown by five minutes per purchase.
+- The Secret Shop starts with one clock available, then gains one more every 12 minutes, regardless of whether anyone buys them.
+- There are only ten clocks total in a match, not an endlessly refilling stock.
+- The first costs 40,000 gold, and each purchase raises the next price by 20,000, up to 220,000 gold.
+- The five existing book offers have 12 copies each.
+- Several quest reward, experience and progression issues have been addressed, including duplicate payouts and incorrect reward recipients.
+
+## Interface and controls
+
+- **Item Quick Cast.** Enable it separately for any of the six equipped slots in the Equipment window. It stays off unless you enable it. Supported targeted items can be cast directly on a valid hovered unit, from Equipment or Belt. Normal targeting remains available when Quick Cast is off or no valid target is found.
+- **Item hotkeys.** Faster, more consistent activation, improved target selection and fewer unnecessary inventory or UI updates. Existing cooldown, resources, cancellation and ownership rules are preserved.
+- **Tooltips.** Improved normal and Compact displays, damage-type colors, formula readability, actual equipped-item values, separate Growth information, and descriptions for many effects that previously omitted their scaling or showed outdated values.
+- Better Enchant selection and Equipment/Belt handling. The `-ench` shortcut opens the menu in both HUD styles.
+- Type `-help` for the useful public commands, including `-meter`; categories `-help 1` through `-help 5` list the more specific commands. The game also reminds players about `-help` at match start.
+- Clearer Swap Ability rejection reasons and Holy gain information.
+
+## Performance and stability
+
+- Reduced redundant work in HUD refreshes, item and ability processing, Swap Ability and other frequently used systems.
+- Maintenance improvements preserve existing timings and combat behavior rather than removing effects or reducing the rate at which they update.
+- Improved independent boss encounter management, cleanup and safe return behavior.
+- The optional public `-meter` panel tracks checks per game second, event counts, peaks and short bursts while visible. Type it again to hide the panel and stop sampling. Use `-meter 0` through `-meter 100` for background transparency; the default is fully transparent. It is useful for screenshotting a lag spike, not an FPS recorder. It cannot show history from before it was enabled.
+- The old performance recorder is retired in the new Reforged version.
+
+<!-- Final packed public profile passed offline gates, including the public viewer and no private Lab/benchmark/export entry points. No numerical FPS improvement is claimed. -->
+
+## Legacy 0.58b (separate release)
+
+The new Reforged content above is not part of Legacy.
+
+- Chronos can reset other abilities, but cannot bypass its own shared item cooldown.
+- Riddle of Onyx no longer grants an unintended second inventory.
+- Berserker Holy bonuses: extra Hidden Power charges and +6 permanent Strength from Maim.
+- Power Release now continues to grant its rewards beyond the old combined charge cap.
+- Fate scales with Growth and accumulated stacks, and gains global range and a safe blink above 1,000 stacks.
+
+<!-- Separate Legacy archive passed both compatibility compiler targets and packed-member verification; native play not run. No Reforged content included. -->
+
+## Downloads and community
+
+- [Download New Dawn 0.60 (Reforged)](https://github.com/ConRelly/hote-new-dawn/releases/download/v0.60/HOTE.New.Dawn.0.60.w3x)
+- [Download New Dawn Legacy 0.58b](https://github.com/ConRelly/hote-new-dawn/releases/download/v0.58b-legacy/HOTE.New.Dawn.Legacy.0.58b.w3x)
+- [Project and community](https://github.com/ConRelly/hote-new-dawn)
+- [Optional support on Patreon](https://www.patreon.com/cw/conrelly)
+
+The map remains free for everyone.
+
+---
+
 # HOTE: New Dawn 0.58
 
 Enjoying the map? [Support New Dawn's ongoing development on Patreon](https://www.patreon.com/cw/conrelly). Thank you for playing!

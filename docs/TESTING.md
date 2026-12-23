@@ -4,7 +4,7 @@ Record map filename, SHA-256 if available, client patch, Reforged Classic or HD 
 
 ## Lab
 
-Open the Lab map in a local custom game. Type `-lab help` in chat for the installed command set. Useful starting points include:
+The published Lab is version 0.58 for historical controlled testing; it is not a 0.60 Lab. Open it in a local custom game. Type `-lab help` in chat for the installed command set. Useful starting points include:
 
 - `-lab hero NAME` to find and select a hero.
 - `-lab item NAME` to find or grant an item.
@@ -13,7 +13,16 @@ Open the Lab map in a local custom game. Type `-lab help` in chat for the instal
 - `-lab combat` for available combat diagnostics.
 - `-waves` for opening wave times and unit counts by lane after pressing Start. Check it after the first two waves if groups appear to arrive together.
 
-Use the public Normal map to repeat reported gameplay defects with ordinary progression. In either build, `-perf` starts optional local recording and typing it again saves and stops it. Records are written to the invoking player’s local Warcraft III `CustomMapData` folder. Review any replay, log, or screenshot before attaching it to a public issue.
+Use the public Reforged map to repeat reported gameplay defects with ordinary progression. Public builds do not include private Lab benchmark or test commands.
+
+## Reporting lag or freezes (Reforged 0.60 and newer)
+
+1. Type `-meter` **before** the scene where the lag tends to occur. The optional panel starts recording event counts and game-work checks from that moment.
+2. Repeat the scene and take a screenshot of the panel during or just after the lag. Keep the peaks and burst values visible, and note the match time, map filename, client version, hero/items and whether other players froze too.
+3. Type `-meter` again to hide the panel and stop sampling. Use `-meter 0` to `-meter 100` to change the background transparency; 100 is fully transparent. An active panel can help diagnose load, but the counters are not FPS or frame timing. The panel cannot recover history before it was enabled.
+4. If the freeze happens unexpectedly before you enable the panel, provide the replay, game time and circumstances if you have them. Do not expect retrospective meter history.
+
+The old optional performance recording command and file-export workflow have been retired for this Reforged release. The meter is not a Legacy feature. Review any replay or screenshot before attaching it to a public issue.
 
 ## Legacy training dummy
 

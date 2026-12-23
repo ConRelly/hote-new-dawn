@@ -1,6 +1,6 @@
 # Hero of the Empire: New Dawn
 
-**[📋 Changelog / patch notes](CHANGELOG.md)** · **[⬇️ Latest release and downloads](https://github.com/ConRelly/hote-new-dawn/releases/latest)** · [Report an issue](https://github.com/ConRelly/hote-new-dawn/issues/new/choose)
+**[📋 Changelog / patch notes](CHANGELOG.md)** · **[⬇️ Reforged 0.60 download](https://github.com/ConRelly/hote-new-dawn/releases/download/v0.60/HOTE.New.Dawn.0.60.w3x)** · [Report an issue](https://github.com/ConRelly/hote-new-dawn/issues/new/choose)
 
 [![Support on Patreon](https://img.shields.io/badge/Support%20on%20Patreon-FF424D?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/cw/conrelly)
 
@@ -8,11 +8,11 @@ New Dawn continues Darky 0.56c as a custom map for Warcraft III. Choose the Refo
 
 | Download | Use it for |
 | --- | --- |
-| [New Dawn 0.58](https://github.com/ConRelly/hote-new-dawn/releases/download/v0.58/HOTE.New.Dawn.0.58.w3x) | Regular Reforged matches |
-| [New Dawn 0.58 Lab](https://github.com/ConRelly/hote-new-dawn/releases/download/v0.58/HOTE.New.Dawn.0.58.Lab.w3x) | Reforged testing with Lab commands |
-| [New Dawn Legacy 0.58](https://github.com/ConRelly/hote-new-dawn/releases/download/v0.58/HOTE.New.Dawn.Legacy.0.58.w3x) | Regular matches on older Frozen Throne clients, including 1.28.5 |
+| [New Dawn 0.60](https://github.com/ConRelly/hote-new-dawn/releases/download/v0.60/HOTE.New.Dawn.0.60.w3x) | Regular Warcraft III: Reforged matches (HD or Classic graphics) |
+| [New Dawn 0.58 Lab](https://github.com/ConRelly/hote-new-dawn/releases/download/v0.58/HOTE.New.Dawn.0.58.Lab.w3x) | Historical 0.58 Reforged testing with Lab commands; not a 0.60 Lab |
+| [New Dawn Legacy 0.58b](https://github.com/ConRelly/hote-new-dawn/releases/download/v0.58b-legacy/HOTE.New.Dawn.Legacy.0.58b.w3x) | Separate older Frozen Throne edition, with 1.28.5 and 1.29.2-compatible script checks |
 
-Download a map above or find all three in [`maps/`](maps/) when you clone or download the repository. Put the `.w3x` in your Warcraft III `Maps/Custom` folder, usually under Documents, then host it through Custom Games. Use the same map file and a compatible client on all peers. [Release history](https://github.com/ConRelly/hote-new-dawn/releases) · [Changelog](CHANGELOG.md) · [Lab guide](docs/TESTING.md)
+Download the edition above or find the map files and checksums in [`maps/`](maps/). Put the `.w3x` in your Warcraft III `Maps/Custom` folder, usually under Documents, then host it through Custom Games. Use the same map file and a compatible client on all peers. [Release history](https://github.com/ConRelly/hote-new-dawn/releases) · [Changelog](CHANGELOG.md) · [Testing and lag reporting guide](docs/TESTING.md)
 
 - [Report a bug or suggest a change](https://github.com/ConRelly/hote-new-dawn/issues/new/choose).
 - [Ask a question or discuss an idea](https://github.com/ConRelly/hote-new-dawn/discussions).

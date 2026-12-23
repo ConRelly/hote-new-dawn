@@ -1,6 +1,6 @@
 # Local map development
 
-You can build a test candidate from either release archive using a local copy. The archive contains the current game script and object data. Each input profile has a SHA-256 pin, so an older map or a mismatched Lab copy fails early.
+You can build a test candidate from a matching release archive using a local copy. The archive contains the current game script and object data. Each input profile has a SHA-256 pin, so an older map or a mismatched Lab copy fails early.
 
 ## Tools
 
@@ -15,14 +15,14 @@ $mpq = 'C:\Tools\mpqcli.exe'
 $pjass = 'C:\Tools\pjass.exe'
 $common = 'C:\LocalJass\common.j'
 $blizzard = 'C:\LocalJass\Blizzard.j'
-$base = 'maps\HOTE.New.Dawn.0.58.w3x'
+$base = 'maps\HOTE.New.Dawn.0.60.w3x'
 
 python tools/mapdev.py verify normal $base
 python tools/mapdev.py inspect normal $base work/normal --mpqcli $mpq
 python -m unittest discover -s tests -v
 ```
 
-For the Lab, use the `lab` profile and `maps\HOTE.New.Dawn.0.58.Lab.w3x` with a fresh extraction folder. The `verify` command checks the input map’s SHA-256 without requiring mpqcli. The exact archived 0.57b Reforged inputs also work with their matching profiles.
+For the historical Lab, use the `lab` profile and `maps\HOTE.New.Dawn.0.58.Lab.w3x` with a fresh extraction folder. It is not a 0.60 Lab. To verify Legacy 0.58b use `python tools/mapdev.py verify legacy maps\HOTE.New.Dawn.Legacy.0.58b.w3x`. The `verify` command checks SHA-256 without requiring mpqcli. Exact archived 0.58 Reforged and Legacy and 0.57b Reforged inputs also work with their matching profiles. Map scripts and packing of older-client candidates need the compatibility review below; do not treat the modern example as a complete Legacy release pipeline.
 
 ## Read the source
 
