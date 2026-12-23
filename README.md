@@ -1,6 +1,6 @@
 # Hero of the Empire: New Dawn
 
-**[📋 Changelog / patch notes](CHANGELOG.md)** · **[⬇️ Latest release and downloads](https://github.com/ConRelly/hote-new-dawn/releases/latest)** · [Report an issue](https://github.com/ConRelly/hote-new-dawn/issues/new/choose)
+**[📋 Changelog / patch notes](CHANGELOG.md)** · **[⬇️ Latest release and downloads](https://github.com/ConRelly/hote-new-dawn/releases/latest)** · [Report an issue](https://github.com/ConRelly/hote-new-dawn/issues/new/choose) · **[❤️ Support New Dawn on Patreon](https://www.patreon.com/cw/conrelly)**
 
 New Dawn continues Darky 0.56c as a custom map for Warcraft III. Choose the Reforged map, its Lab for controlled testing, or the Legacy edition for older Frozen Throne clients.
 
