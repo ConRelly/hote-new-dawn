@@ -1,5 +1,9 @@
 # HOTE: New Dawn 0.58
 
+Enjoying the map? [Support New Dawn's ongoing development on Patreon](https://www.patreon.com/cw/conrelly). Thank you for playing!
+
+[Project home](README.md) · [Release history and downloads](https://github.com/ConRelly/hote-new-dawn/releases)
+
 ## Fixes
 
 - **Reforged Custom HUD inventory.** Equipped-item icons display again. In 0.57b, the icons could be blank while their Ready or Passive labels still appeared.
