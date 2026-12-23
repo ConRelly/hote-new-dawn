@@ -169,6 +169,11 @@ The endgame has five new Final Boss encounters, and they really are a different 
 - Existing late bosses, including Hades and the Incarnation of the Dark, received combat and progression changes. The Abyss Incarnation earns experience and can spawn with a randomized set of Growth items.
 - After Aiolos falls, the enemy base cannot hold up the endgame indefinitely. The next encounters can advance even if the remaining enemy base or Incarnation is left alive for too long.
 
+### Existing boss reworks
+
+- **Hades:** replaced the old missing-HP life drain with direct life loss of 30,000 plus 0.03% of Hades's own missing HP at each attack start, including at full health. His base weapon interval changed from 3.5s to 1.8s, with another 3 native attack-speed percentage points per 1% HP missing (normal attack-speed caps and slows still apply). He also has a dodgeable anti-kiting Blink with a visible ground warning, followed by a normal attack if he can reach the target safely.
+- **Gold Bahamut:** replaced the old attack-start life drain with weapon Rage. Each 1% of missing HP adds 5% weapon damage on a landed attack (3.5x at half HP), including native critical hits, before normal defenses. The old automatic +100 armor and forced attack order from the drain are gone. Base stats and native attack speed, critical strike and Spell Shield remain unchanged.
+
 ### Combat and anti-stalling changes
 
 - Bosses respond to damage from beyond their normal acquisition range. Long-range item auras or spells no longer provide a reliable way to damage a boss without drawing a response.
