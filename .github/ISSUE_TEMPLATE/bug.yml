@@ -9,7 +9,8 @@ body:
     id: version
     attributes:
       label: Map and Warcraft III version
-      placeholder: New Dawn 0.57 or Lab, Warcraft III patch, Classic or HD graphics
+      description: Give the exact .w3x filename and edition (Reforged Normal, matching Lab, or Legacy), Warcraft III patch, and graphics setting if applicable.
+      placeholder: Exact map filename, client patch, Classic or HD graphics
     validations:
       required: true
   - type: textarea
@@ -29,4 +30,8 @@ body:
     id: evidence
     attributes:
       label: Evidence
-      description: A screenshot, replay timestamp, or verified log excerpt can help. Remove personal details before uploading.
+      description: >-
+        A screenshot, replay timestamp, or verified log excerpt can help.
+        For lag or freezes, include match time and whether other players froze too.
+        On Reforged, see the [lag reporting guide](https://github.com/ConRelly/hote-new-dawn/blob/main/docs/TESTING.md#reporting-lag-or-freezes-reforged-060-and-newer): attach a -meter screenshot if the panel was already active, or provide a replay timestamp if it was not.
+        Remove personal details before uploading.
