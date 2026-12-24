@@ -1,5 +1,9 @@
 # Hero of the Empire: New Dawn 0.60
 
+[![Download map](https://img.shields.io/badge/DOWNLOAD%20MAP-238636?style=for-the-badge)](https://github.com/ConRelly/hote-new-dawn#downloads)
+
+Choose your version and get installation instructions on the [download page](https://github.com/ConRelly/hote-new-dawn#downloads).
+
 A big update for New Dawn! Lots of new items, a much bigger Abyss endgame, and a bunch of changes to make playing and building your hero more comfortable.
 
 ## TL;DR

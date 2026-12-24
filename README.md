@@ -2,6 +2,8 @@
 
 **[📋 Changelog / patch notes](CHANGELOG.md)** · **[⬇️ Reforged 0.60 download](https://github.com/ConRelly/hote-new-dawn/releases/download/v0.60/HOTE.New.Dawn.0.60.w3x)** · [Report an issue](https://github.com/ConRelly/hote-new-dawn/issues/new/choose)
 
+## Downloads
+
 [![Support on Patreon](https://img.shields.io/badge/Support%20on%20Patreon-FF424D?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/cw/conrelly)
 
 New Dawn continues Darky 0.56c as a custom map for Warcraft III. Choose the Reforged map, its Lab for controlled testing, or the Legacy edition for older Frozen Throne clients.
