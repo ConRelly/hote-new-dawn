@@ -28,17 +28,21 @@ Growth Levels are already part of New Dawn. This update adds 75 new Growth versi
 - Several items have unique actives, passives, cooldowns and acquisition paths. The original Classic version is not automatically changed to match its Growth version.
 
 <details>
-<summary>Show all 75 new Growth item names (spoiler)</summary>
+<summary>Show all 75 new Growth items and acquisition hints (spoiler)</summary>
+
+Quick source hints, not a complete drop table. In Abyss, eligible sources can award Growth versions instead of the original items. Many Blacksmith items can also appear in boss loot. For numbered recipes, check the in-game **Hidden Recipes** list.
 
 **Uncolored (1)**
 
-- ![Uncolored](docs/changelog/colors/default.svg) Corrupted Sword (Growth)
+- ![Uncolored](docs/changelog/colors/default.svg) Corrupted Sword (Growth) — *Special Shop / shop recipe.*
 
 **Green (20)**
 
+All of these are Blacksmith merges. Check the Blacksmith's recipes for the common ones; a few harder combinations are listed below.
+
 - ![Green](docs/changelog/colors/20c000.svg) Adamantium War Maul (Growth)
-- ![Green](docs/changelog/colors/20c000.svg) Aegle (Growth)
-- ![Green](docs/changelog/colors/20c000.svg) Decapitator III (Growth)
+- ![Green](docs/changelog/colors/20c000.svg) Aegle (Growth) — *Blacksmith: Heart Container + Sacred Sphere of Vitality + Atlas + Heart of Searinox recipe.*
+- ![Green](docs/changelog/colors/20c000.svg) Decapitator III (Growth) — *Blacksmith: Decapitator II + Rune Axe + Assassin Lance.*
 - ![Green](docs/changelog/colors/20c000.svg) Defender (Growth)
 - ![Green](docs/changelog/colors/20c000.svg) Divine Gloves (Growth)
 - ![Green](docs/changelog/colors/20c000.svg) Diviner Armor (Growth)
@@ -47,87 +51,87 @@ Growth Levels are already part of New Dawn. This update adds 75 new Growth versi
 - ![Green](docs/changelog/colors/20c000.svg) Elite Rune Gloves (Growth)
 - ![Green](docs/changelog/colors/20c000.svg) Elite Rune Shield (Growth)
 - ![Green](docs/changelog/colors/20c000.svg) Elite Rune Sword (Growth)
-- ![Green](docs/changelog/colors/20c000.svg) Figurine of Ultimatum (Growth)
+- ![Green](docs/changelog/colors/20c000.svg) Figurine of Ultimatum (Growth) — *Blacksmith: Figurine of Magnificence + Mystic Scroll of Strength + A. Ring + Scepter of Wisdom + Perfect Sapphire.*
 - ![Green](docs/changelog/colors/20c000.svg) Genocidal Axe (Growth)
-- ![Green](docs/changelog/colors/20c000.svg) Golden Sword (Growth)
+- ![Green](docs/changelog/colors/20c000.svg) Golden Sword (Growth) — *Blacksmith: Blessing Sword + Perfect Topaz.*
 - ![Green](docs/changelog/colors/20c000.svg) Impale Armor (Growth)
-- ![Green](docs/changelog/colors/20c000.svg) Mana Crystal (Growth)
+- ![Green](docs/changelog/colors/20c000.svg) Mana Crystal (Growth) — *Blacksmith: The Pulsar + Greater Mana Talisman + Eidyia.*
 - ![Green](docs/changelog/colors/20c000.svg) Mystic Figurine (Growth)
 - ![Green](docs/changelog/colors/20c000.svg) Necklace of Divinity (Growth)
-- ![Green](docs/changelog/colors/20c000.svg) Shining Moon Armor (Growth)
-- ![Green](docs/changelog/colors/20c000.svg) Unholy Crystal (Growth)
+- ![Green](docs/changelog/colors/20c000.svg) Shining Moon Armor (Growth) — *Blacksmith: Moon Armor + Lavahand Gauntlets + Steel Armor + Quality Armor.*
+- ![Green](docs/changelog/colors/20c000.svg) Unholy Crystal (Growth) — *Blacksmith: Spiked Armor + Perfect Emerald + Perfect Ruby.*
 
 **Blue (8)**
 
-- ![Blue](docs/changelog/colors/0042ff.svg) Ares (Growth)
-- ![Blue](docs/changelog/colors/0042ff.svg) Blue Weapon (Growth)
-- ![Blue](docs/changelog/colors/0042ff.svg) Decapitator IV (Growth)
-- ![Blue](docs/changelog/colors/0042ff.svg) ![Red](docs/changelog/colors/ff0000.svg) Glacial (Growth) Hell
-- ![Blue](docs/changelog/colors/0042ff.svg) God's Guard Shell (Growth)
-- ![Blue](docs/changelog/colors/0042ff.svg) Holy Veteran Armor (Growth)
-- ![Blue](docs/changelog/colors/0042ff.svg) Mithril Glaive (Growth)
-- ![Blue](docs/changelog/colors/0042ff.svg) Nosferatu Sword (Growth)
+- ![Blue](docs/changelog/colors/0042ff.svg) Ares (Growth) — *Blacksmith: Decapitator IV + Heart of Searinox (lvl 1) + Perfect Sapphire.*
+- ![Blue](docs/changelog/colors/0042ff.svg) Blue Weapon (Growth) — *Hidden Recipes #5: Blue Deity + Final Weapon + Golden Helm recipe.*
+- ![Blue](docs/changelog/colors/0042ff.svg) Decapitator IV (Growth) — *Blacksmith: Decapitator III + Perfect Topaz.*
+- ![Blue](docs/changelog/colors/0042ff.svg) ![Red](docs/changelog/colors/ff0000.svg) Glacial (Growth) Hell — *Hidden Recipes #10: Blue Deity + Volcanic Sword + Glacial Sword + Heart of Searinox recipe.*
+- ![Blue](docs/changelog/colors/0042ff.svg) God's Guard Shell (Growth) — *Blacksmith: Gods Atom + Sacred Guard Shell + Kratos.*
+- ![Blue](docs/changelog/colors/0042ff.svg) Holy Veteran Armor (Growth) — *Hidden Recipes #12: Perfect Sapphire + Golden Helm + Veteran Armor + 90k gold.*
+- ![Blue](docs/changelog/colors/0042ff.svg) Mithril Glaive (Growth) — *Boss loot, e.g. Guardian of Tides or Alduin.*
+- ![Blue](docs/changelog/colors/0042ff.svg) Nosferatu Sword (Growth) — *Blacksmith: Rune Sword + Nosferatu Fangs + Royal Emblem.*
 
 **Cyan (17)**
 
-- ![Cyan](docs/changelog/colors/00ffff.svg) Ancient Circe book (Growth)
-- ![Cyan](docs/changelog/colors/00ffff.svg) Atlas Sky Holder (Growth)
-- ![Cyan](docs/changelog/colors/00ffff.svg) Byatis Scythe (Growth)
-- ![Cyan](docs/changelog/colors/00ffff.svg) Celestial Armor (Growth)
-- ![Cyan](docs/changelog/colors/00ffff.svg) Death Wand (Growth)
-- ![Cyan](docs/changelog/colors/00ffff.svg) Eye of Horus (Growth)
-- ![Cyan](docs/changelog/colors/00ffff.svg) Final Deity (Growth)
-- ![Cyan](docs/changelog/colors/00ffff.svg) Gods Potion (Growth)
-- ![Cyan](docs/changelog/colors/00ffff.svg) Golden Idol (Growth)
-- ![Cyan](docs/changelog/colors/00ffff.svg) Heart of Osiris (Growth)
-- ![Cyan](docs/changelog/colors/00ffff.svg) Leonic Madness (Growth)
-- ![Cyan](docs/changelog/colors/00ffff.svg) Nephthys Wing (Growth)
-- ![Cyan](docs/changelog/colors/00ffff.svg) Prometheus Staff (Growth)
-- ![Cyan](docs/changelog/colors/00ffff.svg) Runestone Armor (Growth)
-- ![Cyan](docs/changelog/colors/00ffff.svg) Soul Reaper (Growth)
-- ![Cyan](docs/changelog/colors/00ffff.svg) Supreme (Growth)
-- ![Cyan](docs/changelog/colors/00ffff.svg) Truth (Growth)
+- ![Cyan](docs/changelog/colors/00ffff.svg) Ancient Circe book (Growth) — *Hidden Recipes #21: Belphegor's Circe Book + upgraded Kan Staff + 25k gold.*
+- ![Cyan](docs/changelog/colors/00ffff.svg) Atlas Sky Holder (Growth) — *Hidden Recipes #4: Atlas + Divine Rune + Heart Container + Atlas recipe.*
+- ![Cyan](docs/changelog/colors/00ffff.svg) Byatis Scythe (Growth) — *Hidden Recipes #2: Byatis Coxa + Double Edge + Blue Deity + Heart of Searinox recipe.*
+- ![Cyan](docs/changelog/colors/00ffff.svg) Celestial Armor (Growth) — *Rare higher-level boss loot; Divine Dragon is one source.*
+- ![Cyan](docs/changelog/colors/00ffff.svg) Death Wand (Growth) — *Special Shop or Hidden Recipes #11.*
+- ![Cyan](docs/changelog/colors/00ffff.svg) Eye of Horus (Growth) — *Rare boss loot, including Divine Dragon.*
+- ![Cyan](docs/changelog/colors/00ffff.svg) Final Deity (Growth) — *Hidden Recipes #6: Blue Weapon + Blue Deity + Final Weapon + Heart of Searinox recipe.*
+- ![Cyan](docs/changelog/colors/00ffff.svg) Gods Potion (Growth) — *Hidden Recipes #3: Lyra + Lora + Solea + Copla potions + 80k gold.*
+- ![Cyan](docs/changelog/colors/00ffff.svg) Golden Idol (Growth) — *Rare boss loot, including Belphegor and Lord of Fire and Ice.*
+- ![Cyan](docs/changelog/colors/00ffff.svg) Heart of Osiris (Growth) — *Psychic Sheep or level 200+ boss loot pool.*
+- ![Cyan](docs/changelog/colors/00ffff.svg) Leonic Madness (Growth) — *Rare higher-level neutral enemy loot.*
+- ![Cyan](docs/changelog/colors/00ffff.svg) Nephthys Wing (Growth) — *Hidden Recipes #13: Wind + Dragon Wing + Zeral Amulet.*
+- ![Cyan](docs/changelog/colors/00ffff.svg) Prometheus Staff (Growth) — *Rare level 100+ neutral enemy loot.*
+- ![Cyan](docs/changelog/colors/00ffff.svg) Runestone Armor (Growth) — *The Traitor quest.*
+- ![Cyan](docs/changelog/colors/00ffff.svg) Soul Reaper (Growth) — *Rare boss loot, e.g. Lord of Darkness, First Mage or Divine Dragon.*
+- ![Cyan](docs/changelog/colors/00ffff.svg) Supreme (Growth) — *Special Shop or Hidden Recipes #1.*
+- ![Cyan](docs/changelog/colors/00ffff.svg) Truth (Growth) — *Hidden Recipes #9: Rod of The Holy Star + Atlas + Gladiator Armor + Diamond of Knowledge (lvl 1).*
 
 **Gold (4)**
 
-- ![Gold](docs/changelog/colors/ffcc00.svg) Battle Hearth (Growth)
-- ![Gold](docs/changelog/colors/ffcc00.svg) Commander's Voice (Growth)
-- ![Gold](docs/changelog/colors/ffcc00.svg) The Last Ultima (Growth) (lvl 3)
-- ![Gold](docs/changelog/colors/ffcc00.svg) The Legacy (Growth)
+- ![Gold](docs/changelog/colors/ffcc00.svg) Battle Hearth (Growth) — *Boss loot, e.g. Skeletal King, Pyromancer or Guardian of Tides.*
+- ![Gold](docs/changelog/colors/ffcc00.svg) Commander's Voice (Growth) — *Hidden Recipes #20: True Commander Wish + Unholy Gloves + 22k gold.*
+- ![Gold](docs/changelog/colors/ffcc00.svg) The Last Ultima (Growth) (lvl 3) — *Special Shop / shop recipe.*
+- ![Gold](docs/changelog/colors/ffcc00.svg) The Legacy (Growth) — *Hidden Recipes #8: Divine Rune + Heart of Searinox (lvl 2: All Stats) + Legacy.*
 
 **Purple (2)**
 
-- ![Purple](docs/changelog/colors/7777aa.svg) The Flammard (Growth)
-- ![Purple](docs/changelog/colors/7777aa.svg) True Raven Sword (Growth)
+- ![Purple](docs/changelog/colors/7777aa.svg) The Flammard (Growth) — *Boss Hunter item: earn 100 charges through boss participation and evolve it in Abyss.*
+- ![Purple](docs/changelog/colors/7777aa.svg) True Raven Sword (Growth) — *Blacksmith: Elite Rune Axe (Rune Axe + Perfect Topaz) + Raven Sword (Forgotten Village, refuse the Elder's gold). Also level 200+ boss loot.*
 
 **Red (5)**
 
-- ![Red](docs/changelog/colors/ff0000.svg) Dragon Plate Armor (Growth)
-- ![Red](docs/changelog/colors/ff0000.svg) Dragonbane (Growth)
-- ![Red](docs/changelog/colors/ff0000.svg) Hell Scythe (Growth)
-- ![Red](docs/changelog/colors/ff0000.svg) ![Gold](docs/changelog/colors/ffcc00.svg) Mugen (Growth) (lvl 2)
-- ![Red](docs/changelog/colors/ff0000.svg) Muramasa (Growth)
+- ![Red](docs/changelog/colors/ff0000.svg) Dragon Plate Armor (Growth) — *Alduin (forest dragon).*
+- ![Red](docs/changelog/colors/ff0000.svg) Dragonbane (Growth) — *Hidden Recipes #16: Artemis Knowledge + Tizona + Heart of Searinox (lvl 2: AGI) + Dragon Slayer + 155k gold.*
+- ![Red](docs/changelog/colors/ff0000.svg) Hell Scythe (Growth) — *Special Shop or Hidden Recipes #14.*
+- ![Red](docs/changelog/colors/ff0000.svg) ![Gold](docs/changelog/colors/ffcc00.svg) Mugen (Growth) (lvl 2) — *Special Shop or Hidden Recipes #7: Mugen (lvl 1) + Bloody Katana.*
+- ![Red](docs/changelog/colors/ff0000.svg) Muramasa (Growth) — *Artifacts worth collecting quest.*
 
 **Black (18)**
 
-- ![Black](docs/changelog/colors/000000.svg) Archangel (Growth)
-- ![Black](docs/changelog/colors/000000.svg) Black Deity (Growth)
-- ![Black](docs/changelog/colors/000000.svg) Darkness Mask (Growth)
-- ![Black](docs/changelog/colors/000000.svg) Death Scythe (Growth)
-- ![Black](docs/changelog/colors/000000.svg) Death's Contract (Growth)
-- ![Black](docs/changelog/colors/000000.svg) Deathless (Growth)
-- ![Black](docs/changelog/colors/000000.svg) Doombringer (Growth)
-- ![Black](docs/changelog/colors/000000.svg) End Bringer (Growth)
-- ![Black](docs/changelog/colors/000000.svg) Eradication Relic (Growth)
-- ![Black](docs/changelog/colors/000000.svg) Fearless (Growth)
-- ![Black](docs/changelog/colors/000000.svg) God Slayer (Growth)
-- ![Black](docs/changelog/colors/000000.svg) Heavens (Growth)
-- ![Black](docs/changelog/colors/000000.svg) Nirvana (Growth)
-- ![Black](docs/changelog/colors/000000.svg) Riddle of Onyx (Growth)
-- ![Black](docs/changelog/colors/000000.svg) Sharis Starfire (Growth)
-- ![Black](docs/changelog/colors/000000.svg) Spear of Gods (Growth)
-- ![Black](docs/changelog/colors/000000.svg) The Pulsar (Growth)
-- ![Black](docs/changelog/colors/000000.svg) Undefeated (Growth)
+- ![Black](docs/changelog/colors/000000.svg) Archangel (Growth) — *Rare level 100+ neutral enemy loot.*
+- ![Black](docs/changelog/colors/000000.svg) Black Deity (Growth) — *Hidden Recipes #15: Red + Green + Blue Deity (150k gold actual fee).*
+- ![Black](docs/changelog/colors/000000.svg) Darkness Mask (Growth) — *Boss loot, e.g. Lord of Darkness, Earth and Storm Elementalist or Psychic Sheep.*
+- ![Black](docs/changelog/colors/000000.svg) Death Scythe (Growth) — *Lord of Darkness.*
+- ![Black](docs/changelog/colors/000000.svg) Death's Contract (Growth) — *Rare level 110+ neutral boss loot.*
+- ![Black](docs/changelog/colors/000000.svg) Deathless (Growth) — *Rare boss loot, including Belphegor, Omega and Divine Dragon.*
+- ![Black](docs/changelog/colors/000000.svg) Doombringer (Growth) — *Rune Sword Recipe + Eye of Horus + Runestone Greatsword (10+ charges) + 250k gold. Also level 200+ boss loot.*
+- ![Black](docs/changelog/colors/000000.svg) End Bringer (Growth) — *Mission reward or Hades.*
+- ![Black](docs/changelog/colors/000000.svg) Eradication Relic (Growth) — *Boss loot, including Hades or Omega.*
+- ![Black](docs/changelog/colors/000000.svg) Fearless (Growth) — *Choose from Ancient Relic.*
+- ![Black](docs/changelog/colors/000000.svg) God Slayer (Growth) — *Rare level 98+ neutral enemy loot.*
+- ![Black](docs/changelog/colors/000000.svg) Heavens (Growth) — *Choose from Ancient Relic.*
+- ![Black](docs/changelog/colors/000000.svg) Nirvana (Growth) — *Rare level 116+ neutral enemy loot or Laika.*
+- ![Black](docs/changelog/colors/000000.svg) Riddle of Onyx (Growth) — *Ninja bounty.*
+- ![Black](docs/changelog/colors/000000.svg) Sharis Starfire (Growth) — *Rare level 115+ neutral enemy loot.*
+- ![Black](docs/changelog/colors/000000.svg) Spear of Gods (Growth) — *Rare level 120+ neutral enemy loot; Divine Dragon is another source.*
+- ![Black](docs/changelog/colors/000000.svg) The Pulsar (Growth) — *Kel'Thuzad bounty or rare level 98+ neutral enemy loot.*
+- ![Black](docs/changelog/colors/000000.svg) Undefeated (Growth) — *Choose from Ancient Relic.*
 
 </details>
 
