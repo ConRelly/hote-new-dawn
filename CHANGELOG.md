@@ -1,8 +1,17 @@
-# Hero of the Empire: New Dawn 0.60
+# Hero of the Empire: New Dawn 0.60b
 
 [![Download map](https://img.shields.io/badge/DOWNLOAD%20MAP-238636?style=for-the-badge)](https://github.com/ConRelly/hote-new-dawn/blob/main/README.md#downloads)
 
 Choose your version and get installation instructions on the [download page](https://github.com/ConRelly/hote-new-dawn/blob/main/README.md#downloads).
+
+## 0.60b hotfix
+
+- Fixed a late-boss progression issue that could leave players stuck after Death, Michael, Laika or Psychic Sheep. The next boss retains its original timer, and failed spawns are retried instead of losing progression.
+- Aiolos and Moran now correctly appear only in Abyss, matching Alpha Predator, Cosmos and Sword Master (-challenge).
+- Fixed related stronghold and Incarnation progression for overlapping late boss encounters.
+- Normal and matching Lab updated. Legacy is unchanged. Use 0.60b for new matches.
+
+## 0.60 update
 
 A big update for New Dawn! Lots of new items, a much bigger Abyss endgame, and a bunch of changes to make playing and building your hero more comfortable.
 

@@ -1,6 +1,6 @@
 # Map source guide
 
-Start with the archive from the report. 0.60 Reforged and Legacy 0.58b are separate releases. The matching Reforged 0.60 Lab adds testing controls not present in 0.60 Normal. Older Lab versions are historical controls. Use filename and SHA-256 to distinguish them. [Current map hashes](../maps/README.md)
+Start with the archive from the report. 0.60b Reforged and Legacy 0.58b are separate releases. The matching Reforged 0.60b Lab adds testing controls not present in 0.60b Normal. Older Lab versions are historical controls. Use filename and SHA-256 to distinguish them. [Current map hashes](../maps/README.md)
 
 Use the [knowledge base](knowledge/README.md) for the expected behavior and exact JASS entry points for each system.
 

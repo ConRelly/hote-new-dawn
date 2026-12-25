@@ -1,6 +1,6 @@
 # New Dawn knowledge base
 
-Current public versions are **New Dawn 0.60 Reforged** and **New Dawn Legacy 0.58b**. Older notes identify their historical reference builds explicitly; treat them as leads and confirm behavior in the actual reported version. Reforged 0.60 has a matching 0.60 Lab for controlled checks. The 0.58 Lab is a historical resource, not a substitute.
+Current public versions are **New Dawn 0.60b Reforged** and **New Dawn Legacy 0.58b**. Older notes identify their historical reference builds explicitly; treat them as leads and confirm behavior in the actual reported version. Reforged 0.60b has a matching 0.60b Lab for controlled checks. The 0.58 Lab is a historical resource, not a substitute.
 
 | Report or question | Start here |
 | --- | --- |
@@ -11,7 +11,7 @@ Current public versions are **New Dawn 0.60 Reforged** and **New Dawn Legacy 0.5
 | HUD, belt, lost hotkeys, Compact, minimap, or desync | [HUD and multiplayer](HUD_AND_MULTIPLAYER.md) |
 | Writing skill tooltips or checking a tooltip report | [Skill tooltips](SKILL_TOOLTIPS.md) |
 | Mine XP, Pure Gold, Flak Cannon, or Titan tokens and research | [Worker and Titans](WORKER_AND_TITANS.md) |
-| Reforged 0.60 new Growth gear, Final Artifact, meter, boss and setup changes; Legacy 0.58b scope | [Current release mechanics](CURRENT_RELEASE.md) |
+| Reforged 0.60b new Growth gear, Final Artifact, meter, boss and setup changes; Legacy 0.58b scope | [Current release mechanics](CURRENT_RELEASE.md) |
 | How to turn a report into a runnable check | [Reproduction cases](REPRODUCTION_CASES.md) |
 
 ## Identify the build

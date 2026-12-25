@@ -4,7 +4,7 @@ Record map filename, SHA-256 if available, client patch, Reforged Classic or HD 
 
 ## Lab
 
-The public 0.60 Lab is the matching Reforged 0.60 controlled testing map. Open it in a local custom game. Earlier Lab builds are historical and must not substitute for the current matching pair. Type `-lab help` in chat for the installed command set. Useful starting points include:
+The public 0.60b Lab is the matching Reforged 0.60b controlled testing map. Open it in a local custom game. Earlier Lab builds are historical and must not substitute for the current matching pair. Type `-lab help` in chat for the installed command set. Useful starting points include:
 
 - `-lab hero NAME` to find and select a hero.
 - `-lab item NAME` to find or grant an item.

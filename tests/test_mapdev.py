@@ -19,8 +19,8 @@ import native_script
 class MapDevTests(unittest.TestCase):
     def test_bundled_maps_match_current_pins(self):
         names = {
-            "normal": "HOTE.New.Dawn.0.60.w3x",
-            "lab": "HOTE.New.Dawn.0.60.Lab.w3x",
+            "normal": "HOTE.New.Dawn.0.60b.w3x",
+            "lab": "HOTE.New.Dawn.0.60b.Lab.w3x",
             "legacy": "HOTE.New.Dawn.Legacy.0.58b.w3x",
         }
         for profile, name in names.items():
@@ -31,8 +31,10 @@ class MapDevTests(unittest.TestCase):
     def test_historical_lab_pin_and_profile_isolation(self):
         old = "5ee2ac0847b240ae21e30c1b64c207a9b12b359d41ca1f3f4eabab4c65d938b7"
         self.assertIn(old, mapdev.ARCHIVED_PROFILES["lab"])
+        self.assertEqual(mapdev.verify("normal", ROOT / "maps" / "HOTE.New.Dawn.0.60.w3x"), "036559d0479acc603ae66bdbb4ab5ec5299a1c81b9350748a8e4c44afd6aeec0")
+        self.assertEqual(mapdev.verify("lab", ROOT / "maps" / "HOTE.New.Dawn.0.60.Lab.w3x"), "dc4e4a8aea5addf82bb29f48464f1556f239655ab4fd1cfb88e6fab6c27e113a")
         self.assertNotEqual(mapdev.PROFILES["normal"], mapdev.PROFILES["lab"])
-        current = ROOT / "maps" / "HOTE.New.Dawn.0.60.Lab.w3x"
+        current = ROOT / "maps" / "HOTE.New.Dawn.0.60b.Lab.w3x"
         with self.assertRaisesRegex(ValueError, "normal input SHA-256 mismatch"):
             mapdev.verify("normal", current)
         old_file = ROOT / "maps" / "HOTE.New.Dawn.0.58.Lab.w3x"

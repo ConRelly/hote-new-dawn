@@ -1,6 +1,13 @@
 # Current release mechanics
 
-The current public editions are Reforged 0.60 (HD and Classic graphics) and Legacy 0.58b for older Frozen Throne clients. Reforged 0.60 Normal and matching 0.60 Lab are the same-version release pair, with distinct identities and diagnostic scopes. Use [the exact archive checksums](../../maps/README.md) before applying observations from another edition or older Lab. Lab can reproduce controlled effects quickly; verify ordinary progression and shared gameplay in Normal when setup shortcuts could affect the result.
+The current public editions are Reforged 0.60b (HD and Classic graphics) and Legacy 0.58b for older Frozen Throne clients. Reforged 0.60b Normal and matching 0.60b Lab are the same-version release pair, with distinct identities and diagnostic scopes. Use [the exact archive checksums](../../maps/README.md) before applying observations from another edition or older Lab. Lab can reproduce controlled effects quickly; verify ordinary progression and shared gameplay in Normal when setup shortcuts could affect the result.
+
+## Reforged 0.60b hotfix
+
+- Late lane progression uses the existing synchronized game clock as its authority. Death, Michael, Laika, Psychic Sheep and Gold Bahamut retain their original fallback and kill-shortened delays. Exact successful actor creation commits each stage; failed births retry without creating duplicate encounters or rewarding old bosses twice. Countdown UI does not control whether an encounter advances.
+- Aiolos and Moran now require Abyss, as do the existing Alpha Predator, Cosmos, and live Sword Master challenge routes. Lab practice remains separate.
+- A stronghold restored after Aiolos's defeat inherits the original collapse deadline. Real stronghold death and subsequent Incarnation birth are matched by exact handles, with failed birth retries.
+- Both public maps passed both compiler targets and 1,043 packed-script scenario checks each. Native multiplayer acceptance remains separate; report the map filename, mode, Death's kill time and successor arrival time.
 
 ## Reforged 0.60
 

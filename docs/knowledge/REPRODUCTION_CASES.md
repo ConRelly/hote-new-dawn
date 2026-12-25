@@ -24,6 +24,10 @@ In Lab, use a fresh hero and record actual level, Growth Level, items, skill ran
 
 On Worker, compare the same mine tier in Classic and Turbo. Read the rate and gold gained over several ticks. Repeat after an attack-type change and mine upgrade. With another living ally, switch to Team and record each eligible hero's XP before and after. Use a known personal XP modifier or remove it for the control. See [Worker and Titans](WORKER_AND_TITANS.md).
 
-## Reforged 0.60 current checks
+## Post-Death progression stalls (0.60b)
+
+In a real match, record Death's arrival and defeat. A successful early kill advances to Michael after 50 seconds; if Death remains alive, Michael arrives after 10 minutes from Death's spawn. A kill close to the existing deadline must not extend it. Repeat for Laika, Psychic Sheep and Gold Bahamut, and check that older overlapping bosses cannot start a second successor. The ND060LaneTick / AP143LiveSpawn path is authoritative; Lab practice or raw-ID summons are not the live route. Compare Abyss with ordinary mode for the five Final Bosses. Submit your replay or match-time screenshot if it stalls.
+
+## Reforged 0.60b current checks
 
 Use the matching public Normal map. Select a non-default Move kills value, then verify unlock progress and both move actions with ordinary deaths. For Quick Cast, compare the same targeted item from Equipment and Belt, normal targeting, cancellation and ownership. To verify the Enchant menu, try `-ench` in both HUDs; use a valid Growth copy and check that insufficient fractional credit cannot spend. For lag reporting, enable `-meter` before the scene; do not infer FPS from event counts. See [current release mechanics](CURRENT_RELEASE.md).
