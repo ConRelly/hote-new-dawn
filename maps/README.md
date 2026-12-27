@@ -2,13 +2,18 @@
 
 | Map | SHA-256 |
 | --- | --- |
-| [New Dawn 0.60b (Reforged)](https://github.com/ConRelly/hote-new-dawn/releases/download/v0.60b/HOTE.New.Dawn.0.60b.w3x) | `e315fd68752680cf03dca717e4c2060ee38f939d33ac8405aefbdb5223f182b5` |
+| [New Dawn 0.61 (Reforged)](https://github.com/ConRelly/hote-new-dawn/releases/download/v0.61/HOTE.New.Dawn.0.61.w3x) | `764acb45a52206442d6a9cb503ccc925f053847ee3e57b4c9435aef688185790` |
+| [New Dawn 0.61 Lab](https://github.com/ConRelly/hote-new-dawn/releases/download/v0.61/HOTE.New.Dawn.0.61.Lab.w3x) | `9b3e42fb3b2d13d3ee015d3056a998aed72aa18e84cc2d60487b33201b295ad8` |
 | [New Dawn Legacy 0.58b](https://github.com/ConRelly/hote-new-dawn/releases/download/v0.58b-legacy/HOTE.New.Dawn.Legacy.0.58b.w3x) | `a8b643a41aea12f03ec068e60f4c8425102e3f94971b7a8194cab5ee6492e7fc` |
+
+The Reforged and Legacy editions have separate gameplay and compatibility scopes. Reforged 0.61 Normal and 0.61 Lab are a matched release pair, but different files: use Normal for ordinary matches and Lab for controlled testing. Legacy 0.58b stays unchanged. Everyone in a match needs the same file and a compatible client. Copy the matching .w3x to Warcraft III Maps/Custom.
+
+## Historical 0.60b files
+
+| Map | SHA-256 |
+| --- | --- |
+| [New Dawn 0.60b (Reforged)](https://github.com/ConRelly/hote-new-dawn/releases/download/v0.60b/HOTE.New.Dawn.0.60b.w3x) | `e315fd68752680cf03dca717e4c2060ee38f939d33ac8405aefbdb5223f182b5` |
 | [New Dawn 0.60b Lab](https://github.com/ConRelly/hote-new-dawn/releases/download/v0.60b/HOTE.New.Dawn.0.60b.Lab.w3x) | `f22a504b55d3152a4e4d52abf2eeda28c7400f4c6e61d868e603e867a7abfb7a` |
-
-The Reforged and Legacy editions have separate gameplay and compatibility scopes. Reforged 0.60b Normal and 0.60b Lab are a matched release pair, but different files: use Normal for ordinary matches and Lab for controlled testing. The Legacy 0.58b file preserves the prior Fate/Hidden Power lineage, the Chronos and Onyx corrections, and the proper release identity; use the exact checksum above.
-
-Copy the matching .w3x to your Warcraft III Maps/Custom folder and open it through Custom Games. Older versions remain on [Releases](https://github.com/ConRelly/hote-new-dawn/releases). Everyone in a match needs the same file and a compatible client.
 
 ## Historical 0.60 files
 

@@ -1,3 +1,98 @@
+# Hero of the Empire: New Dawn 0.61
+
+[![Download map](https://img.shields.io/badge/DOWNLOAD%20MAP-238636?style=for-the-badge)](https://github.com/ConRelly/hote-new-dawn/blob/main/README.md#downloads)
+[![Support on Patreon](https://img.shields.io/badge/Support%20on%20Patreon-FF424D?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/cw/conrelly)
+
+## TL;DR
+
+- **Two new Growth items** bring the total to 77. Ten Blacksmith recipes now have **1 in 5** odds of rolling Growth in Abyss.
+- **Harborym** drops guaranteed gems on the way to level 60. **Santa** trades his coal for gold, and **Rite** pays you for stocking the buyback shops.
+- **The new Custom HUD** puts your hero, stats and inventory together. Pick your own item hotkeys, inspect enemy gear and swap items with **Ctrl + NumPad**.
+- **Forge** drops from 200 to 85 seconds at max rank. Poison Spears give five times the permanent stats.
+- **Keep dodging Aiolos.** Each wave of Shard Spiral gets its own two-hit limit. And that little rock you used to hide behind? Cosmos can charge right over it.
+- Less repeated work in busy fights, especially when you're shredding boss armor.
+
+For **Warcraft III: Reforged**, with HD or Classic graphics. [Choose your map and see how to install it](https://github.com/ConRelly/hote-new-dawn/blob/main/README.md#downloads). Pick **Normal** for regular games or **Lab** for testing. Everyone in the lobby needs the same file. Legacy 0.58b stays separate.
+
+## New gear in Abyss
+
+**Celestial Sword** and **Eloquence of Hermes** now have Growth versions. Both can come from Blacksmith merges or eligible boss drops. You can still get the originals.
+
+<details>
+<summary>Show the two new items, recipes and damage examples</summary>
+
+**G** means the item’s Growth Level after enchanting. The examples below use the in-game formulas.
+
+- ![Green](docs/changelog/colors/20c000.svg) **Celestial Sword (Growth)** — Divine Sword + Royal Emblem + Rune Sword, with a **20%** Growth roll in Abyss. Also eligible from the **125+ effective boss level** one-time Growth loot pool (including Harborym's level 60 roll). Gives **16,800 HP + 350/G**, **160% attack speed** and a personal **+250% attack damage** aura that gains **0.2 percentage points/G**. At G200 that's **86,800 HP and +290% damage**.
+- ![Blue](docs/changelog/colors/0042ff.svg) **Eloquence of Hermes (Growth)** — Hermes + Sacred Sword, with a **20%** Growth roll in Abyss. Also eligible from the **100+ effective boss level** one-time Growth loot pool (including Harborym's level 59 and 60 rolls). Gives **1,500 AGI + 14/G** and **400 armor + 4/G**. When you start an attack against an enemy, deal Spell damage equal to **3× total AGI**, plus **0.025×/G**. At G200 that's **8× AGI**. Only the strongest copy supplies the multiplier.
+
+</details>
+
+**Better odds on hard crafts.** Ten Blacksmith recipes now roll **20%** for Growth. That doubles the old 10% chance on returning items and includes both new ones. Other eligible merges stay at 10%.
+
+<details>
+<summary>Which ten get the 20% roll?</summary>
+
+Aegle, Ares, Celestial Sword, Doombringer, Elite Hell Grimoire, Eloquence of Hermes, Figurine of Ultimatum, God's Guard Shell, Mana Crystal and True Raven Sword.
+
+</details>
+
+**Mana Crystal (Growth)** now gives **11 INT/G**, up from 9. **Riddle of Onyx (Growth)** now applies its scaling damage aura to the wearer. The old card promised 0.5 percentage points/G, but players could get stuck at the Classic bonus. The new rate is **+70% damage plus 0.3 percentage points/G**, or **+130% at G200**.
+
+## Crafting and rewards
+
+**Blacksmith.** Forge's cooldown drops from **200 seconds at every rank** to **100 / 95 / 90 / 85 seconds**. Crafting Poison Spears with Throwing Weapons (`-TWP`) permanently grants **+5 STR, AGI and INT** per craft, or **+10 each in Turbo**. Borrowed Throwing Weapons gets the same bonus.
+
+**Harborym.** Beat him at each milestone for a guaranteed reward, once per match. If he skips a level, the next kill catches you up.
+
+| Harborym level | 10 | 20 | 30 | 40 | 50 | 60 |
+|---|---:|---:|---:|---:|---:|---:|
+| Reward | Gem Fragment | Gem Fragment 2 | Gem Fragment 3 | Sapphire Refined Fragments | Sapphire | Perfect Sapphire |
+
+That's **39 Gem Fragments' worth** across all six milestones. In Abyss, levels **58, 59 and 60** also give separate Growth loot rolls of **11%, 23% and 38%**. Each roll happens once, even if you keep killing him at 60.
+
+**Santa.** Presents can give a Gem Fragment or Zeral Amulet. The remaining coal outcome now pays **750 gold** or **1,500 in Turbo**. In Abyss, permanent attribute and max HP prizes are **5× bigger**. A single HP roll can give **500–4,000 HP**.
+
+**Rite cleanup.** After 20 seconds, the player who started cleanup gets **half the buyback price** for deposited gear. Common gear pays **100 gold** per item and costs **200** to reclaim. Use `-rite` for common loot, `-ritel` for legendary loot or `-riteall` for both. **Pick up Santa gear you want to keep.** `-rite` and `-riteall` also sell eligible Santa gear outright, for **1,050–4,500 gold** apiece. Growth items and Zeral Amulet stay on the ground. Stone and Granite Tokens are deposited in two-charge units; keep odd-charge stacks if you need the remainder.
+
+## Your HUD and item hotkeys
+
+**Try the Dock** with `-hud on`. Your portrait, HP, mana, combat stats, skills and inventory sit together along the bottom. The minimap starts at the lower left. Use **Hide** to tuck away the top controls, **Show** to bring them back, or `-hud off` to return to Classic.
+
+- Hover your level for XP to the next level and its Growth multiplier. Hover your stats for attack, defenses and regeneration. Use `-hudstyle split` to see base attributes and bonuses separately.
+- Select a visible enemy to inspect its mana and equipment. Hover an item to see what it's doing. Try it on Doom when he’s carrying a full inventory.
+- Open **Hotkeys**, choose one of six layouts (including **Native only** and **Right Grid**) or click a slot and press your preferred key. **Apply** saves the layout. **Esc** cancels capture and **Backspace** clears an optional key.
+
+| With your hero selected | What happens |
+|---|---|
+| NumPad 7/8, 4/5, 1/2 | Use the matching slot in the visible tray (Equipped or Belt). |
+| Ctrl + the same NumPad key | Swap that slot between Equipped and Belt from either tray. |
+| A letter already used by an active hero skill | The mapped skill takes priority over that item shortcut, even with Shift. |
+
+## Boss fights
+
+**Aiolos — Shard Spiral.** Each of the seven waves can hit you with up to two different shards. Even if you take two hits early, keep moving. Later waves can still get you. Damage per hit stays the same, and spent shards no longer flash a hit they didn't deal.
+
+**Aiolos and Cosmos.** Their flying charges can cross small ground obstacles where there's room to fly. We saw Cosmos clear a boulder in playtesting. Watch for the blue lightning on Aiolos when he takes off, then sidestep the lane. Cosmos also starts each life with **250,000 mana** and refills it when he reforms.
+
+## Fixes and performance
+
+- The Classic HUD uses shorter numbers for large stats and restores its minimap and stat rows when you switch back from Custom. Compact shows Heavy Weapons Specialist's **Unstable Projectile, Armor Shred and Overdrive** passives.
+- Move Here, To Saved and Swap fit better around the minimap. Holy gains, Belt and skill hovers are easier to read, and Enchant has a clearer backdrop.
+- Busy boss fights do less repeated damage and armor work, especially with **Armor Shred and Muramasa** together. Hunter keeps its lightning effect without replaying the full thunder sound on every rapid proc.
+
+**Known issue with two Growth Celestial Swords.** If you equip two unenchanted copies and then enchant one, the weaker aura can stick. Unequip and re-equip the enchanted sword to refresh it. The stronger bonus won consistently after re-equipping in our tests.
+
+## Lab only
+
+Want to test armor reduction? Select a custom dummy, stop the damage sample and use `-lab floor dummy`. Check `-lab floor status` or turn it off with `-lab floor dummy off`.
+
+[Report a bug](https://github.com/ConRelly/hote-new-dawn/issues/new/choose) · [Testing and lag screenshots](https://github.com/ConRelly/hote-new-dawn/blob/main/docs/TESTING.md)
+
+New Dawn is free to play. If you'd like to help cover development costs, you can [support the map on Patreon](https://www.patreon.com/cw/conrelly). Thanks for playing and sending us feedback!
+
+---
+
 # Hero of the Empire: New Dawn 0.60b
 
 [![Download map](https://img.shields.io/badge/DOWNLOAD%20MAP-238636?style=for-the-badge)](https://github.com/ConRelly/hote-new-dawn/blob/main/README.md#downloads)

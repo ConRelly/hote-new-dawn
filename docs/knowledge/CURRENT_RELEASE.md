@@ -1,6 +1,14 @@
 # Current release mechanics
 
-The current public editions are Reforged 0.60b (HD and Classic graphics) and Legacy 0.58b for older Frozen Throne clients. Reforged 0.60b Normal and matching 0.60b Lab are the same-version release pair, with distinct identities and diagnostic scopes. Use [the exact archive checksums](../../maps/README.md) before applying observations from another edition or older Lab. Lab can reproduce controlled effects quickly; verify ordinary progression and shared gameplay in Normal when setup shortcuts could affect the result.
+The current public editions are Reforged 0.61 (HD and Classic graphics) and Legacy 0.58b for older Frozen Throne clients. Reforged 0.61 Normal and matching 0.61 Lab are the same-version release pair, with distinct identities and diagnostic scopes. Use [the exact archive checksums](../../maps/README.md) before applying observations from another edition or older Lab. Lab can reproduce controlled effects quickly; verify ordinary progression and shared gameplay in Normal when setup shortcuts could affect the result.
+
+## Reforged 0.61
+
+- Custom Dock HUD, optional inventory hotkeys, stock NumPad and Ctrl+NumPad belt swaps; active skills take priority. Inspect visible enemy equipment/mana. Recheck differing local views in multiplayer.
+- 77 Growth variants, including Celestial Sword and Eloquence of Hermes. Ten hard Blacksmith merges at 20% in Abyss. Onyx aura scaling now +0.3 percentage points/G. Celestial and Onyx main recipient delivery tested in the predecessor private Lab; duplicate enchant refresh workaround documented in the changelog.
+- Harborym milestone gem drops and late Abyss Growth rolls, Santa gold in place of coal and 5x Abyss permanent attribute/HP rewards, Forge and Poison Spear improvements, Rite payouts and protected Growth/Zeral items.
+- Ranked armor-floor correction activates after one-time native qualification, with binary fallback; combat checks reduce repeated work. Modeled checks and owner reports are not measured FPS or native multiplayer proof.
+- Both 0.61 archives compiled for both API targets, matched every packed member to intended changes, and passed 1,043 packed-source progression scenarios each, plus public Normal command isolation. Exact public native startup and multiplayer remain unverified; R054 private native evidence is scoped to the tested mechanics. See the [changelog](../../CHANGELOG.md).
 
 ## Reforged 0.60b hotfix
 

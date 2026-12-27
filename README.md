@@ -1,6 +1,6 @@
 # Hero of the Empire: New Dawn
 
-**[📋 Changelog / patch notes](CHANGELOG.md)** · **[⬇️ Reforged 0.60b download](https://github.com/ConRelly/hote-new-dawn/releases/download/v0.60b/HOTE.New.Dawn.0.60b.w3x)** · [Report an issue](https://github.com/ConRelly/hote-new-dawn/issues/new/choose)
+**[📋 Changelog / patch notes](CHANGELOG.md)** · **[⬇️ Reforged 0.61 download](https://github.com/ConRelly/hote-new-dawn/releases/download/v0.61/HOTE.New.Dawn.0.61.w3x)** · [Report an issue](https://github.com/ConRelly/hote-new-dawn/issues/new/choose)
 
 ## Downloads
 
@@ -10,8 +10,8 @@ New Dawn continues Darky 0.56c as a custom map for Warcraft III. Choose the Refo
 
 | Download | Use it for |
 | --- | --- |
-| [New Dawn 0.60b](https://github.com/ConRelly/hote-new-dawn/releases/download/v0.60b/HOTE.New.Dawn.0.60b.w3x) | Regular Warcraft III: Reforged matches (HD or Classic graphics) |
-| [New Dawn 0.60b Lab](https://github.com/ConRelly/hote-new-dawn/releases/download/v0.60b/HOTE.New.Dawn.0.60b.Lab.w3x) | Map development and testing (Lab commands, test shortcuts and accelerated setup; not regular progression) |
+| [New Dawn 0.61](https://github.com/ConRelly/hote-new-dawn/releases/download/v0.61/HOTE.New.Dawn.0.61.w3x) | Regular Warcraft III: Reforged matches (HD or Classic graphics) |
+| [New Dawn 0.61 Lab](https://github.com/ConRelly/hote-new-dawn/releases/download/v0.61/HOTE.New.Dawn.0.61.Lab.w3x) | Map development and testing (Lab commands, test shortcuts and accelerated setup; not regular progression) |
 | [New Dawn Legacy 0.58b](https://github.com/ConRelly/hote-new-dawn/releases/download/v0.58b-legacy/HOTE.New.Dawn.Legacy.0.58b.w3x) | Separate older Frozen Throne edition, with 1.28.5 and 1.29.2-compatible script checks |
 
 Download the edition above or find the map files and checksums in [`maps/`](maps/). Put the `.w3x` in your Warcraft III `Maps/Custom` folder, usually under Documents, then host it through Custom Games. Use the same map file and a compatible client on all peers. [Release history](https://github.com/ConRelly/hote-new-dawn/releases) · [Changelog](CHANGELOG.md) · [Testing and lag reporting guide](docs/TESTING.md)
@@ -31,3 +31,5 @@ New Dawn is free to play. If you enjoy the map, optional [Patreon donations](htt
 
 - **Classic HUD cooldown display.** The blue fill can be smaller than the skill icon. This is visual and the skill cooldown works normally.
 - **Custom Compact cooldown display.** A stray blue square can occasionally appear near the upper-right corner. If it gets in the way, include your camera zoom and what was on cooldown when reporting it.
+
+- **Duplicate Celestial Sword Growth auras.** If the weaker aura remains after enchanting one of two equipped copies, unequip and re-equip the enchanted copy.

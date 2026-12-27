@@ -28,6 +28,10 @@ On Worker, compare the same mine tier in Classic and Turbo. Read the rate and go
 
 In a real match, record Death's arrival and defeat. A successful early kill advances to Michael after 50 seconds; if Death remains alive, Michael arrives after 10 minutes from Death's spawn. A kill close to the existing deadline must not extend it. Repeat for Laika, Psychic Sheep and Gold Bahamut, and check that older overlapping bosses cannot start a second successor. The ND060LaneTick / AP143LiveSpawn path is authoritative; Lab practice or raw-ID summons are not the live route. Compare Abyss with ordinary mode for the five Final Bosses. Submit your replay or match-time screenshot if it stalls.
 
-## Reforged 0.60b current checks
+## Reforged 0.61 current checks
 
 Use the matching public Normal map. Select a non-default Move kills value, then verify unlock progress and both move actions with ordinary deaths. For Quick Cast, compare the same targeted item from Equipment and Belt, normal targeting, cancellation and ownership. To verify the Enchant menu, try `-ench` in both HUDs; use a valid Growth copy and check that insufficient fractional credit cannot spend. For lag reporting, enable `-meter` before the scene; do not infer FPS from event counts. See [current release mechanics](CURRENT_RELEASE.md).
+
+### 0.61 duplicate aura enchant and Rite cleanup
+
+At high effective G, compare the wearer's white weapon basis and green bonus separately from direct STR gains. R054 private Lab confirmed the main Celestial Sword and Onyx Growth aura effects. When two Growth Celestial Swords are equipped and one is enchanted, the weaker aura can persist until re-equip. Compare both slot orders and cleanup; native public pair and multiplayer observations remain open. Stone and Granite Token stacks are deposited in two-charge units; retain odd-charge stacks if the remainder matters.
