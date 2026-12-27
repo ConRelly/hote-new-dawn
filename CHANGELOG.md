@@ -36,7 +36,7 @@ Aegle, Ares, Celestial Sword, Doombringer, Elite Hell Grimoire, Eloquence of Her
 
 </details>
 
-**Mana Crystal (Growth)** now gives **11 INT/G**, up from 9. **Riddle of Onyx (Growth)** now applies its scaling damage aura to the wearer. The old card promised 0.5 percentage points/G, but players could get stuck at the Classic bonus. The new rate is **+70% damage plus 0.3 percentage points/G**, or **+130% at G200**.
+**Mana Crystal (Growth)** now gives **11 INT/G**, up from 9. **Riddle of Onyx (Growth)** now correctly applies its scaling damage aura. Previously it always applied the Classic +70% damage bonus instead of the Growth bonus shown in the tooltip. The Growth rate is reduced from 0.5 to 0.3 percentage points/G, giving **+70% damage plus 0.3 percentage points/G**, or **+130% at G200**.
 
 ## Crafting and rewards
 
