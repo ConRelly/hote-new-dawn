@@ -8,9 +8,8 @@
 - **Two new Growth items** bring the total to 77. Ten Blacksmith recipes now have **1 in 5** odds of rolling Growth in Abyss.
 - **Harborym** drops guaranteed gems on the way to level 60. **Santa** trades his coal for gold, and **Rite** pays you for stocking the buyback shops.
 - **The new Custom HUD** puts your hero, stats and inventory together. Pick your own item hotkeys, inspect enemy gear and swap items with **Ctrl + NumPad**.
-- **Blacksmith:** Forge cooldown reduced from 200 to 85 seconds at max rank. Poison Spear crafting grants 5x permanent stats.
-- **Aiolos and Cosmos:** Shard Spiral's two-hit limit now applies per wave rather than per cast. Flying charges can cross ground obstacles.
-- **Combat optimizations:** Reduced repeated damage checks and armor-floor correction work, especially with Armor Shred and Muramasa.
+- **Blacksmith (BS):** Forge ultimate cooldown reduced to 100 / 95 / 90 / 85 seconds (from 200), allowing more crafting and gold generation. Poison Spear crafting grants 5x permanent stats.
+- **Performance:** Heavy Weapons Specialist's Armor Shred is optimized to reduce lag from rapid attacks against bosses, especially with other armor reduction effects such as Muramasa. Other boss damage checks were also optimized.
 
 For **Warcraft III: Reforged**, with HD or Classic graphics. [Choose your map and see how to install it](https://github.com/ConRelly/hote-new-dawn/blob/main/README.md#downloads). Pick **Normal** for regular games or **Lab** for testing. Everyone in the lobby needs the same file. Legacy 0.58b stays separate.
 
@@ -41,7 +40,7 @@ Aegle, Ares, Celestial Sword, Doombringer, Elite Hell Grimoire, Eloquence of Her
 
 ## Crafting and rewards
 
-**Blacksmith.** Forge's cooldown drops from **200 seconds at every rank** to **100 / 95 / 90 / 85 seconds**. Crafting Poison Spears with Throwing Weapons (`-TWP`) permanently grants **+5 STR, AGI and INT** per craft, or **+10 each in Turbo**. Borrowed Throwing Weapons gets the same bonus.
+**Blacksmith (BS).** Forge ultimate cooldown reduced from **200 seconds at every rank** to **100 / 95 / 90 / 85 seconds**, allowing more equipment merges and gold generation. Crafting Poison Spears with Throwing Weapons (`-TWP`) permanently grants **+5 STR, AGI and INT** per craft, or **+10 each in Turbo**. Borrowed Throwing Weapons gets the same bonus.
 
 **Harborym.** Beat him at each milestone for a guaranteed reward, once per match. If he skips a level, the next kill catches you up.
 
@@ -71,15 +70,15 @@ That's **39 Gem Fragments' worth** across all six milestones. In Abyss, levels *
 
 ## Boss fights
 
-**Aiolos — Shard Spiral.** Each of the seven waves can hit you with up to two different shards. Even if you take two hits early, keep moving. Later waves can still get you. Damage per hit stays the same, and spent shards no longer flash a hit they didn't deal.
+**Aiolos — Shard Spiral.** Each of the seven waves can hit you with up to two different shards. The two-hit limit now resets for each wave instead of applying to the entire cast. Damage per hit stays the same, and spent shards no longer flash a hit they didn't deal.
 
-**Aiolos and Cosmos.** Their flying charges can cross small ground obstacles where there's room to fly. We saw Cosmos clear a boulder in playtesting. Watch for the blue lightning on Aiolos when he takes off, then sidestep the lane. Cosmos also starts each life with **250,000 mana** and refills it when he reforms.
+**Aiolos and Cosmos.** Their flying charges can cross small ground obstacles where there's room to fly. We saw Cosmos clear a boulder in playtesting. Aiolos now has blue lightning visuals on takeoff. Cosmos also starts each life with **250,000 mana** and refills it when he reforms.
 
 ## Fixes and performance
 
 - The Classic HUD uses shorter numbers for large stats and restores its minimap and stat rows when you switch back from Custom. Compact shows Heavy Weapons Specialist's **Unstable Projectile, Armor Shred and Overdrive** passives.
 - Move Here, To Saved and Swap fit better around the minimap. Holy gains, Belt and skill hovers are easier to read, and Enchant has a clearer backdrop.
-- Busy boss fights do less repeated damage and armor work, especially with **Armor Shred and Muramasa** together. Hunter keeps its lightning effect without replaying the full thunder sound on every rapid proc.
+- Optimized **Heavy Weapons Specialist's Armor Shred**, especially at high attack speeds against bosses already near their armor floor, including when combined with **Muramasa**. Reduced repeated incoming damage checks for bosses. Hunter keeps its lightning effect without replaying the full thunder sound on every rapid proc.
 
 **Known issue with two Growth Celestial Swords.** If you equip two unenchanted copies and then enchant one, the weaker aura can stick. Unequip and re-equip the enchanted sword to refresh it. The stronger bonus won consistently after re-equipping in our tests.
 
