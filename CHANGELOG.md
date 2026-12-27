@@ -8,9 +8,9 @@
 - **Two new Growth items** bring the total to 77. Ten Blacksmith recipes now have **1 in 5** odds of rolling Growth in Abyss.
 - **Harborym** drops guaranteed gems on the way to level 60. **Santa** trades his coal for gold, and **Rite** pays you for stocking the buyback shops.
 - **The new Custom HUD** puts your hero, stats and inventory together. Pick your own item hotkeys, inspect enemy gear and swap items with **Ctrl + NumPad**.
-- **Forge** drops from 200 to 85 seconds at max rank. Poison Spears give five times the permanent stats.
-- **Keep dodging Aiolos.** Each wave of Shard Spiral gets its own two-hit limit. And that little rock you used to hide behind? Cosmos can charge right over it.
-- Less repeated work in busy fights, especially when you're shredding boss armor.
+- **Blacksmith:** Forge cooldown reduced from 200 to 85 seconds at max rank. Poison Spear crafting grants 5x permanent stats.
+- **Aiolos and Cosmos:** Shard Spiral's two-hit limit now applies per wave rather than per cast. Flying charges can cross ground obstacles.
+- **Combat optimizations:** Reduced repeated damage checks and armor-floor correction work, especially with Armor Shred and Muramasa.
 
 For **Warcraft III: Reforged**, with HD or Classic graphics. [Choose your map and see how to install it](https://github.com/ConRelly/hote-new-dawn/blob/main/README.md#downloads). Pick **Normal** for regular games or **Lab** for testing. Everyone in the lobby needs the same file. Legacy 0.58b stays separate.
 
