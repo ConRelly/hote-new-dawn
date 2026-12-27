@@ -5,15 +5,15 @@
 
 ## TL;DR
 
-- **Two new Growth items** bring the total to 77. Ten Blacksmith recipes now have **1 in 5** odds of rolling Growth in Abyss.
-- **Harborym** drops guaranteed gems on the way to level 60. **Santa** trades his coal for gold, and **Rite** pays you for stocking the buyback shops.
-- **The new Custom HUD** puts your hero, stats and inventory together. Pick your own item hotkeys, inspect enemy gear and swap items with **Ctrl + NumPad**.
-- **Blacksmith (BS):** Forge ultimate cooldown reduced to 100 / 95 / 90 / 85 seconds (from 200), allowing more crafting and gold generation. Poison Spear crafting grants 5x permanent stats.
+- **Two new Growth items:** Celestial Sword and Eloquence of Hermes (77 total). Ten eligible recipes now have a **20%** chance to produce Growth items in Abyss.
+- **Harborym:** guaranteed gem rewards every 10 levels through level 60. **Santa:** removed coal, increased permanent stat and HP rewards in Abyss. **Rite:** depositing loot in the buyback shops now awards gold.
+- **Custom HUD rework:** bottom hero panel, customizable item hotkeys, enemy inventory inspection and **Ctrl + NumPad** swaps between Equipped and Belt.
+- **Blacksmith (BS):** Forge ultimate cooldown reduced to 100 / 95 / 90 / 85 seconds (from 200), allowing more crafting and gold generation. Poison Spear crafting permanently grants +5 to each attribute (+10 in Turbo), five times the previous bonus.
 - **Performance:** Heavy Weapons Specialist's Armor Shred is optimized to reduce lag from rapid attacks against bosses, especially with other armor reduction effects such as Muramasa. Other boss damage checks were also optimized.
 
 For **Warcraft III: Reforged**, with HD or Classic graphics. [Choose your map and see how to install it](https://github.com/ConRelly/hote-new-dawn/blob/main/README.md#downloads). Pick **Normal** for regular games or **Lab** for testing. Everyone in the lobby needs the same file. Legacy 0.58b stays separate.
 
-## New gear in Abyss
+## Growth items and balance
 
 **Celestial Sword** and **Eloquence of Hermes** now have Growth versions. Both can come from Blacksmith merges or eligible boss drops. You can still get the originals.
 
@@ -23,14 +23,14 @@ For **Warcraft III: Reforged**, with HD or Classic graphics. [Choose your map an
 **G** means the item’s Growth Level after enchanting. The examples below use the in-game formulas.
 
 - ![Green](docs/changelog/colors/20c000.svg) **Celestial Sword (Growth)** — Divine Sword + Royal Emblem + Rune Sword, with a **20%** Growth roll in Abyss. Also eligible from the **125+ effective boss level** one-time Growth loot pool (including Harborym's level 60 roll). Gives **16,800 HP + 350/G**, **160% attack speed** and a personal **+250% attack damage** aura that gains **0.2 percentage points/G**. At G200 that's **86,800 HP and +290% damage**.
-- ![Blue](docs/changelog/colors/0042ff.svg) **Eloquence of Hermes (Growth)** — Hermes + Sacred Sword, with a **20%** Growth roll in Abyss. Also eligible from the **100+ effective boss level** one-time Growth loot pool (including Harborym's level 59 and 60 rolls). Gives **1,500 AGI + 14/G** and **400 armor + 4/G**. When you start an attack against an enemy, deal Spell damage equal to **3× total AGI**, plus **0.025×/G**. At G200 that's **8× AGI**. Only the strongest copy supplies the multiplier.
+- ![Blue](docs/changelog/colors/0042ff.svg) **Eloquence of Hermes (Growth)** — Hermes + Sacred Sword, with a **20%** Growth roll in Abyss. Also eligible from the **100+ effective boss level** one-time Growth loot pool (including Harborym's level 59 and 60 rolls). Gives **1,500 AGI + 14/G** and **400 armor + 4/G**. On enemy attack start, deals Spell damage equal to **(3 + 0.025 × G) × total AGI**. At G200 that's **8× AGI**. Only the strongest copy supplies the multiplier.
 
 </details>
 
-**Better odds on hard crafts.** Ten Blacksmith recipes now roll **20%** for Growth. That doubles the old 10% chance on returning items and includes both new ones. Other eligible merges stay at 10%.
+**Growth recipe chances.** Ten eligible recipes now have a **20%** Growth chance in Abyss, including the Doombringer scroll recipe and the two new Growth items. This doubles the previous 10% chance for the eight existing recipes. Other eligible Blacksmith merges remain at 10%.
 
 <details>
-<summary>Which ten get the 20% roll?</summary>
+<summary>Recipes with a 20% Growth chance</summary>
 
 Aegle, Ares, Celestial Sword, Doombringer, Elite Hell Grimoire, Eloquence of Hermes, Figurine of Ultimatum, God's Guard Shell, Mana Crystal and True Raven Sword.
 
@@ -42,49 +42,51 @@ Aegle, Ares, Celestial Sword, Doombringer, Elite Hell Grimoire, Eloquence of Her
 
 **Blacksmith (BS).** Forge ultimate cooldown reduced from **200 seconds at every rank** to **100 / 95 / 90 / 85 seconds**, allowing more equipment merges and gold generation. Crafting Poison Spears with Throwing Weapons (`-TWP`) permanently grants **+5 STR, AGI and INT** per craft, or **+10 each in Turbo**. Borrowed Throwing Weapons gets the same bonus.
 
-**Harborym.** Beat him at each milestone for a guaranteed reward, once per match. If he skips a level, the next kill catches you up.
+**Harborym.** Guaranteed gem rewards at the following level milestones, once per milestone per match. If a milestone is skipped, unclaimed rewards are granted on the next kill.
 
 | Harborym level | 10 | 20 | 30 | 40 | 50 | 60 |
 |---|---:|---:|---:|---:|---:|---:|
 | Reward | Gem Fragment | Gem Fragment 2 | Gem Fragment 3 | Sapphire Refined Fragments | Sapphire | Perfect Sapphire |
 
-That's **39 Gem Fragments' worth** across all six milestones. In Abyss, levels **58, 59 and 60** also give separate Growth loot rolls of **11%, 23% and 38%**. Each roll happens once, even if you keep killing him at 60.
+Total guaranteed rewards: **39 Gem Fragment equivalents**. In Abyss, levels **58, 59 and 60** also give separate Growth loot rolls of **11%, 23% and 38%**, using effective boss levels 90, 115 and 145 respectively. Each roll is used only once per match, whether it succeeds or fails.
 
-**Santa.** Presents can give a Gem Fragment or Zeral Amulet. The remaining coal outcome now pays **750 gold** or **1,500 in Turbo**. In Abyss, permanent attribute and max HP prizes are **5× bigger**. A single HP roll can give **500–4,000 HP**.
+**Santa.** Coal has been removed from the present pool and the Silversmith exchange. Presents can award Gem Fragments or Zeral Amulet; the former coal outcome now awards **750 gold** (**1,500 in Turbo**). In Abyss, permanent attribute and max HP rewards are multiplied by **5**. Each permanent HP reward is **500–4,000 HP** in Abyss (100–800 outside Abyss).
 
-**Rite cleanup.** After 20 seconds, the player who started cleanup gets **half the buyback price** for deposited gear. Common gear pays **100 gold** per item and costs **200** to reclaim. Use `-rite` for common loot, `-ritel` for legendary loot or `-riteall` for both. **Pick up Santa gear you want to keep.** `-rite` and `-riteall` also sell eligible Santa gear outright, for **1,050–4,500 gold** apiece. Growth items and Zeral Amulet stay on the ground. Stone and Granite Tokens are deposited in two-charge units; keep odd-charge stacks if you need the remainder.
+**Rite cleanup.** After 20 seconds, the player who started cleanup receives **50% of the buyback price** for deposited loot. Common gear pays **100 gold** per item (200 to reclaim); legendary gear pays **200–500 gold** (400–1,000 to reclaim). Use `-rite` for common loot, `-ritel` for legendary loot or `-riteall` for both. `-rite` and `-riteall` also sell eligible healing/mana consumables and Santa gear directly, and collect coins. Eligible Santa gear sells for **1,050–4,500 gold**; Water Orb and Divine Amulet go to buyback instead. Growth items and Zeral Amulet are excluded from cleanup. Stone and Granite Tokens are deposited in two-charge units; keep odd-charge stacks if you need the remainder.
 
-## Your HUD and item hotkeys
+## Custom HUD and item hotkeys
 
-**Try the Dock** with `-hud on`. Your portrait, HP, mana, combat stats, skills and inventory sit together along the bottom. The minimap starts at the lower left. Use **Hide** to tuck away the top controls, **Show** to bring them back, or `-hud off` to return to Classic.
+**Custom HUD (Dock):** a redesigned bottom panel for hero portrait, HP, mana, combat stats, skills and inventory. The minimap defaults to the lower left. Enable with `-hud on` or return to Classic with `-hud off`. **Hide** and **Show** control the top buttons.
 
 - Hover your level for XP to the next level and its Growth multiplier. Hover your stats for attack, defenses and regeneration. Use `-hudstyle split` to see base attributes and bonuses separately.
-- Select a visible enemy to inspect its mana and equipment. Hover an item to see what it's doing. Try it on Doom when he’s carrying a full inventory.
-- Open **Hotkeys**, choose one of six layouts (including **Native only** and **Right Grid**) or click a slot and press your preferred key. **Apply** saves the layout. **Esc** cancels capture and **Backspace** clears an optional key.
+- Selecting visible enemy units now displays their mana and equipment, including enemy heroes such as Doom. Item tooltips are available on hover.
+- Open **Hotkeys** to configure optional item shortcuts. Six presets: Native only, Ctrl Row, 1–6, Hybrid, Ctrl Grid and Right Grid. Click a slot and press the desired key or combination; **Apply** saves, **Esc** cancels capture and **Backspace** clears the optional key. Native NumPad shortcuts remain active.
 
 | With your hero selected | What happens |
 |---|---|
 | NumPad 7/8, 4/5, 1/2 | Use the matching slot in the visible tray (Equipped or Belt). |
 | Ctrl + the same NumPad key | Swap that slot between Equipped and Belt from either tray. |
-| A letter already used by an active hero skill | The mapped skill takes priority over that item shortcut, even with Shift. |
+| Optional item hotkey | Use the matching Equipped or Belt slot. |
+| Shift + optional item hotkey | Swap the matching slot; Ctrl + Shift is used for shortcuts that already include Shift or Ctrl. |
+| A letter already used by an active hero skill | The mapped skill takes priority over the item shortcut, even with Shift. |
 
 ## Boss fights
 
-**Aiolos — Shard Spiral.** Each of the seven waves can hit you with up to two different shards. The two-hit limit now resets for each wave instead of applying to the entire cast. Damage per hit stays the same, and spent shards no longer flash a hit they didn't deal.
+**Aiolos (Shard Spiral).** The two-hit limit is now per target, per wave instead of per target, per cast. Each of the seven waves can deal up to two shard hits to the same target. Damage per hit is unchanged; shards blocked by the hit limit no longer display a false impact effect.
 
-**Aiolos and Cosmos.** Their flying charges can cross small ground obstacles where there's room to fly. We saw Cosmos clear a boulder in playtesting. Aiolos now has blue lightning visuals on takeoff. Cosmos also starts each life with **250,000 mana** and refills it when he reforms.
+**Aiolos and Cosmos.** Fixed flying charge movement over ground-blocking obstacles when the route is flyable. Aiolos has new blue lightning takeoff visuals. Cosmos has **250,000 maximum and starting mana**, no natural mana regeneration, and refills mana on each life transition. Mana lost during a life is not automatically restored.
 
 ## Fixes and performance
 
 - The Classic HUD uses shorter numbers for large stats and restores its minimap and stat rows when you switch back from Custom. Compact shows Heavy Weapons Specialist's **Unstable Projectile, Armor Shred and Overdrive** passives.
-- Move Here, To Saved and Swap fit better around the minimap. Holy gains, Belt and skill hovers are easier to read, and Enchant has a clearer backdrop.
-- Optimized **Heavy Weapons Specialist's Armor Shred**, especially at high attack speeds against bosses already near their armor floor, including when combined with **Muramasa**. Reduced repeated incoming damage checks for bosses. Hunter keeps its lightning effect without replaying the full thunder sound on every rapid proc.
+- Adjusted Move Here, To Saved and Swap button positions. Improved the readability of Holy gain displays, Belt and skill tooltips, and the Enchant window background.
+- Optimized **Heavy Weapons Specialist's Armor Shred**, reducing repeated Warcraft ability-level reads and ability additions/removals when applying armor reduction against bosses at their minimum armor, including combinations with **Muramasa**. The new ranked armor-floor correction is enabled only if its startup validation succeeds, with the original correction as a fallback. Armor reduction, minimum armor and damage rules are unchanged. Reduced repeated incoming damage checks for Aiolos, Moran, Sword Master, Alpha Predator and Cosmos. Hunter thunder sound playback is throttled during rapid procs; lightning visuals are unchanged.
 
-**Known issue with two Growth Celestial Swords.** If you equip two unenchanted copies and then enchant one, the weaker aura can stick. Unequip and re-equip the enchanted sword to refresh it. The stronger bonus won consistently after re-equipping in our tests.
+**Known issue with two Growth Celestial Swords.** Enchanting one of two already-equipped, unenchanted copies may leave the weaker aura active. Unequip and re-equip the enchanted copy to refresh the aura; the stronger aura took priority after re-equipping in testing.
 
 ## Lab only
 
-Want to test armor reduction? Select a custom dummy, stop the damage sample and use `-lab floor dummy`. Check `-lab floor status` or turn it off with `-lab floor dummy off`.
+Armor floor testing: select a custom dummy, stop the damage sample and use `-lab floor dummy`. Check the active floor with `-lab floor status` or disable it with `-lab floor dummy off`.
 
 [Report a bug](https://github.com/ConRelly/hote-new-dawn/issues/new/choose) · [Testing and lag screenshots](https://github.com/ConRelly/hote-new-dawn/blob/main/docs/TESTING.md)
 
