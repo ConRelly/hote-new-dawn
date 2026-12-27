@@ -9,7 +9,7 @@
 - **Harborym:** guaranteed gem rewards every 10 levels through level 60. **Santa:** removed coal, increased permanent stat and HP rewards in Abyss. **Rite:** depositing loot in the buyback shops now awards gold.
 - **Custom HUD rework:** bottom hero panel, customizable item hotkeys, enemy inventory inspection and **Ctrl + NumPad** swaps between Equipped and Belt.
 - **Blacksmith (BS):** Forge ultimate cooldown reduced to 100 / 95 / 90 / 85 seconds (from 200), allowing more crafting and gold generation. Poison Spear crafting permanently grants +5 to each attribute (+10 in Turbo), five times the previous bonus.
-- **Performance:** Heavy Weapons Specialist's Armor Shred is optimized to reduce lag from rapid attacks against bosses, especially with other armor reduction effects such as Muramasa. Other boss damage checks were also optimized.
+- **Performance:** optimized several Final Boss skills, the incoming damage and combat systems, item procs, and Heavy Weapons Specialist (especially Armor Shred with rapid attacks and Muramasa).
 
 For **Warcraft III: Reforged**, with HD or Classic graphics. [Choose your map and see how to install it](https://github.com/ConRelly/hote-new-dawn/blob/main/README.md#downloads). Pick **Normal** for regular games or **Lab** for testing. Everyone in the lobby needs the same file. Legacy 0.58b stays separate.
 
@@ -76,11 +76,37 @@ Total guaranteed rewards: **39 Gem Fragment equivalents**. In Abyss, levels **58
 
 **Aiolos and Cosmos.** Fixed flying charge movement over ground-blocking obstacles when the route is flyable. Aiolos has new blue lightning takeoff visuals. Cosmos has **250,000 maximum and starting mana**, no natural mana regeneration, and refills mana on each life transition. Mana lost during a life is not automatically restored.
 
-## Fixes and performance
+## Interface fixes
 
 - The Classic HUD uses shorter numbers for large stats and restores its minimap and stat rows when you switch back from Custom. Compact shows Heavy Weapons Specialist's **Unstable Projectile, Armor Shred and Overdrive** passives.
 - Adjusted Move Here, To Saved and Swap button positions. Improved the readability of Holy gain displays, Belt and skill tooltips, and the Enchant window background.
-- Optimized **Heavy Weapons Specialist's Armor Shred**, reducing repeated Warcraft ability-level reads and ability additions/removals when applying armor reduction against bosses at their minimum armor, including combinations with **Muramasa**. The new ranked armor-floor correction is enabled only if its startup validation succeeds, with the original correction as a fallback. Armor reduction, minimum armor and damage rules are unchanged. Reduced repeated incoming damage checks for Aiolos, Moran, Sword Master, Alpha Predator and Cosmos. Hunter thunder sound playback is throttled during rapid procs; lightning visuals are unchanged.
+
+## Performance optimizations
+
+- **Final Boss skills:** reduced repeated target validation, position and collision checks, terrain probes and effect updates. This covers Aiolos' Shard Spiral, Gravity and Push; Moran's Overvoid; Sword Master's Omnislash, Cold Fall, Electric Whirlwind and Jump Crit; and Cosmos' Galactic Stars, Dragon's Rage and Comet Kick. Selected visual updates for Space Mist, Cold Fall and Moran's falling meteor use a lower update rate outside critical warning and impact windows. Skill damage and hit timing were preserved by the performance changes.
+- **Damage and combat systems:** reduced unnecessary damage-event processing when the relevant boss or effect is not active, including ordinary hits against non-Final Bosses. Optimized the damage caps and repeated-halving calculations for Aiolos and Moran, Cosmos' phase admission and ward checks, Sword Master's health reserve checks and Alpha Predator's damage routing. Also reduced redundant aggro, remote retaliation and armor-floor checks. Existing damage formulas, guard chances, timings and phase rules are unchanged.
+- **Items and procs:** reduced repeated inventory, charge and ability-level reads used by Hunter and The World Is My Prey, Golden Sword, Decapitator III/IV and Ares. Doombringer's scripted proc target checks were also streamlined. Hunter's shared kill-credit selection is also cheaper. Hunter thunder sound playback is throttled during rapid procs; lightning visuals are unchanged. Proc chances, damage multipliers and kill-credit rules are unchanged.
+- **Heavy Weapons Specialist:** optimized Armor Shred, Unstable Projectile, Lightning Ball, Overdrive and mark-expiry processing. The biggest Armor Shred change reduces repeated ability-level reads and ability additions/removals when rapidly attacking bosses already at their minimum armor, particularly with other armor reductions such as Muramasa. Ranked armor-floor correction is enabled automatically if its startup validation succeeds; the original correction remains as a fallback. Armor reduction and minimum armor rules are unchanged.
+
+<details>
+<summary>Performance test examples</summary>
+
+Selected operation counts from matched source-level tests:
+
+| Test scenario | Before | After |
+|---|---:|---:|
+| Aiolos Shard Spiral, 32 eligible stationary targets: contact-related native reads | 1,556,475 | 389,539 |
+| Cosmos Galactic Stars, five stars and eight heroes: selected calls per second | 3,660 | 680 |
+| Moran Overvoid, eight heroes and 16 illusions: selected calls | 315,686 | 128,446 |
+| Sword Master Cold Fall, eight heroes and 16 other units: selected calls | 3,613 | 1,201 |
+| Moran, phase 3, 160 small incoming hits/s: selected external calls/s | 2,400 | 960 |
+| Hunter kill-credit selection, 3,000 paired cases: item charge reads | 36,636 | 8,960 |
+| Already-floored Cosmos, 80 qualifying Shred hits/s: ability-level reads | 3,360 | 160 |
+| Same Shred test: ability additions/removals | 709 | 160 |
+
+The counts come from isolated before-and-after script replays, not measured FPS or CPU time. The 80-hit/s armor-floor test assumes ranked correction qualifies; it adds 80 ability-level writes and 80 ability-hide calls while leaving raw armor reads/writes unchanged. The original correction remains available as a fallback. The other skill examples measure the optimization independently of subsequent balance and mechanic changes. Armor-floor behavior was also checked in-game on a level 200 dummy and Cosmos with Muramasa.
+
+</details>
 
 **Known issue with two Growth Celestial Swords.** Enchanting one of two already-equipped, unenchanted copies may leave the weaker aura active. Unequip and re-equip the enchanted copy to refresh the aura; the stronger aura took priority after re-equipping in testing.
 
