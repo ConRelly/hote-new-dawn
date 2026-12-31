@@ -1,6 +1,13 @@
 # Current release mechanics
 
-The current public editions are Reforged 0.61 (HD and Classic graphics) and Legacy 0.58b for older Frozen Throne clients. Reforged 0.61 Normal and matching 0.61 Lab are the same-version release pair, with distinct identities and diagnostic scopes. Use [the exact archive checksums](../../maps/README.md) before applying observations from another edition or older Lab. Lab can reproduce controlled effects quickly; verify ordinary progression and shared gameplay in Normal when setup shortcuts could affect the result.
+The current public editions are Reforged 0.61b (HD and Classic graphics) and Legacy 0.58b for older Frozen Throne clients. Reforged 0.61b Normal and matching 0.61b Lab are the same-version release pair, with distinct identities and diagnostic scopes. Use [the exact archive checksums](../../maps/README.md) before applying observations from another edition or older Lab. Lab can reproduce controlled effects quickly; verify ordinary progression and shared gameplay in Normal when setup shortcuts could affect the result.
+
+## Reforged 0.61b
+
+- Stability-first changes to setup fallback identities, shared HUD triggers, deterministic Compact skill admission, dynamic item tooltip refresh, terrain warning effects and boss callback ownership. Trace `NDSetup_RequestStart`, `SWAPUI`, `WK441MineXP` and `WK441GoldRate` against the exact release. No claim that every multiplayer desync is fixed.
+- Owned-unit permanent farming credit uses an 80% admission chance for eligible respawning enemies and normal lane creeps; preserve direct-kill rules, per-skill chances/caps, and separate temporary effects. Hunter awards at most one allied-team item per qualifying kill.
+- Chronos retains physical item, actor, and same-owner identical nonhero unit cooldown protection. Worker native and borrowed mines receive 1.5x gold and XP in Turbo; eligible flat research caps in Abyss rise to 50.
+- Both exact edition source profiles passed both compiler targets and 1,043 progression-model checks each; the maintainer accepted the Normal native smoke test. Both packed archives were read back, with Lab-only shortcuts and accelerated timings excluded from Normal. Specific solo tests do not establish multiplayer acceptance. See the [0.61b changelog](../../CHANGELOG.md).
 
 ## Reforged 0.61
 

@@ -2,11 +2,18 @@
 
 | Map | SHA-256 |
 | --- | --- |
-| [New Dawn 0.61 (Reforged)](https://github.com/ConRelly/hote-new-dawn/releases/download/v0.61/HOTE.New.Dawn.0.61.w3x) | `764acb45a52206442d6a9cb503ccc925f053847ee3e57b4c9435aef688185790` |
-| [New Dawn 0.61 Lab](https://github.com/ConRelly/hote-new-dawn/releases/download/v0.61/HOTE.New.Dawn.0.61.Lab.w3x) | `9b3e42fb3b2d13d3ee015d3056a998aed72aa18e84cc2d60487b33201b295ad8` |
+| [New Dawn 0.61b (Reforged)](https://github.com/ConRelly/hote-new-dawn/releases/download/v0.61b/HOTE.New.Dawn.0.61b.w3x) | `56ecb040164b92f3470acdb297287cf9231401a5c3812767d2c2ce935e7fa476` |
+| [New Dawn 0.61b Lab](https://github.com/ConRelly/hote-new-dawn/releases/download/v0.61b/HOTE.New.Dawn.0.61b.Lab.w3x) | `b1818f535555687999e3ce1df991454a464e5ad07b5eed9154a149baf3f076b8` |
 | [New Dawn Legacy 0.58b](https://github.com/ConRelly/hote-new-dawn/releases/download/v0.58b-legacy/HOTE.New.Dawn.Legacy.0.58b.w3x) | `a8b643a41aea12f03ec068e60f4c8425102e3f94971b7a8194cab5ee6492e7fc` |
 
-The Reforged and Legacy editions have separate gameplay and compatibility scopes. Reforged 0.61 Normal and 0.61 Lab are a matched release pair, but different files: use Normal for ordinary matches and Lab for controlled testing. Legacy 0.58b stays unchanged. Everyone in a match needs the same file and a compatible client. Copy the matching .w3x to Warcraft III Maps/Custom.
+The Reforged and Legacy editions have separate gameplay and compatibility scopes. Reforged 0.61b Normal and 0.61b Lab are a matched release pair, but different files: use Normal for ordinary matches and Lab for controlled testing. Legacy 0.58b stays unchanged. Everyone in a match needs the same file and a compatible client. Copy the matching .w3x to Warcraft III Maps/Custom.
+
+## Historical 0.61 files
+
+| Map | SHA-256 |
+| --- | --- |
+| [New Dawn 0.61 (Reforged)](https://github.com/ConRelly/hote-new-dawn/releases/download/v0.61/HOTE.New.Dawn.0.61.w3x) | `764acb45a52206442d6a9cb503ccc925f053847ee3e57b4c9435aef688185790` |
+| [New Dawn 0.61 Lab](https://github.com/ConRelly/hote-new-dawn/releases/download/v0.61/HOTE.New.Dawn.0.61.Lab.w3x) | `9b3e42fb3b2d13d3ee015d3056a998aed72aa18e84cc2d60487b33201b295ad8` |
 
 ## Historical 0.60b files
 

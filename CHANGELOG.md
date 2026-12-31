@@ -1,3 +1,70 @@
+# Hero of the Empire: New Dawn 0.61b
+
+[![Download map](https://img.shields.io/badge/DOWNLOAD%20MAP-238636?style=for-the-badge)](https://github.com/ConRelly/hote-new-dawn/blob/main/README.md#downloads)
+
+## TL;DR
+
+- **Multiplayer stability:** hardened match initialization, shared HUD and Swap handling, inventory/Belt cooldowns, boss effects and cleanup. Reduced several potential sources of desync; multiplayer reports are still welcome.
+- **Farming passives:** eligible kills by your units can now grant permanent progression, with an 80% admission chance for ordinary lane creeps and eligible respawning enemies, including repeatable bosses.
+- **Chronos:** strengthened cooldown protection against resets, duplicate copies, transfers and identical summons. Hunter can accumulate stacks on eligible companions.
+- **Worker:** borrowed Town Hall Facility research now applies to the correct hero. Eligible non-percentage research caps are 50 in Abyss. Turbo mines now generate **50% more gold and XP**, instead of 100%.
+- **Bosses and items:** Sword Master allows late entrants, Final Boss area damage can hit hostile nonhero combat units, Spirit Crystal's burst hits all eligible nearby enemies, and numerous legacy gameplay and cleanup issues have been corrected.
+- **Interface:** redesigned the Swap panel to match the Custom HUD, fixed click-through, improved tooltips and portraits, and corrected some displayed damage values.
+
+## Multiplayer stability and performance
+
+- Separated presentation-only HUD state from shared gameplay decisions more carefully. Compact skill routing now uses deterministic ability and order information rather than client-dependent tooltip text. Hardened shared frame/trigger initialization, readiness checks, fallback setup controls and UI parent validation.
+- Corrected inventory tooltip refreshes for affected dynamic items when they are dropped and returned to the same slot. Changes preserve ordinary item, Belt and Growth behavior.
+- Terrain-warning effect selection uses shared terrain information rather than client-dependent height queries to choose between effect types. Visual height remains presentation-only.
+- Restricted the generic on-hit boss aggro assist to level 201+ bosses, allowing older bosses to follow their own encounter rules. Corrected temporary-location ownership in Glacial Wolf retaliation and other delayed effects.
+- Reduced redundant spell dispatch, repeated damage queries and unnecessary temporary location/group/player-force allocations. Corrected ownership and cleanup for delayed spells, summons, quests, lane waves and boss effects, including overlapping casts.
+
+These are targeted stability and correctness changes, not a claim that every multiplayer desync has been eliminated. Please include the client version, map, replay, and affected players' error/desync logs if a dropout occurs, especially during loading or item swaps.
+
+## Farming, progression and balance
+
+**Permanent farming passives.** Assassin Mastery, Dragon Clan tasks, Flesh Absorption, Glacial Toughness, Unholy, Archer's Bow and Bloodthirsty now support the appropriate owned-unit kill routes, including borrowed versions. The extra admission roll is 80% for eligible respawning camps, repeatable bosses and ordinary lane creeps. Existing skill-specific chances, thresholds, caps and direct hero credit are preserved. Temporary effects and Bloodthirsty's combat healing are not granted simply by the new permanent-stack route. Illusions, dummies, structures and ineligible targets do not qualify.
+
+**Hunter / The World Is My Prey.** Eligible owned summons and companions can carry the item and collect stacks. At most one eligible physical copy on the allied team gains a stack from a qualifying kill, using the existing winner-selection priorities. Independent items do not each receive a stack.
+
+**Chronos.** The 240-second and upgraded 180-second cooldowns are protected even when the item changes hands, is placed in the Belt, or another ability attempts a cooldown reset. Identical nonhero unit types controlled by the same player share the Chronos restriction; different players, other unit types and independent heroes remain separate. Tireless Resistance is not intended to reset item cooldowns.
+
+**Worker and borrowed Town Hall.** Corrected recipient binding for Facility hero research, including borrowed Town Hall. The nine eligible flat/non-percentage research lines can reach rank 50 in Abyss. Percentage-based Muscular Training retains its existing cap. Classic-mode caps and ordinary research pacing remain unchanged. Fixed a Titan max-health recalculation during an active Maim effect.
+
+**Mine economy.** Native and borrowed mines grant 1.5× gold and XP in Turbo, rather than 2×. Solo and Team XP modes both follow this rule; personal XP modifiers and the Team mode's one-third share remain. Classic mine rates and other Turbo rewards are unchanged. Fractional gold is carried between payouts.
+
+**Harborym.** Reduced later guaranteed gem rewards from 12 to 9 fragment equivalents at level 50, and from 15 to 12 at level 60. The total is now 33 instead of 39. Earlier milestones and the separate Abyss Growth rolls are unchanged.
+
+## Encounter and item fixes
+
+- Other players can join an already-active Sword Master challenge when they reach the fight. The challenge duration, single attempt and team settlement rules are unchanged.
+- Alpha Predator, Aiolos, Moran, Sword Master and Cosmos now include eligible hostile nonhero combat units and illusions in selected damaging area effects. Hero-specific targets and controls remain hero-specific; these are not blanket changes to all boss abilities.
+- Spirit Crystal splits shared damage as Pure damage. On linked death the surviving unit receives the 2.4× burst, and on expiry the 1.5× accumulated Pure damage now reaches all eligible enemies within 600 range. The 20-second link and 90-second cooldown remain.
+- Fixed alternative-recipe ingredient conservation for Dragonbane, Excalibur and Inmortal. Five hidden recipes now accept exactly their displayed gold cost; corrected Black Deity's displayed price to 150,000.
+- Fixed the Neptune Trident drop location and several delayed spell and item effects that could use a different cast's position or actor. Growth Pulsar's effect now resumes after hero revival.
+- Fixed Thief Speed Absorption over-subtracting Agility if the ability is leveled while its temporary bonus is active. Corrected Firelord Pyroclasm rank 4 missing its documented +500 damage per hit and a misleading Pillar of Flame label.
+- Corrected Rune/item and quest cleanup, temporary reward positions, overlapping Pyromancer reward/wall effects and Brood Mother group ownership. Rite preserves leftover odd-charge Stone/Granite Tokens instead of consuming an unused charge.
+- Damage popups in affected paths now reflect admitted damage/HP removed rather than an earlier unmitigated or overkill value.
+
+## Interface
+
+- Swap now uses the same dark blue/gold Warcraft-inspired visual treatment as the other Custom HUD panels. Aligned controls and hero grid, fixed Close clicks activating underlying HUD controls, and improved hover details. Custom and Classic HUD switching remains supported.
+- Corrected affected Classic/HD portrait model or icon references and repeated HUD registration paths.
+- Updated tooltips for farming passives, Facility research, Spirit Crystal, hidden recipes, and other corrected mechanics. Some unusual item and ability combinations have narrower validation to avoid selecting the wrong item or casting the wrong skill.
+- The general-purpose item autocast UI is **not** included in this stability release.
+
+## Validation and known issues
+
+Both Normal and Lab were compiled against portable and Warcraft III 1.36 API libraries, verified against their intended archive members, and each passed 1,043 modeled progression checks. The exact Normal candidate was smoke-tested by the maintainer. Additional isolated native tests covered selected Chronos, boss damage, Hunter and startup paths on 1.36.1. This is not a measurement of FPS, a full match test of every mechanic, or proof of stability on all multiplayer clients.
+
+The previously documented workaround for two simultaneously equipped Growth Celestial Swords still applies: if enchanting one leaves the weaker aura active, unequip and re-equip the enchanted copy. Save/load HUD restoration across separate client sessions is still under investigation.
+
+**Downloads:** [New Dawn 0.61b Normal](https://github.com/ConRelly/hote-new-dawn/releases/download/v0.61b/HOTE.New.Dawn.0.61b.w3x) for regular Reforged matches, [0.61b Lab](https://github.com/ConRelly/hote-new-dawn/releases/download/v0.61b/HOTE.New.Dawn.0.61b.Lab.w3x) for testing. All players should use the same file. Legacy 0.58b is unchanged.
+
+[Report a bug](https://github.com/ConRelly/hote-new-dawn/issues/new/choose) · [Testing guide](https://github.com/ConRelly/hote-new-dawn/blob/main/docs/TESTING.md)
+
+---
+
 # Hero of the Empire: New Dawn 0.61
 
 [![Download map](https://img.shields.io/badge/DOWNLOAD%20MAP-238636?style=for-the-badge)](https://github.com/ConRelly/hote-new-dawn/blob/main/README.md#downloads)

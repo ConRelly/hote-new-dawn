@@ -15,14 +15,14 @@ $mpq = 'C:\Tools\mpqcli.exe'
 $pjass = 'C:\Tools\pjass.exe'
 $common = 'C:\LocalJass\common.j'
 $blizzard = 'C:\LocalJass\Blizzard.j'
-$base = 'maps\HOTE.New.Dawn.0.61.w3x'
+$base = 'maps\HOTE.New.Dawn.0.61b.w3x'
 
 python tools/mapdev.py verify normal $base
 python tools/mapdev.py inspect normal $base work/normal --mpqcli $mpq
 python -m unittest discover -s tests -v
 ```
 
-For the matching 0.61 Lab, use the `lab` profile and `maps\HOTE.New.Dawn.0.61.Lab.w3x` with a fresh extraction folder. Keep the two 0.61 profile hashes distinct. Verify both public downloads before release; never use the Lab archive as the Normal base. To verify Legacy 0.58b use `python tools/mapdev.py verify legacy maps\HOTE.New.Dawn.Legacy.0.58b.w3x`. The `verify` command checks SHA-256 without requiring mpqcli. Exact archived 0.60b and 0.60 Normal/Lab, 0.58 Reforged Normal/Lab and Legacy and 0.57b Reforged inputs also work with their matching profiles. Map scripts and packing of older-client candidates need the compatibility review below; do not treat the modern example as a complete Legacy release pipeline.
+For the matching 0.61b Lab, use the `lab` profile and `maps\HOTE.New.Dawn.0.61b.Lab.w3x` with a fresh extraction folder. Keep the two 0.61b profile hashes distinct. Verify both public downloads before release; never use the Lab archive as the Normal base. To verify Legacy 0.58b use `python tools/mapdev.py verify legacy maps\HOTE.New.Dawn.Legacy.0.58b.w3x`. The `verify` command checks SHA-256 without requiring mpqcli. Exact archived 0.61, 0.60b and 0.60 Normal/Lab, 0.58 Reforged Normal/Lab and Legacy and 0.57b Reforged inputs also work with their matching profiles. Map scripts and packing of older-client candidates need the compatibility review below; do not treat the modern example as a complete Legacy release pipeline.
 
 ## Read the source
 
