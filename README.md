@@ -2,6 +2,8 @@
 
 **[📋 Changelog / patch notes](CHANGELOG.md)** · **[⬇️ Reforged 0.61b download](https://github.com/ConRelly/hote-new-dawn/releases/download/v0.61b/HOTE.New.Dawn.0.61b.w3x)** · **[💬 Discussions](https://github.com/ConRelly/hote-new-dawn/discussions)** · [Report an issue](https://github.com/ConRelly/hote-new-dawn/issues/new/choose)
 
+[![Support on Patreon](https://img.shields.io/badge/Support%20on%20Patreon-FF424D?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/cw/conrelly)
+
 ## Downloads
 
 New Dawn continues Darky 0.56c as a custom map for Warcraft III. Choose the Reforged map, its Lab for controlled testing, or the Legacy edition for older Frozen Throne clients.
@@ -22,8 +24,6 @@ Download the edition above or find the map files and checksums in [`maps/`](maps
 The original tools and documentation in this repository use the [MIT License](LICENSE). See [credits and asset terms](CREDITS.md) for the released maps.
 
 ## Support development
-
-[![Support on Patreon](https://img.shields.io/badge/Support%20on%20Patreon-FF424D?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/cw/conrelly)
 
 New Dawn is free to play. If you enjoy the map, optional [Patreon donations](https://www.patreon.com/cw/conrelly) help cover ongoing development costs. Thank you for playing and contributing feedback!
 
