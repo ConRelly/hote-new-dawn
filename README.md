@@ -1,6 +1,6 @@
 # Hero of the Empire: New Dawn
 
-**[📋 Changelog / patch notes](CHANGELOG.md)** · **[⬇️ Reforged 0.61b download](https://github.com/ConRelly/hote-new-dawn/releases/download/v0.61b/HOTE.New.Dawn.0.61b.w3x)** · [Report an issue](https://github.com/ConRelly/hote-new-dawn/issues/new/choose)
+**[📋 Changelog / patch notes](CHANGELOG.md)** · **[⬇️ Reforged 0.61b download](https://github.com/ConRelly/hote-new-dawn/releases/download/v0.61b/HOTE.New.Dawn.0.61b.w3x)** · **[💬 Discussions](https://github.com/ConRelly/hote-new-dawn/discussions)** · [Report an issue](https://github.com/ConRelly/hote-new-dawn/issues/new/choose)
 
 ## Downloads
 
